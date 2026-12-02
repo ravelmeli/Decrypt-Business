@@ -1,0 +1,1280 @@
+[
+  {
+    "text": "Un",
+    "start": 0,
+    "end": 0.23,
+    "id": "w0"
+  },
+  {
+    "text": "t-shirt",
+    "start": 0.23,
+    "end": 1.03,
+    "id": "w1"
+  },
+  {
+    "text": "à",
+    "start": 1.03,
+    "end": 1.11,
+    "id": "w2"
+  },
+  {
+    "text": "29€!",
+    "start": 1.2,
+    "end": 2.15,
+    "id": "w3"
+  },
+  {
+    "text": "Combien",
+    "start": 2.15,
+    "end": 2.53,
+    "id": "w4"
+  },
+  {
+    "text": "revient",
+    "start": 2.61,
+    "end": 2.87,
+    "id": "w5"
+  },
+  {
+    "text": "à",
+    "start": 2.96,
+    "end": 2.97,
+    "id": "w6"
+  },
+  {
+    "text": "ce",
+    "start": 2.97,
+    "end": 3.08,
+    "id": "w7"
+  },
+  {
+    "text": "qui",
+    "start": 3.08,
+    "end": 3.18,
+    "id": "w8"
+  },
+  {
+    "text": "le",
+    "start": 3.27,
+    "end": 3.29,
+    "id": "w9"
+  },
+  {
+    "text": "fabrique?",
+    "start": 3.29,
+    "end": 4,
+    "id": "w10"
+  },
+  {
+    "text": "Selon",
+    "start": 4,
+    "end": 4.33,
+    "id": "w11"
+  },
+  {
+    "text": "un",
+    "start": 4.33,
+    "end": 4.46,
+    "id": "w12"
+  },
+  {
+    "text": "graphique",
+    "start": 4.46,
+    "end": 5.07,
+    "id": "w13"
+  },
+  {
+    "text": "de",
+    "start": 5.07,
+    "end": 5.1,
+    "id": "w14"
+  },
+  {
+    "text": "Statista",
+    "start": 5.2,
+    "end": 5.49,
+    "id": "w15"
+  },
+  {
+    "text": "repris",
+    "start": 5.83,
+    "end": 6.13,
+    "id": "w16"
+  },
+  {
+    "text": "en",
+    "start": 6.13,
+    "end": 6.27,
+    "id": "w17"
+  },
+  {
+    "text": "2022,",
+    "start": 6.27,
+    "end": 7.28,
+    "id": "w18"
+  },
+  {
+    "text": "pour",
+    "start": 7.28,
+    "end": 7.46,
+    "id": "w19"
+  },
+  {
+    "text": "un",
+    "start": 7.53,
+    "end": 7.61,
+    "id": "w20"
+  },
+  {
+    "text": "t-shirt",
+    "start": 7.61,
+    "end": 7.9,
+    "id": "w21"
+  },
+  {
+    "text": "fabriqué",
+    "start": 7.9,
+    "end": 8.28,
+    "id": "w22"
+  },
+  {
+    "text": "au",
+    "start": 8.28,
+    "end": 8.4,
+    "id": "w23"
+  },
+  {
+    "text": "Bangladesh",
+    "start": 8.4,
+    "end": 8.95,
+    "id": "w24"
+  },
+  {
+    "text": "et",
+    "start": 8.95,
+    "end": 9,
+    "id": "w25"
+  },
+  {
+    "text": "vendu",
+    "start": 9,
+    "end": 9.36,
+    "id": "w26"
+  },
+  {
+    "text": "29€",
+    "start": 9.36,
+    "end": 9.87,
+    "id": "w27"
+  },
+  {
+    "text": "en",
+    "start": 9.87,
+    "end": 10.01,
+    "id": "w28"
+  },
+  {
+    "text": "Europe,",
+    "start": 10.01,
+    "end": 10.48,
+    "id": "w29"
+  },
+  {
+    "text": "le",
+    "start": 10.48,
+    "end": 10.83,
+    "id": "w30"
+  },
+  {
+    "text": "commerce",
+    "start": 10.83,
+    "end": 11.31,
+    "id": "w31"
+  },
+  {
+    "text": "de",
+    "start": 11.31,
+    "end": 11.45,
+    "id": "w32"
+  },
+  {
+    "text": "détail",
+    "start": 11.45,
+    "end": 11.87,
+    "id": "w33"
+  },
+  {
+    "text": "prend",
+    "start": 11.88,
+    "end": 12.18,
+    "id": "w34"
+  },
+  {
+    "text": "environ",
+    "start": 12.27,
+    "end": 12.32,
+    "id": "w35"
+  },
+  {
+    "text": "60%",
+    "start": 13.17,
+    "end": 13.24,
+    "id": "w36"
+  },
+  {
+    "text": "du",
+    "start": 13.26,
+    "end": 13.4,
+    "id": "w37"
+  },
+  {
+    "text": "prix.",
+    "start": 13.4,
+    "end": 13.99,
+    "id": "w38"
+  },
+  {
+    "text": "La",
+    "start": 14,
+    "end": 14.1,
+    "id": "w39"
+  },
+  {
+    "text": "marque",
+    "start": 14.16,
+    "end": 14.66,
+    "id": "w40"
+  },
+  {
+    "text": "garde",
+    "start": 14.66,
+    "end": 15.07,
+    "id": "w41"
+  },
+  {
+    "text": "12%,",
+    "start": 15.07,
+    "end": 15.81,
+    "id": "w42"
+  },
+  {
+    "text": "les",
+    "start": 15.83,
+    "end": 16.06,
+    "id": "w43"
+  },
+  {
+    "text": "matières",
+    "start": 16.06,
+    "end": 16.68,
+    "id": "w44"
+  },
+  {
+    "text": "12%,",
+    "start": 16.75,
+    "end": 17.29,
+    "id": "w45"
+  },
+  {
+    "text": "le",
+    "start": 17.45,
+    "end": 17.61,
+    "id": "w46"
+  },
+  {
+    "text": "transport",
+    "start": 18.18,
+    "end": 18.36,
+    "id": "w47"
+  },
+  {
+    "text": "8%.",
+    "start": 18.36,
+    "end": 18.99,
+    "id": "w48"
+  },
+  {
+    "text": "Le",
+    "start": 19,
+    "end": 19.1,
+    "id": "w49"
+  },
+  {
+    "text": "bénéfice",
+    "start": 19.16,
+    "end": 19.66,
+    "id": "w50"
+  },
+  {
+    "text": "et",
+    "start": 19.66,
+    "end": 19.79,
+    "id": "w51"
+  },
+  {
+    "text": "les",
+    "start": 19.79,
+    "end": 19.99,
+    "id": "w52"
+  },
+  {
+    "text": "frais",
+    "start": 19.99,
+    "end": 20.32,
+    "id": "w53"
+  },
+  {
+    "text": "généraux",
+    "start": 20.32,
+    "end": 20.84,
+    "id": "w54"
+  },
+  {
+    "text": "de",
+    "start": 20.87,
+    "end": 20.98,
+    "id": "w55"
+  },
+  {
+    "text": "l'usine",
+    "start": 20.98,
+    "end": 21.43,
+    "id": "w56"
+  },
+  {
+    "text": "5%.",
+    "start": 21.43,
+    "end": 22,
+    "id": "w57"
+  },
+  {
+    "text": "Les",
+    "start": 22,
+    "end": 22.25,
+    "id": "w58"
+  },
+  {
+    "text": "salaires",
+    "start": 22.25,
+    "end": 22.89,
+    "id": "w59"
+  },
+  {
+    "text": "des",
+    "start": 22.97,
+    "end": 23.1,
+    "id": "w60"
+  },
+  {
+    "text": "ouvriers",
+    "start": 23.21,
+    "end": 23.84,
+    "id": "w61"
+  },
+  {
+    "text": "0,6%,",
+    "start": 23.87,
+    "end": 24.78,
+    "id": "w62"
+  },
+  {
+    "text": "selon",
+    "start": 24.78,
+    "end": 25.18,
+    "id": "w63"
+  },
+  {
+    "text": "la",
+    "start": 25.27,
+    "end": 25.29,
+    "id": "w64"
+  },
+  {
+    "text": "Clean",
+    "start": 25.38,
+    "end": 25.81,
+    "id": "w65"
+  },
+  {
+    "text": "Close",
+    "start": 26.18,
+    "end": 26.24,
+    "id": "w66"
+  },
+  {
+    "text": "Campaign.",
+    "start": 26.24,
+    "end": 27,
+    "id": "w67"
+  },
+  {
+    "text": "A",
+    "start": 27,
+    "end": 27.06,
+    "id": "w68"
+  },
+  {
+    "text": "rapport",
+    "start": 27.06,
+    "end": 27.47,
+    "id": "w69"
+  },
+  {
+    "text": "de",
+    "start": 27.57,
+    "end": 27.6,
+    "id": "w70"
+  },
+  {
+    "text": "publicaï",
+    "start": 27.6,
+    "end": 28.08,
+    "id": "w71"
+  },
+  {
+    "text": "et",
+    "start": 28.08,
+    "end": 28.1,
+    "id": "w72"
+  },
+  {
+    "text": "de",
+    "start": 28.21,
+    "end": 28.32,
+    "id": "w73"
+  },
+  {
+    "text": "la",
+    "start": 28.32,
+    "end": 28.44,
+    "id": "w74"
+  },
+  {
+    "text": "Clean",
+    "start": 28.44,
+    "end": 28.48,
+    "id": "w75"
+  },
+  {
+    "text": "Close",
+    "start": 28.83,
+    "end": 29.04,
+    "id": "w76"
+  },
+  {
+    "text": "Campaign",
+    "start": 29.04,
+    "end": 29.52,
+    "id": "w77"
+  },
+  {
+    "text": "publiée",
+    "start": 29.52,
+    "end": 29.88,
+    "id": "w78"
+  },
+  {
+    "text": "en",
+    "start": 29.96,
+    "end": 30.06,
+    "id": "w79"
+  },
+  {
+    "text": "mai",
+    "start": 30.06,
+    "end": 30.18,
+    "id": "w80"
+  },
+  {
+    "text": "2026,",
+    "start": 30.27,
+    "end": 31.14,
+    "id": "w81"
+  },
+  {
+    "text": "donne",
+    "start": 31.23,
+    "end": 31.49,
+    "id": "w82"
+  },
+  {
+    "text": "un",
+    "start": 31.49,
+    "end": 31.61,
+    "id": "w83"
+  },
+  {
+    "text": "autre",
+    "start": 31.63,
+    "end": 31.99,
+    "id": "w84"
+  },
+  {
+    "text": "angle.",
+    "start": 31.99,
+    "end": 32,
+    "id": "w85"
+  },
+  {
+    "text": "Le",
+    "start": 32,
+    "end": 32.1,
+    "id": "w86"
+  },
+  {
+    "text": "prix",
+    "start": 32.16,
+    "end": 32.42,
+    "id": "w87"
+  },
+  {
+    "text": "moyen",
+    "start": 32.42,
+    "end": 32.77,
+    "id": "w88"
+  },
+  {
+    "text": "d'importation",
+    "start": 32.77,
+    "end": 33.48,
+    "id": "w89"
+  },
+  {
+    "text": "d'un",
+    "start": 33.75,
+    "end": 33.96,
+    "id": "w90"
+  },
+  {
+    "text": "t-shirt",
+    "start": 33.96,
+    "end": 34.45,
+    "id": "w91"
+  },
+  {
+    "text": "en",
+    "start": 34.45,
+    "end": 34.53,
+    "id": "w92"
+  },
+  {
+    "text": "coton",
+    "start": 34.61,
+    "end": 35,
+    "id": "w93"
+  },
+  {
+    "text": "dans",
+    "start": 35,
+    "end": 35.16,
+    "id": "w94"
+  },
+  {
+    "text": "l'Union",
+    "start": 35.16,
+    "end": 35.41,
+    "id": "w95"
+  },
+  {
+    "text": "européenne",
+    "start": 35.45,
+    "end": 35.85,
+    "id": "w96"
+  },
+  {
+    "text": "est",
+    "start": 35.85,
+    "end": 36,
+    "id": "w97"
+  },
+  {
+    "text": "passé",
+    "start": 36.21,
+    "end": 36.26,
+    "id": "w98"
+  },
+  {
+    "text": "de",
+    "start": 36.26,
+    "end": 36.36,
+    "id": "w99"
+  },
+  {
+    "text": "2,15$",
+    "start": 36.36,
+    "end": 36.99,
+    "id": "w100"
+  },
+  {
+    "text": "en",
+    "start": 36.99,
+    "end": 37.14,
+    "id": "w101"
+  },
+  {
+    "text": "2001",
+    "start": 37.14,
+    "end": 38,
+    "id": "w102"
+  },
+  {
+    "text": "à",
+    "start": 38,
+    "end": 38.03,
+    "id": "w103"
+  },
+  {
+    "text": "2,67$",
+    "start": 38.07,
+    "end": 38.94,
+    "id": "w104"
+  },
+  {
+    "text": "en",
+    "start": 38.94,
+    "end": 38.98,
+    "id": "w105"
+  },
+  {
+    "text": "2024.",
+    "start": 39.42,
+    "end": 40,
+    "id": "w106"
+  },
+  {
+    "text": "Le",
+    "start": 40,
+    "end": 40.18,
+    "id": "w107"
+  },
+  {
+    "text": "Bangladesh",
+    "start": 40.18,
+    "end": 41.08,
+    "id": "w108"
+  },
+  {
+    "text": "en",
+    "start": 41.08,
+    "end": 41.26,
+    "id": "w109"
+  },
+  {
+    "text": "fournit",
+    "start": 41.26,
+    "end": 41.89,
+    "id": "w110"
+  },
+  {
+    "text": "61%,",
+    "start": 41.89,
+    "end": 42.68,
+    "id": "w111"
+  },
+  {
+    "text": "à",
+    "start": 42.75,
+    "end": 42.79,
+    "id": "w112"
+  },
+  {
+    "text": "2,06$",
+    "start": 42.79,
+    "end": 43.87,
+    "id": "w113"
+  },
+  {
+    "text": "en",
+    "start": 43.87,
+    "end": 44.01,
+    "id": "w114"
+  },
+  {
+    "text": "moyenne.",
+    "start": 44.21,
+    "end": 44.99,
+    "id": "w115"
+  },
+  {
+    "text": "Les",
+    "start": 45,
+    "end": 45.1,
+    "id": "w116"
+  },
+  {
+    "text": "salaires",
+    "start": 45.16,
+    "end": 45.59,
+    "id": "w117"
+  },
+  {
+    "text": "ne",
+    "start": 45.59,
+    "end": 45.69,
+    "id": "w118"
+  },
+  {
+    "text": "représenteraient",
+    "start": 45.69,
+    "end": 46.47,
+    "id": "w119"
+  },
+  {
+    "text": "que",
+    "start": 46.47,
+    "end": 46.83,
+    "id": "w120"
+  },
+  {
+    "text": "12%",
+    "start": 46.83,
+    "end": 47.08,
+    "id": "w121"
+  },
+  {
+    "text": "de",
+    "start": 47.08,
+    "end": 47.18,
+    "id": "w122"
+  },
+  {
+    "text": "ce",
+    "start": 47.18,
+    "end": 47.28,
+    "id": "w123"
+  },
+  {
+    "text": "prix",
+    "start": 47.28,
+    "end": 47.49,
+    "id": "w124"
+  },
+  {
+    "text": "d'export,",
+    "start": 47.49,
+    "end": 48.09,
+    "id": "w125"
+  },
+  {
+    "text": "pour",
+    "start": 48.09,
+    "end": 48.18,
+    "id": "w126"
+  },
+  {
+    "text": "un",
+    "start": 48.27,
+    "end": 48.31,
+    "id": "w127"
+  },
+  {
+    "text": "salaire",
+    "start": 48.31,
+    "end": 48.67,
+    "id": "w128"
+  },
+  {
+    "text": "minimum",
+    "start": 48.67,
+    "end": 49,
+    "id": "w129"
+  },
+  {
+    "text": "d'environ",
+    "start": 49.06,
+    "end": 49.6,
+    "id": "w130"
+  },
+  {
+    "text": "105$",
+    "start": 49.6,
+    "end": 50.28,
+    "id": "w131"
+  },
+  {
+    "text": "par",
+    "start": 50.29,
+    "end": 50.48,
+    "id": "w132"
+  },
+  {
+    "text": "mois.",
+    "start": 50.48,
+    "end": 51,
+    "id": "w133"
+  },
+  {
+    "text": "Les",
+    "start": 51,
+    "end": 51.17,
+    "id": "w134"
+  },
+  {
+    "text": "marques",
+    "start": 51.17,
+    "end": 51.46,
+    "id": "w135"
+  },
+  {
+    "text": "contestent",
+    "start": 51.57,
+    "end": 52.1,
+    "id": "w136"
+  },
+  {
+    "text": "ces",
+    "start": 52.21,
+    "end": 52.28,
+    "id": "w137"
+  },
+  {
+    "text": "chiffres,",
+    "start": 52.28,
+    "end": 52.83,
+    "id": "w138"
+  },
+  {
+    "text": "sauf",
+    "start": 52.83,
+    "end": 53.05,
+    "id": "w139"
+  },
+  {
+    "text": "Fast",
+    "start": 53.05,
+    "end": 53.26,
+    "id": "w140"
+  },
+  {
+    "text": "Retailing.",
+    "start": 53.26,
+    "end": 54,
+    "id": "w141"
+  },
+  {
+    "text": "Ces",
+    "start": 54,
+    "end": 54.19,
+    "id": "w142"
+  },
+  {
+    "text": "deux",
+    "start": 54.19,
+    "end": 54.45,
+    "id": "w143"
+  },
+  {
+    "text": "pourcentages",
+    "start": 54.45,
+    "end": 55.23,
+    "id": "w144"
+  },
+  {
+    "text": "ne",
+    "start": 55.23,
+    "end": 55.36,
+    "id": "w145"
+  },
+  {
+    "text": "mesurent",
+    "start": 55.36,
+    "end": 55.88,
+    "id": "w146"
+  },
+  {
+    "text": "pas",
+    "start": 55.88,
+    "end": 56.07,
+    "id": "w147"
+  },
+  {
+    "text": "la",
+    "start": 56.07,
+    "end": 56.2,
+    "id": "w148"
+  },
+  {
+    "text": "même",
+    "start": 56.2,
+    "end": 56.46,
+    "id": "w149"
+  },
+  {
+    "text": "chose.",
+    "start": 56.46,
+    "end": 57,
+    "id": "w150"
+  },
+  {
+    "text": "L'un",
+    "start": 57,
+    "end": 57.13,
+    "id": "w151"
+  },
+  {
+    "text": "compare",
+    "start": 57.13,
+    "end": 57.19,
+    "id": "w152"
+  },
+  {
+    "text": "au",
+    "start": 57.36,
+    "end": 57.41,
+    "id": "w153"
+  },
+  {
+    "text": "prix",
+    "start": 57.44,
+    "end": 57.48,
+    "id": "w154"
+  },
+  {
+    "text": "en",
+    "start": 57.58,
+    "end": 57.65,
+    "id": "w155"
+  },
+  {
+    "text": "magasin,",
+    "start": 57.65,
+    "end": 58,
+    "id": "w156"
+  },
+  {
+    "text": "l'autre",
+    "start": 58.06,
+    "end": 58.42,
+    "id": "w157"
+  },
+  {
+    "text": "au",
+    "start": 58.42,
+    "end": 58.54,
+    "id": "w158"
+  },
+  {
+    "text": "prix",
+    "start": 58.54,
+    "end": 58.75,
+    "id": "w159"
+  },
+  {
+    "text": "de",
+    "start": 58.82,
+    "end": 58.9,
+    "id": "w160"
+  },
+  {
+    "text": "sortie",
+    "start": 58.9,
+    "end": 59.21,
+    "id": "w161"
+  },
+  {
+    "text": "de",
+    "start": 59.29,
+    "end": 59.37,
+    "id": "w162"
+  },
+  {
+    "text": "l'usine.",
+    "start": 59.44,
+    "end": 60,
+    "id": "w163"
+  },
+  {
+    "text": "Tout",
+    "start": 60,
+    "end": 60.19,
+    "id": "w164"
+  },
+  {
+    "text": "porte",
+    "start": 60.19,
+    "end": 60.43,
+    "id": "w165"
+  },
+  {
+    "text": "à",
+    "start": 60.43,
+    "end": 60.47,
+    "id": "w166"
+  },
+  {
+    "text": "croire",
+    "start": 60.57,
+    "end": 60.75,
+    "id": "w167"
+  },
+  {
+    "text": "que",
+    "start": 60.75,
+    "end": 60.89,
+    "id": "w168"
+  },
+  {
+    "text": "l'essentiel",
+    "start": 60.89,
+    "end": 61.39,
+    "id": "w169"
+  },
+  {
+    "text": "de",
+    "start": 61.39,
+    "end": 61.47,
+    "id": "w170"
+  },
+  {
+    "text": "la",
+    "start": 61.47,
+    "end": 61.48,
+    "id": "w171"
+  },
+  {
+    "text": "valeur",
+    "start": 61.83,
+    "end": 61.86,
+    "id": "w172"
+  },
+  {
+    "text": "se",
+    "start": 61.87,
+    "end": 61.95,
+    "id": "w173"
+  },
+  {
+    "text": "joue",
+    "start": 61.95,
+    "end": 62.13,
+    "id": "w174"
+  },
+  {
+    "text": "après",
+    "start": 62.13,
+    "end": 62.37,
+    "id": "w175"
+  },
+  {
+    "text": "l'usine.",
+    "start": 62.37,
+    "end": 63,
+    "id": "w176"
+  },
+  {
+    "text": "Retenez,",
+    "start": 63,
+    "end": 63.68,
+    "id": "w177"
+  },
+  {
+    "text": "sur",
+    "start": 63.68,
+    "end": 63.89,
+    "id": "w178"
+  },
+  {
+    "text": "une",
+    "start": 63.97,
+    "end": 64.1,
+    "id": "w179"
+  },
+  {
+    "text": "étiquette,",
+    "start": 64.21,
+    "end": 64.97,
+    "id": "w180"
+  },
+  {
+    "text": "la",
+    "start": 64.97,
+    "end": 65.12,
+    "id": "w181"
+  },
+  {
+    "text": "part",
+    "start": 65.12,
+    "end": 65.42,
+    "id": "w182"
+  },
+  {
+    "text": "de",
+    "start": 65.42,
+    "end": 65.53,
+    "id": "w183"
+  },
+  {
+    "text": "ceux",
+    "start": 65.61,
+    "end": 65.87,
+    "id": "w184"
+  },
+  {
+    "text": "qui",
+    "start": 65.87,
+    "end": 66.1,
+    "id": "w185"
+  },
+  {
+    "text": "cousent",
+    "start": 66.1,
+    "end": 66.46,
+    "id": "w186"
+  },
+  {
+    "text": "et",
+    "start": 66.62,
+    "end": 66.78,
+    "id": "w187"
+  },
+  {
+    "text": "la",
+    "start": 66.78,
+    "end": 66.93,
+    "id": "w188"
+  },
+  {
+    "text": "plus",
+    "start": 67.18,
+    "end": 67.23,
+    "id": "w189"
+  },
+  {
+    "text": "petite.",
+    "start": 67.24,
+    "end": 67.99,
+    "id": "w190"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 68,
+    "end": 68.41,
+    "id": "w191"
+  },
+  {
+    "text": "en",
+    "start": 68.41,
+    "end": 68.46,
+    "id": "w192"
+  },
+  {
+    "text": "commentaire,",
+    "start": 68.57,
+    "end": 69.11,
+    "id": "w193"
+  },
+  {
+    "text": "combien",
+    "start": 69.21,
+    "end": 69.45,
+    "id": "w194"
+  },
+  {
+    "text": "perriez-vous",
+    "start": 69.45,
+    "end": 70.01,
+    "id": "w195"
+  },
+  {
+    "text": "un",
+    "start": 70.01,
+    "end": 70.1,
+    "id": "w196"
+  },
+  {
+    "text": "t-shirt",
+    "start": 70.1,
+    "end": 70.42,
+    "id": "w197"
+  },
+  {
+    "text": "si",
+    "start": 70.42,
+    "end": 70.51,
+    "id": "w198"
+  },
+  {
+    "text": "l'ouvrier",
+    "start": 70.51,
+    "end": 70.87,
+    "id": "w199"
+  },
+  {
+    "text": "touchait",
+    "start": 70.96,
+    "end": 71.19,
+    "id": "w200"
+  },
+  {
+    "text": "le",
+    "start": 71.27,
+    "end": 71.36,
+    "id": "w201"
+  },
+  {
+    "text": "double?",
+    "start": 71.38,
+    "end": 72,
+    "id": "w202"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 72,
+    "end": 72.62,
+    "id": "w203"
+  },
+  {
+    "text": "à",
+    "start": 72.62,
+    "end": 72.67,
+    "id": "w204"
+  },
+  {
+    "text": "Descript",
+    "start": 72.67,
+    "end": 73.08,
+    "id": "w205"
+  },
+  {
+    "text": "Business",
+    "start": 73.08,
+    "end": 73.47,
+    "id": "w206"
+  },
+  {
+    "text": "pour",
+    "start": 73.47,
+    "end": 73.83,
+    "id": "w207"
+  },
+  {
+    "text": "comprendre",
+    "start": 73.83,
+    "end": 74.22,
+    "id": "w208"
+  },
+  {
+    "text": "l'économie",
+    "start": 74.22,
+    "end": 74.68,
+    "id": "w209"
+  },
+  {
+    "text": "en",
+    "start": 74.75,
+    "end": 74.84,
+    "id": "w210"
+  },
+  {
+    "text": "quelques",
+    "start": 74.84,
+    "end": 75.18,
+    "id": "w211"
+  },
+  {
+    "text": "minutes.",
+    "start": 75.27,
+    "end": 75.86,
+    "id": "w212"
+  }
+]

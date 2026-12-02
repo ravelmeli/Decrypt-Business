@@ -1,0 +1,1250 @@
+[
+  {
+    "text": "Un",
+    "start": 0,
+    "end": 0.2,
+    "id": "w0"
+  },
+  {
+    "text": "château",
+    "start": 0.33,
+    "end": 1.26,
+    "id": "w1"
+  },
+  {
+    "text": "à",
+    "start": 1.26,
+    "end": 1.39,
+    "id": "w2"
+  },
+  {
+    "text": "1€,",
+    "start": 1.4,
+    "end": 2.11,
+    "id": "w3"
+  },
+  {
+    "text": "l'annonce",
+    "start": 2.11,
+    "end": 2.6,
+    "id": "w4"
+  },
+  {
+    "text": "existe",
+    "start": 2.6,
+    "end": 2.94,
+    "id": "w5"
+  },
+  {
+    "text": "vraiment.",
+    "start": 2.94,
+    "end": 3.44,
+    "id": "w6"
+  },
+  {
+    "text": "Le",
+    "start": 3.44,
+    "end": 3.57,
+    "id": "w7"
+  },
+  {
+    "text": "château",
+    "start": 3.57,
+    "end": 4.02,
+    "id": "w8"
+  },
+  {
+    "text": "de",
+    "start": 4.02,
+    "end": 4.15,
+    "id": "w9"
+  },
+  {
+    "text": "Blanc-Afort",
+    "start": 4.15,
+    "end": 4.83,
+    "id": "w10"
+  },
+  {
+    "text": "dans",
+    "start": 4.9,
+    "end": 5.08,
+    "id": "w11"
+  },
+  {
+    "text": "le",
+    "start": 5.08,
+    "end": 5.41,
+    "id": "w12"
+  },
+  {
+    "text": "chair",
+    "start": 5.41,
+    "end": 5.64,
+    "id": "w13"
+  },
+  {
+    "text": "a",
+    "start": 5.64,
+    "end": 5.7,
+    "id": "w14"
+  },
+  {
+    "text": "été",
+    "start": 5.7,
+    "end": 5.85,
+    "id": "w15"
+  },
+  {
+    "text": "proposé",
+    "start": 5.95,
+    "end": 6.27,
+    "id": "w16"
+  },
+  {
+    "text": "aux",
+    "start": 6.33,
+    "end": 6.46,
+    "id": "w17"
+  },
+  {
+    "text": "enchères",
+    "start": 6.46,
+    "end": 6.9,
+    "id": "w18"
+  },
+  {
+    "text": "avec",
+    "start": 6.9,
+    "end": 7.05,
+    "id": "w19"
+  },
+  {
+    "text": "une",
+    "start": 7.05,
+    "end": 7.26,
+    "id": "w20"
+  },
+  {
+    "text": "mise",
+    "start": 7.26,
+    "end": 7.44,
+    "id": "w21"
+  },
+  {
+    "text": "à",
+    "start": 7.47,
+    "end": 7.5,
+    "id": "w22"
+  },
+  {
+    "text": "prix",
+    "start": 7.5,
+    "end": 7.7,
+    "id": "w23"
+  },
+  {
+    "text": "de",
+    "start": 7.78,
+    "end": 7.9,
+    "id": "w24"
+  },
+  {
+    "text": "1€",
+    "start": 7.9,
+    "end": 8.16,
+    "id": "w25"
+  },
+  {
+    "text": "alors",
+    "start": 8.16,
+    "end": 8.46,
+    "id": "w26"
+  },
+  {
+    "text": "qu'il",
+    "start": 8.61,
+    "end": 8.81,
+    "id": "w27"
+  },
+  {
+    "text": "avait",
+    "start": 8.81,
+    "end": 9.14,
+    "id": "w28"
+  },
+  {
+    "text": "été",
+    "start": 9.14,
+    "end": 9.16,
+    "id": "w29"
+  },
+  {
+    "text": "affiché",
+    "start": 9.47,
+    "end": 9.79,
+    "id": "w30"
+  },
+  {
+    "text": "à",
+    "start": 9.79,
+    "end": 9.86,
+    "id": "w31"
+  },
+  {
+    "text": "4.950.000€.",
+    "start": 9.86,
+    "end": 11.96,
+    "id": "w32"
+  },
+  {
+    "text": "Attention,",
+    "start": 11.96,
+    "end": 12.68,
+    "id": "w33"
+  },
+  {
+    "text": "1€",
+    "start": 12.78,
+    "end": 12.95,
+    "id": "w34"
+  },
+  {
+    "text": "c'est",
+    "start": 13.07,
+    "end": 13.35,
+    "id": "w35"
+  },
+  {
+    "text": "la",
+    "start": 13.43,
+    "end": 13.5,
+    "id": "w36"
+  },
+  {
+    "text": "mise",
+    "start": 13.5,
+    "end": 13.62,
+    "id": "w37"
+  },
+  {
+    "text": "de",
+    "start": 13.62,
+    "end": 13.93,
+    "id": "w38"
+  },
+  {
+    "text": "départ,",
+    "start": 13.93,
+    "end": 14.48,
+    "id": "w39"
+  },
+  {
+    "text": "pas",
+    "start": 14.48,
+    "end": 14.69,
+    "id": "w40"
+  },
+  {
+    "text": "le",
+    "start": 14.69,
+    "end": 14.79,
+    "id": "w41"
+  },
+  {
+    "text": "prix",
+    "start": 14.85,
+    "end": 15.11,
+    "id": "w42"
+  },
+  {
+    "text": "final,",
+    "start": 15.11,
+    "end": 15.56,
+    "id": "w43"
+  },
+  {
+    "text": "le",
+    "start": 15.56,
+    "end": 15.78,
+    "id": "w44"
+  },
+  {
+    "text": "résultat",
+    "start": 15.78,
+    "end": 16.3,
+    "id": "w45"
+  },
+  {
+    "text": "de",
+    "start": 16.3,
+    "end": 16.44,
+    "id": "w46"
+  },
+  {
+    "text": "cette",
+    "start": 16.44,
+    "end": 16.82,
+    "id": "w47"
+  },
+  {
+    "text": "vente",
+    "start": 16.82,
+    "end": 17.03,
+    "id": "w48"
+  },
+  {
+    "text": "n'a",
+    "start": 17.04,
+    "end": 17.19,
+    "id": "w49"
+  },
+  {
+    "text": "pas",
+    "start": 17.19,
+    "end": 17.24,
+    "id": "w50"
+  },
+  {
+    "text": "été",
+    "start": 17.35,
+    "end": 17.48,
+    "id": "w51"
+  },
+  {
+    "text": "trouvé.",
+    "start": 17.59,
+    "end": 18.03,
+    "id": "w52"
+  },
+  {
+    "text": "Surtout,",
+    "start": 18.04,
+    "end": 18.7,
+    "id": "w53"
+  },
+  {
+    "text": "le",
+    "start": 18.7,
+    "end": 18.76,
+    "id": "w54"
+  },
+  {
+    "text": "prix",
+    "start": 18.86,
+    "end": 19.03,
+    "id": "w55"
+  },
+  {
+    "text": "d'achat",
+    "start": 19.15,
+    "end": 19.66,
+    "id": "w56"
+  },
+  {
+    "text": "n'est",
+    "start": 19.66,
+    "end": 20.02,
+    "id": "w57"
+  },
+  {
+    "text": "que",
+    "start": 20.02,
+    "end": 20.24,
+    "id": "w58"
+  },
+  {
+    "text": "le",
+    "start": 20.24,
+    "end": 20.39,
+    "id": "w59"
+  },
+  {
+    "text": "début",
+    "start": 20.39,
+    "end": 20.75,
+    "id": "w60"
+  },
+  {
+    "text": "de",
+    "start": 20.75,
+    "end": 20.87,
+    "id": "w61"
+  },
+  {
+    "text": "la",
+    "start": 20.93,
+    "end": 21.06,
+    "id": "w62"
+  },
+  {
+    "text": "facture.",
+    "start": 21.06,
+    "end": 21.88,
+    "id": "w63"
+  },
+  {
+    "text": "Selon",
+    "start": 21.88,
+    "end": 22.08,
+    "id": "w64"
+  },
+  {
+    "text": "ce",
+    "start": 22.16,
+    "end": 22.27,
+    "id": "w65"
+  },
+  {
+    "text": "loger,",
+    "start": 22.27,
+    "end": 22.6,
+    "id": "w66"
+  },
+  {
+    "text": "l'entretien",
+    "start": 22.7,
+    "end": 23.27,
+    "id": "w67"
+  },
+  {
+    "text": "d'un",
+    "start": 23.34,
+    "end": 23.5,
+    "id": "w68"
+  },
+  {
+    "text": "château",
+    "start": 23.5,
+    "end": 23.89,
+    "id": "w69"
+  },
+  {
+    "text": "coûte",
+    "start": 23.89,
+    "end": 24.17,
+    "id": "w70"
+  },
+  {
+    "text": "entre",
+    "start": 24.17,
+    "end": 24.46,
+    "id": "w71"
+  },
+  {
+    "text": "20.000",
+    "start": 24.46,
+    "end": 25.33,
+    "id": "w72"
+  },
+  {
+    "text": "et",
+    "start": 25.33,
+    "end": 25.7,
+    "id": "w73"
+  },
+  {
+    "text": "150.000€",
+    "start": 25.7,
+    "end": 26.86,
+    "id": "w74"
+  },
+  {
+    "text": "par",
+    "start": 26.9,
+    "end": 27.07,
+    "id": "w75"
+  },
+  {
+    "text": "an.",
+    "start": 27.07,
+    "end": 27.59,
+    "id": "w76"
+  },
+  {
+    "text": "En",
+    "start": 27.6,
+    "end": 27.72,
+    "id": "w77"
+  },
+  {
+    "text": "Belgique,",
+    "start": 27.72,
+    "end": 28.32,
+    "id": "w78"
+  },
+  {
+    "text": "la",
+    "start": 28.32,
+    "end": 28.44,
+    "id": "w79"
+  },
+  {
+    "text": "RTBF",
+    "start": 28.44,
+    "end": 28.68,
+    "id": "w80"
+  },
+  {
+    "text": "cite",
+    "start": 28.71,
+    "end": 28.92,
+    "id": "w81"
+  },
+  {
+    "text": "un",
+    "start": 28.92,
+    "end": 28.99,
+    "id": "w82"
+  },
+  {
+    "text": "château",
+    "start": 29.07,
+    "end": 29.46,
+    "id": "w83"
+  },
+  {
+    "text": "non",
+    "start": 29.57,
+    "end": 29.64,
+    "id": "w84"
+  },
+  {
+    "text": "classé,",
+    "start": 29.64,
+    "end": 30.13,
+    "id": "w85"
+  },
+  {
+    "text": "environ",
+    "start": 30.13,
+    "end": 30.56,
+    "id": "w86"
+  },
+  {
+    "text": "4.000€",
+    "start": 30.57,
+    "end": 31.53,
+    "id": "w87"
+  },
+  {
+    "text": "de",
+    "start": 31.53,
+    "end": 31.65,
+    "id": "w88"
+  },
+  {
+    "text": "chauffage",
+    "start": 31.65,
+    "end": 32.32,
+    "id": "w89"
+  },
+  {
+    "text": "par",
+    "start": 32.32,
+    "end": 32.48,
+    "id": "w90"
+  },
+  {
+    "text": "hiver",
+    "start": 32.48,
+    "end": 32.68,
+    "id": "w91"
+  },
+  {
+    "text": "et",
+    "start": 32.79,
+    "end": 32.92,
+    "id": "w92"
+  },
+  {
+    "text": "40.000€",
+    "start": 33.03,
+    "end": 34.13,
+    "id": "w93"
+  },
+  {
+    "text": "pour",
+    "start": 34.13,
+    "end": 34.46,
+    "id": "w94"
+  },
+  {
+    "text": "refaire",
+    "start": 34.46,
+    "end": 34.87,
+    "id": "w95"
+  },
+  {
+    "text": "le",
+    "start": 34.87,
+    "end": 35,
+    "id": "w96"
+  },
+  {
+    "text": "toit",
+    "start": 35,
+    "end": 35.26,
+    "id": "w97"
+  },
+  {
+    "text": "d'une",
+    "start": 35.26,
+    "end": 35.57,
+    "id": "w98"
+  },
+  {
+    "text": "seule",
+    "start": 35.57,
+    "end": 35.69,
+    "id": "w99"
+  },
+  {
+    "text": "tourelle.",
+    "start": 35.91,
+    "end": 36.72,
+    "id": "w100"
+  },
+  {
+    "text": "Dans",
+    "start": 36.72,
+    "end": 36.92,
+    "id": "w101"
+  },
+  {
+    "text": "l'Inde,",
+    "start": 37.03,
+    "end": 37.44,
+    "id": "w102"
+  },
+  {
+    "text": "la",
+    "start": 37.54,
+    "end": 37.57,
+    "id": "w103"
+  },
+  {
+    "text": "commune",
+    "start": 37.57,
+    "end": 38,
+    "id": "w104"
+  },
+  {
+    "text": "de",
+    "start": 38,
+    "end": 38.11,
+    "id": "w105"
+  },
+  {
+    "text": "Ville-Dieu-sur-Inde",
+    "start": 38.18,
+    "end": 39.27,
+    "id": "w106"
+  },
+  {
+    "text": "a",
+    "start": 39.27,
+    "end": 39.33,
+    "id": "w107"
+  },
+  {
+    "text": "acheté",
+    "start": 39.33,
+    "end": 39.68,
+    "id": "w108"
+  },
+  {
+    "text": "un",
+    "start": 39.69,
+    "end": 39.81,
+    "id": "w109"
+  },
+  {
+    "text": "château",
+    "start": 39.81,
+    "end": 40.23,
+    "id": "w110"
+  },
+  {
+    "text": "en",
+    "start": 40.23,
+    "end": 40.32,
+    "id": "w111"
+  },
+  {
+    "text": "ruine",
+    "start": 40.47,
+    "end": 40.65,
+    "id": "w112"
+  },
+  {
+    "text": "pour",
+    "start": 40.65,
+    "end": 40.86,
+    "id": "w113"
+  },
+  {
+    "text": "100€,",
+    "start": 40.93,
+    "end": 41.75,
+    "id": "w114"
+  },
+  {
+    "text": "les",
+    "start": 41.76,
+    "end": 41.95,
+    "id": "w115"
+  },
+  {
+    "text": "toits",
+    "start": 41.95,
+    "end": 42.2,
+    "id": "w116"
+  },
+  {
+    "text": "sont",
+    "start": 42.31,
+    "end": 42.48,
+    "id": "w117"
+  },
+  {
+    "text": "détruits",
+    "start": 42.58,
+    "end": 43.03,
+    "id": "w118"
+  },
+  {
+    "text": "et",
+    "start": 43.03,
+    "end": 43.15,
+    "id": "w119"
+  },
+  {
+    "text": "le",
+    "start": 43.23,
+    "end": 43.29,
+    "id": "w120"
+  },
+  {
+    "text": "maire",
+    "start": 43.29,
+    "end": 43.43,
+    "id": "w121"
+  },
+  {
+    "text": "parle",
+    "start": 43.73,
+    "end": 43.93,
+    "id": "w122"
+  },
+  {
+    "text": "de",
+    "start": 43.93,
+    "end": 44.05,
+    "id": "w123"
+  },
+  {
+    "text": "moins",
+    "start": 44.08,
+    "end": 44.38,
+    "id": "w124"
+  },
+  {
+    "text": "dix",
+    "start": 44.38,
+    "end": 44.55,
+    "id": "w125"
+  },
+  {
+    "text": "ans",
+    "start": 44.56,
+    "end": 44.75,
+    "id": "w126"
+  },
+  {
+    "text": "de",
+    "start": 44.75,
+    "end": 44.88,
+    "id": "w127"
+  },
+  {
+    "text": "travaux.",
+    "start": 44.88,
+    "end": 45.6,
+    "id": "w128"
+  },
+  {
+    "text": "Ailleurs",
+    "start": 45.6,
+    "end": 46.03,
+    "id": "w129"
+  },
+  {
+    "text": "en",
+    "start": 46.03,
+    "end": 46.04,
+    "id": "w130"
+  },
+  {
+    "text": "Belgique,",
+    "start": 46.15,
+    "end": 46.59,
+    "id": "w131"
+  },
+  {
+    "text": "restaurer",
+    "start": 46.71,
+    "end": 47.18,
+    "id": "w132"
+  },
+  {
+    "text": "le",
+    "start": 47.18,
+    "end": 47.25,
+    "id": "w133"
+  },
+  {
+    "text": "pont",
+    "start": 47.25,
+    "end": 47.56,
+    "id": "w134"
+  },
+  {
+    "text": "d'un",
+    "start": 47.56,
+    "end": 47.72,
+    "id": "w135"
+  },
+  {
+    "text": "château",
+    "start": 47.72,
+    "end": 48.01,
+    "id": "w136"
+  },
+  {
+    "text": "pour",
+    "start": 48.11,
+    "end": 48.31,
+    "id": "w137"
+  },
+  {
+    "text": "écouter",
+    "start": 48.31,
+    "end": 48.7,
+    "id": "w138"
+  },
+  {
+    "text": "1",
+    "start": 48.7,
+    "end": 48.8,
+    "id": "w139"
+  },
+  {
+    "text": "million",
+    "start": 49.04,
+    "end": 49.1,
+    "id": "w140"
+  },
+  {
+    "text": "d'euros.",
+    "start": 49.24,
+    "end": 49.75,
+    "id": "w141"
+  },
+  {
+    "text": "Une",
+    "start": 49.76,
+    "end": 49.95,
+    "id": "w142"
+  },
+  {
+    "text": "aide",
+    "start": 49.95,
+    "end": 50.2,
+    "id": "w143"
+  },
+  {
+    "text": "publique",
+    "start": 50.31,
+    "end": 50.72,
+    "id": "w144"
+  },
+  {
+    "text": "peut",
+    "start": 50.87,
+    "end": 50.99,
+    "id": "w145"
+  },
+  {
+    "text": "couvrir",
+    "start": 50.99,
+    "end": 51.41,
+    "id": "w146"
+  },
+  {
+    "text": "jusqu'à",
+    "start": 51.73,
+    "end": 51.87,
+    "id": "w147"
+  },
+  {
+    "text": "75%",
+    "start": 51.87,
+    "end": 52.32,
+    "id": "w148"
+  },
+  {
+    "text": "mais",
+    "start": 52.32,
+    "end": 52.58,
+    "id": "w149"
+  },
+  {
+    "text": "seulement",
+    "start": 52.58,
+    "end": 52.97,
+    "id": "w150"
+  },
+  {
+    "text": "si",
+    "start": 53.19,
+    "end": 53.29,
+    "id": "w151"
+  },
+  {
+    "text": "le",
+    "start": 53.29,
+    "end": 53.36,
+    "id": "w152"
+  },
+  {
+    "text": "château",
+    "start": 53.55,
+    "end": 53.87,
+    "id": "w153"
+  },
+  {
+    "text": "est",
+    "start": 53.87,
+    "end": 54.05,
+    "id": "w154"
+  },
+  {
+    "text": "classé",
+    "start": 54.06,
+    "end": 54.49,
+    "id": "w155"
+  },
+  {
+    "text": "et",
+    "start": 54.52,
+    "end": 54.62,
+    "id": "w156"
+  },
+  {
+    "text": "ouvert",
+    "start": 54.62,
+    "end": 54.92,
+    "id": "w157"
+  },
+  {
+    "text": "aux",
+    "start": 54.92,
+    "end": 54.96,
+    "id": "w158"
+  },
+  {
+    "text": "visiteurs.",
+    "start": 55.07,
+    "end": 55.68,
+    "id": "w159"
+  },
+  {
+    "text": "Sans",
+    "start": 55.68,
+    "end": 55.88,
+    "id": "w160"
+  },
+  {
+    "text": "revenu,",
+    "start": 55.91,
+    "end": 56.36,
+    "id": "w161"
+  },
+  {
+    "text": "tout",
+    "start": 56.36,
+    "end": 56.59,
+    "id": "w162"
+  },
+  {
+    "text": "porte",
+    "start": 56.59,
+    "end": 56.88,
+    "id": "w163"
+  },
+  {
+    "text": "donc",
+    "start": 56.88,
+    "end": 57.07,
+    "id": "w164"
+  },
+  {
+    "text": "à",
+    "start": 57.15,
+    "end": 57.16,
+    "id": "w165"
+  },
+  {
+    "text": "croire",
+    "start": 57.16,
+    "end": 57.34,
+    "id": "w166"
+  },
+  {
+    "text": "qu'un",
+    "start": 57.61,
+    "end": 57.77,
+    "id": "w167"
+  },
+  {
+    "text": "château",
+    "start": 57.77,
+    "end": 58.09,
+    "id": "w168"
+  },
+  {
+    "text": "est",
+    "start": 58.19,
+    "end": 58.33,
+    "id": "w169"
+  },
+  {
+    "text": "d'abord",
+    "start": 58.33,
+    "end": 58.72,
+    "id": "w170"
+  },
+  {
+    "text": "une",
+    "start": 58.72,
+    "end": 58.88,
+    "id": "w171"
+  },
+  {
+    "text": "charge.",
+    "start": 58.88,
+    "end": 59.52,
+    "id": "w172"
+  },
+  {
+    "text": "Retenez,",
+    "start": 59.52,
+    "end": 60.21,
+    "id": "w173"
+  },
+  {
+    "text": "le",
+    "start": 60.21,
+    "end": 60.35,
+    "id": "w174"
+  },
+  {
+    "text": "prix",
+    "start": 60.35,
+    "end": 60.67,
+    "id": "w175"
+  },
+  {
+    "text": "d'achat",
+    "start": 60.67,
+    "end": 61.17,
+    "id": "w176"
+  },
+  {
+    "text": "est",
+    "start": 61.18,
+    "end": 61.19,
+    "id": "w177"
+  },
+  {
+    "text": "le",
+    "start": 61.49,
+    "end": 61.57,
+    "id": "w178"
+  },
+  {
+    "text": "ticket",
+    "start": 61.57,
+    "end": 61.93,
+    "id": "w179"
+  },
+  {
+    "text": "d'entrée,",
+    "start": 62.03,
+    "end": 62.73,
+    "id": "w180"
+  },
+  {
+    "text": "le",
+    "start": 62.95,
+    "end": 63,
+    "id": "w181"
+  },
+  {
+    "text": "vrai",
+    "start": 63,
+    "end": 63.07,
+    "id": "w182"
+  },
+  {
+    "text": "prix",
+    "start": 63.34,
+    "end": 63.48,
+    "id": "w183"
+  },
+  {
+    "text": "se",
+    "start": 63.48,
+    "end": 63.58,
+    "id": "w184"
+  },
+  {
+    "text": "paie",
+    "start": 63.6,
+    "end": 63.82,
+    "id": "w185"
+  },
+  {
+    "text": "chaque",
+    "start": 63.82,
+    "end": 64.18,
+    "id": "w186"
+  },
+  {
+    "text": "année.",
+    "start": 64.18,
+    "end": 64.68,
+    "id": "w187"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 64.68,
+    "end": 65.31,
+    "id": "w188"
+  },
+  {
+    "text": "en",
+    "start": 65.31,
+    "end": 65.4,
+    "id": "w189"
+  },
+  {
+    "text": "commentaire",
+    "start": 65.5,
+    "end": 66.23,
+    "id": "w190"
+  },
+  {
+    "text": "un",
+    "start": 66.23,
+    "end": 66.33,
+    "id": "w191"
+  },
+  {
+    "text": "château",
+    "start": 66.51,
+    "end": 66.86,
+    "id": "w192"
+  },
+  {
+    "text": "à",
+    "start": 66.86,
+    "end": 66.93,
+    "id": "w193"
+  },
+  {
+    "text": "1€,",
+    "start": 66.93,
+    "end": 67.44,
+    "id": "w194"
+  },
+  {
+    "text": "vous",
+    "start": 67.44,
+    "end": 67.51,
+    "id": "w195"
+  },
+  {
+    "text": "le",
+    "start": 67.57,
+    "end": 67.62,
+    "id": "w196"
+  },
+  {
+    "text": "prendriez?",
+    "start": 67.62,
+    "end": 67.89,
+    "id": "w197"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 68,
+    "end": 68.6,
+    "id": "w198"
+  },
+  {
+    "text": "à",
+    "start": 68.6,
+    "end": 68.65,
+    "id": "w199"
+  },
+  {
+    "text": "Descript",
+    "start": 68.65,
+    "end": 68.99,
+    "id": "w200"
+  },
+  {
+    "text": "Business",
+    "start": 69.11,
+    "end": 69.48,
+    "id": "w201"
+  },
+  {
+    "text": "pour",
+    "start": 69.48,
+    "end": 69.65,
+    "id": "w202"
+  },
+  {
+    "text": "comprendre",
+    "start": 69.97,
+    "end": 70.21,
+    "id": "w203"
+  },
+  {
+    "text": "l'économie",
+    "start": 70.21,
+    "end": 70.71,
+    "id": "w204"
+  },
+  {
+    "text": "en",
+    "start": 70.71,
+    "end": 70.82,
+    "id": "w205"
+  },
+  {
+    "text": "quelques",
+    "start": 70.82,
+    "end": 71.21,
+    "id": "w206"
+  },
+  {
+    "text": "minutes.",
+    "start": 71.44,
+    "end": 71.68,
+    "id": "w207"
+  }
+]
