@@ -13,3 +13,5 @@ Source : `idees-shorts.md` (65 sujets numérotés, réservés aux Shorts). Alert
 | 2026-11-27 | Actualité : budget 2027 rejeté à l'Assemblée (`shorts/budget-2027-rejete`) | lot 4 (actualité, ajouté à la demande de l'utilisateur) | hors cycle, le cycle 3 reprend ensuite avec le 1/3 |
 | 2026-12-02 | n°29 Château (`shorts/chateau-un-euro`) | lot 5 (choisi) | 1/3 (cycle 3) |
 | 2026-12-02 | n°56 Usine textile (`shorts/usine-textile`) | lot 5 (choisi) | 2/3 (cycle 3) |
+| 2026-12-03 | Actualité : le chômage à 8,2 % au 3e trimestre 2026 (`shorts/chomage-t3-2026`) | lot 6 (actualité, validé par l'utilisateur) | 3/3 (cycle 3) |
+| 2026-12-03 | Actualité : plus de 71 000 défaillances d'entreprises (`shorts/defaillances-2026`) | lot 6 (actualité, ajouté à la demande de l'utilisateur) | hors cycle, le cycle 4 reprend ensuite avec le 1/3 |
