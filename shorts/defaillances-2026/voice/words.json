@@ -1,0 +1,1724 @@
+[
+{
+"line": 0,
+"t": "Plus",
+"s": 0.035,
+"e": 0.19,
+"matched": true
+},
+{
+"line": 0,
+"t": "de",
+"s": 0.19,
+"e": 0.391,
+"matched": true
+},
+{
+"line": 0,
+"t": "soixante",
+"s": 0.391,
+"e": 0.545,
+"matched": false
+},
+{
+"line": 0,
+"t": "et",
+"s": 0.545,
+"e": 0.791,
+"matched": false
+},
+{
+"line": 0,
+"t": "onze",
+"s": 0.791,
+"e": 1.025,
+"matched": false
+},
+{
+"line": 0,
+"t": "mille",
+"s": 1.025,
+"e": 1.18,
+"matched": false
+},
+{
+"line": 0,
+"t": "entreprises",
+"s": 1.18,
+"e": 1.82,
+"matched": true
+},
+{
+"line": 0,
+"t": "ont",
+"s": 1.82,
+"e": 2.0,
+"matched": true
+},
+{
+"line": 0,
+"t": "fait",
+"s": 2.0,
+"e": 2.47,
+"matched": true
+},
+{
+"line": 0,
+"t": "défaillance",
+"s": 2.47,
+"e": 3.085,
+"matched": false
+},
+{
+"line": 0,
+"t": "en",
+"s": 3.085,
+"e": 3.225,
+"matched": true
+},
+{
+"line": 0,
+"t": "France",
+"s": 3.225,
+"e": 3.59,
+"matched": true
+},
+{
+"line": 0,
+"t": "en",
+"s": 3.59,
+"e": 3.71,
+"matched": true
+},
+{
+"line": 0,
+"t": "un",
+"s": 3.71,
+"e": 3.83,
+"matched": true
+},
+{
+"line": 0,
+"t": "an",
+"s": 3.83,
+"e": 3.971,
+"matched": true
+},
+{
+"line": 0,
+"t": ":",
+"s": 3.971,
+"e": 4.166,
+"matched": false
+},
+{
+"line": 0,
+"t": "le",
+"s": 4.166,
+"e": 4.42,
+"matched": true
+},
+{
+"line": 0,
+"t": "chiffre",
+"s": 4.42,
+"e": 4.875,
+"matched": true
+},
+{
+"line": 0,
+"t": "reste",
+"s": 4.875,
+"e": 5.41,
+"matched": true
+},
+{
+"line": 0,
+"t": "très",
+"s": 5.41,
+"e": 5.649,
+"matched": true
+},
+{
+"line": 0,
+"t": "élevé.",
+"s": 5.649,
+"e": 6.43,
+"matched": true
+},
+{
+"line": 1,
+"t": "Selon",
+"s": 6.53,
+"e": 6.66,
+"matched": true
+},
+{
+"line": 1,
+"t": "la",
+"s": 6.66,
+"e": 6.841,
+"matched": true
+},
+{
+"line": 1,
+"t": "Banque",
+"s": 6.841,
+"e": 7.152,
+"matched": true
+},
+{
+"line": 1,
+"t": "de",
+"s": 7.152,
+"e": 7.272,
+"matched": true
+},
+{
+"line": 1,
+"t": "France,",
+"s": 7.272,
+"e": 7.8,
+"matched": true
+},
+{
+"line": 1,
+"t": "à",
+"s": 7.8,
+"e": 7.92,
+"matched": true
+},
+{
+"line": 1,
+"t": "fin",
+"s": 7.92,
+"e": 8.04,
+"matched": true
+},
+{
+"line": 1,
+"t": "septembre",
+"s": 8.04,
+"e": 8.33,
+"matched": true
+},
+{
+"line": 1,
+"t": "deux",
+"s": 8.33,
+"e": 8.622,
+"matched": false
+},
+{
+"line": 1,
+"t": "mille",
+"s": 8.622,
+"e": 8.957,
+"matched": false
+},
+{
+"line": 1,
+"t": "vingt-six,",
+"s": 8.957,
+"e": 9.292,
+"matched": false
+},
+{
+"line": 1,
+"t": "on",
+"s": 9.292,
+"e": 9.51,
+"matched": true
+},
+{
+"line": 1,
+"t": "compte",
+"s": 9.51,
+"e": 9.675,
+"matched": true
+},
+{
+"line": 1,
+"t": "soixante",
+"s": 9.675,
+"e": 9.945,
+"matched": false
+},
+{
+"line": 1,
+"t": "et",
+"s": 9.945,
+"e": 10.365,
+"matched": false
+},
+{
+"line": 1,
+"t": "onze",
+"s": 10.365,
+"e": 10.485,
+"matched": false
+},
+{
+"line": 1,
+"t": "mille",
+"s": 10.485,
+"e": 10.859,
+"matched": false
+},
+{
+"line": 1,
+"t": "cent",
+"s": 10.859,
+"e": 11.18,
+"matched": false
+},
+{
+"line": 1,
+"t": "trente-neuf",
+"s": 11.18,
+"e": 11.34,
+"matched": false
+},
+{
+"line": 1,
+"t": "défaillances",
+"s": 11.34,
+"e": 11.655,
+"matched": false
+},
+{
+"line": 1,
+"t": "sur",
+"s": 11.655,
+"e": 11.78,
+"matched": true
+},
+{
+"line": 1,
+"t": "douze",
+"s": 11.78,
+"e": 12.08,
+"matched": false
+},
+{
+"line": 1,
+"t": "mois.",
+"s": 12.08,
+"e": 12.515,
+"matched": true
+},
+{
+"line": 2,
+"t": "C'est",
+"s": 13.18,
+"e": 13.3,
+"matched": true
+},
+{
+"line": 2,
+"t": "quatre",
+"s": 13.3,
+"e": 13.42,
+"matched": false
+},
+{
+"line": 2,
+"t": "virgule",
+"s": 13.42,
+"e": 13.55,
+"matched": false
+},
+{
+"line": 2,
+"t": "quatre",
+"s": 13.55,
+"e": 13.704,
+"matched": false
+},
+{
+"line": 2,
+"t": "pour",
+"s": 13.704,
+"e": 13.965,
+"matched": true
+},
+{
+"line": 2,
+"t": "cent",
+"s": 13.965,
+"e": 14.265,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 14.265,
+"e": 14.399,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 14.399,
+"e": 14.741,
+"matched": true
+},
+{
+"line": 2,
+"t": "qu'un",
+"s": 14.741,
+"e": 15.145,
+"matched": true
+},
+{
+"line": 2,
+"t": "an",
+"s": 15.145,
+"e": 15.265,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 15.265,
+"e": 15.674,
+"matched": true
+},
+{
+"line": 2,
+"t": "tôt,",
+"s": 15.674,
+"e": 16.075,
+"matched": true
+},
+{
+"line": 2,
+"t": "et",
+"s": 16.075,
+"e": 16.195,
+"matched": true
+},
+{
+"line": 2,
+"t": "environ",
+"s": 16.195,
+"e": 16.485,
+"matched": true
+},
+{
+"line": 2,
+"t": "vingt",
+"s": 16.485,
+"e": 16.685,
+"matched": false
+},
+{
+"line": 2,
+"t": "pour",
+"s": 16.685,
+"e": 16.86,
+"matched": true
+},
+{
+"line": 2,
+"t": "cent",
+"s": 16.86,
+"e": 17.025,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 17.025,
+"e": 17.28,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 17.28,
+"e": 17.5,
+"matched": true
+},
+{
+"line": 2,
+"t": "que",
+"s": 17.5,
+"e": 17.62,
+"matched": true
+},
+{
+"line": 2,
+"t": "la",
+"s": 17.62,
+"e": 17.74,
+"matched": true
+},
+{
+"line": 2,
+"t": "moyenne",
+"s": 17.74,
+"e": 18.035,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 18.035,
+"e": 18.333,
+"matched": true
+},
+{
+"line": 2,
+"t": "deux",
+"s": 18.333,
+"e": 18.495,
+"matched": false
+},
+{
+"line": 2,
+"t": "mille",
+"s": 18.495,
+"e": 18.754,
+"matched": false
+},
+{
+"line": 2,
+"t": "dix",
+"s": 18.754,
+"e": 19.015,
+"matched": false
+},
+{
+"line": 2,
+"t": "à",
+"s": 19.015,
+"e": 19.135,
+"matched": true
+},
+{
+"line": 2,
+"t": "deux",
+"s": 19.135,
+"e": 19.255,
+"matched": false
+},
+{
+"line": 2,
+"t": "mille",
+"s": 19.255,
+"e": 19.375,
+"matched": false
+},
+{
+"line": 2,
+"t": "dix-neuf.",
+"s": 19.375,
+"e": 19.025,
+"matched": false
+},
+{
+"line": 3,
+"t": "Une",
+"s": 19.625,
+"e": 19.995,
+"matched": true
+},
+{
+"line": 3,
+"t": "défaillance,",
+"s": 19.995,
+"e": 20.391,
+"matched": false
+},
+{
+"line": 3,
+"t": "c'est",
+"s": 20.391,
+"e": 20.606,
+"matched": true
+},
+{
+"line": 3,
+"t": "une",
+"s": 20.606,
+"e": 20.785,
+"matched": true
+},
+{
+"line": 3,
+"t": "entreprise",
+"s": 20.785,
+"e": 21.135,
+"matched": true
+},
+{
+"line": 3,
+"t": "qui",
+"s": 21.135,
+"e": 21.275,
+"matched": true
+},
+{
+"line": 3,
+"t": "demande",
+"s": 21.275,
+"e": 21.719,
+"matched": true
+},
+{
+"line": 3,
+"t": "l'ouverture",
+"s": 21.719,
+"e": 22.195,
+"matched": true
+},
+{
+"line": 3,
+"t": "d'une",
+"s": 22.195,
+"e": 22.535,
+"matched": true
+},
+{
+"line": 3,
+"t": "procédure",
+"s": 22.535,
+"e": 22.934,
+"matched": true
+},
+{
+"line": 3,
+"t": "devant",
+"s": 22.934,
+"e": 23.139,
+"matched": true
+},
+{
+"line": 3,
+"t": "le",
+"s": 23.139,
+"e": 23.355,
+"matched": true
+},
+{
+"line": 3,
+"t": "tribunal",
+"s": 23.355,
+"e": 23.83,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 23.83,
+"e": 23.995,
+"matched": true
+},
+{
+"line": 3,
+"t": "commerce.",
+"s": 23.995,
+"e": 24.63,
+"matched": true
+},
+{
+"line": 4,
+"t": "Ce",
+"s": 24.73,
+"e": 24.86,
+"matched": true
+},
+{
+"line": 4,
+"t": "sont",
+"s": 24.86,
+"e": 25.07,
+"matched": true
+},
+{
+"line": 4,
+"t": "surtout",
+"s": 25.07,
+"e": 25.39,
+"matched": true
+},
+{
+"line": 4,
+"t": "de",
+"s": 25.39,
+"e": 25.562,
+"matched": true
+},
+{
+"line": 4,
+"t": "toutes",
+"s": 25.562,
+"e": 25.915,
+"matched": true
+},
+{
+"line": 4,
+"t": "petites",
+"s": 25.915,
+"e": 26.3,
+"matched": true
+},
+{
+"line": 4,
+"t": "structures",
+"s": 26.3,
+"e": 26.763,
+"matched": true
+},
+{
+"line": 4,
+"t": ":",
+"s": 26.763,
+"e": 27.12,
+"matched": false
+},
+{
+"line": 4,
+"t": "plus",
+"s": 27.12,
+"e": 27.335,
+"matched": true
+},
+{
+"line": 4,
+"t": "de",
+"s": 27.335,
+"e": 27.67,
+"matched": true
+},
+{
+"line": 4,
+"t": "soixante-cinq",
+"s": 27.67,
+"e": 28.025,
+"matched": false
+},
+{
+"line": 4,
+"t": "mille",
+"s": 28.025,
+"e": 28.435,
+"matched": false
+},
+{
+"line": 4,
+"t": "sont",
+"s": 28.435,
+"e": 28.66,
+"matched": true
+},
+{
+"line": 4,
+"t": "des",
+"s": 28.66,
+"e": 28.78,
+"matched": true
+},
+{
+"line": 4,
+"t": "microentreprises",
+"s": 28.78,
+"e": 29.66,
+"matched": true
+},
+{
+"line": 4,
+"t": "ou",
+"s": 29.66,
+"e": 29.925,
+"matched": true
+},
+{
+"line": 4,
+"t": "de",
+"s": 29.925,
+"e": 30.135,
+"matched": true
+},
+{
+"line": 4,
+"t": "taille",
+"s": 30.135,
+"e": 30.255,
+"matched": false
+},
+{
+"line": 4,
+"t": "indéterminée.",
+"s": 30.255,
+"e": 30.375,
+"matched": false
+},
+{
+"line": 5,
+"t": "Par",
+"s": 30.98,
+"e": 31.13,
+"matched": true
+},
+{
+"line": 5,
+"t": "secteur,",
+"s": 31.13,
+"e": 31.525,
+"matched": true
+},
+{
+"line": 5,
+"t": "la",
+"s": 31.525,
+"e": 31.645,
+"matched": true
+},
+{
+"line": 5,
+"t": "construction",
+"s": 31.645,
+"e": 32.19,
+"matched": true
+},
+{
+"line": 5,
+"t": "en",
+"s": 32.19,
+"e": 32.355,
+"matched": true
+},
+{
+"line": 5,
+"t": "compte",
+"s": 32.355,
+"e": 32.585,
+"matched": true
+},
+{
+"line": 5,
+"t": "le",
+"s": 32.585,
+"e": 32.775,
+"matched": true
+},
+{
+"line": 5,
+"t": "plus,",
+"s": 32.775,
+"e": 32.94,
+"matched": true
+},
+{
+"line": 5,
+"t": "quatorze",
+"s": 32.94,
+"e": 33.415,
+"matched": false
+},
+{
+"line": 5,
+"t": "mille",
+"s": 33.415,
+"e": 33.56,
+"matched": false
+},
+{
+"line": 5,
+"t": "trois",
+"s": 33.56,
+"e": 34.005,
+"matched": false
+},
+{
+"line": 5,
+"t": "cent",
+"s": 34.005,
+"e": 34.235,
+"matched": false
+},
+{
+"line": 5,
+"t": "quatre-vingts,",
+"s": 34.235,
+"e": 34.547,
+"matched": false
+},
+{
+"line": 5,
+"t": "mais",
+"s": 34.547,
+"e": 34.995,
+"matched": true
+},
+{
+"line": 5,
+"t": "elle",
+"s": 34.995,
+"e": 35.115,
+"matched": true
+},
+{
+"line": 5,
+"t": "recule",
+"s": 35.115,
+"e": 35.524,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 35.524,
+"e": 35.686,
+"matched": true
+},
+{
+"line": 5,
+"t": "deux",
+"s": 35.686,
+"e": 35.849,
+"matched": false
+},
+{
+"line": 5,
+"t": "virgule",
+"s": 35.849,
+"e": 36.012,
+"matched": false
+},
+{
+"line": 5,
+"t": "sept",
+"s": 36.012,
+"e": 36.26,
+"matched": false
+},
+{
+"line": 5,
+"t": "pour",
+"s": 36.26,
+"e": 36.38,
+"matched": false
+},
+{
+"line": 5,
+"t": "cent.",
+"s": 36.38,
+"e": 36.5,
+"matched": false
+},
+{
+"line": 6,
+"t": "À",
+"s": 37.15,
+"e": 37.27,
+"matched": false
+},
+{
+"line": 6,
+"t": "l'inverse,",
+"s": 37.27,
+"e": 37.765,
+"matched": true
+},
+{
+"line": 6,
+"t": "l'hébergement",
+"s": 37.765,
+"e": 38.543,
+"matched": true
+},
+{
+"line": 6,
+"t": "et",
+"s": 38.543,
+"e": 38.663,
+"matched": true
+},
+{
+"line": 6,
+"t": "la",
+"s": 38.663,
+"e": 38.825,
+"matched": true
+},
+{
+"line": 6,
+"t": "restauration",
+"s": 38.825,
+"e": 39.461,
+"matched": true
+},
+{
+"line": 6,
+"t": "progressent",
+"s": 39.461,
+"e": 40.165,
+"matched": true
+},
+{
+"line": 6,
+"t": "de",
+"s": 40.165,
+"e": 40.285,
+"matched": true
+},
+{
+"line": 6,
+"t": "neuf",
+"s": 40.285,
+"e": 40.415,
+"matched": false
+},
+{
+"line": 6,
+"t": "pour",
+"s": 40.415,
+"e": 40.57,
+"matched": false
+},
+{
+"line": 6,
+"t": "cent,",
+"s": 40.57,
+"e": 40.69,
+"matched": false
+},
+{
+"line": 6,
+"t": "avec",
+"s": 40.69,
+"e": 40.81,
+"matched": true
+},
+{
+"line": 6,
+"t": "environ",
+"s": 40.81,
+"e": 40.98,
+"matched": true
+},
+{
+"line": 6,
+"t": "dix",
+"s": 40.98,
+"e": 41.35,
+"matched": false
+},
+{
+"line": 6,
+"t": "mille",
+"s": 41.35,
+"e": 41.623,
+"matched": false
+},
+{
+"line": 6,
+"t": "défaillances.",
+"s": 41.623,
+"e": 41.895,
+"matched": false
+},
+{
+"line": 7,
+"t": "La",
+"s": 42.897,
+"e": 43.035,
+"matched": true
+},
+{
+"line": 7,
+"t": "Banque",
+"s": 43.035,
+"e": 43.247,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 43.247,
+"e": 43.388,
+"matched": true
+},
+{
+"line": 7,
+"t": "France",
+"s": 43.388,
+"e": 43.715,
+"matched": true
+},
+{
+"line": 7,
+"t": "explique",
+"s": 43.715,
+"e": 44.005,
+"matched": true
+},
+{
+"line": 7,
+"t": "ce",
+"s": 44.005,
+"e": 44.189,
+"matched": true
+},
+{
+"line": 7,
+"t": "niveau",
+"s": 44.189,
+"e": 44.5,
+"matched": true
+},
+{
+"line": 7,
+"t": "élevé",
+"s": 44.5,
+"e": 44.805,
+"matched": true
+},
+{
+"line": 7,
+"t": "par",
+"s": 44.805,
+"e": 44.925,
+"matched": true
+},
+{
+"line": 7,
+"t": "la",
+"s": 44.925,
+"e": 45.045,
+"matched": true
+},
+{
+"line": 7,
+"t": "conjoncture",
+"s": 45.045,
+"e": 45.48,
+"matched": true
+},
+{
+"line": 7,
+"t": "dégradée",
+"s": 45.48,
+"e": 46.195,
+"matched": true
+},
+{
+"line": 7,
+"t": "et",
+"s": 46.195,
+"e": 46.315,
+"matched": true
+},
+{
+"line": 7,
+"t": "par",
+"s": 46.315,
+"e": 46.435,
+"matched": true
+},
+{
+"line": 7,
+"t": "les",
+"s": 46.435,
+"e": 46.555,
+"matched": true
+},
+{
+"line": 7,
+"t": "chocs",
+"s": 46.555,
+"e": 46.785,
+"matched": true
+},
+{
+"line": 7,
+"t": "successifs",
+"s": 46.785,
+"e": 47.455,
+"matched": true
+},
+{
+"line": 7,
+"t": "qui",
+"s": 47.455,
+"e": 47.73,
+"matched": true
+},
+{
+"line": 7,
+"t": "ont",
+"s": 47.73,
+"e": 47.85,
+"matched": true
+},
+{
+"line": 7,
+"t": "fragilisé",
+"s": 47.85,
+"e": 48.42,
+"matched": true
+},
+{
+"line": 7,
+"t": "certaines",
+"s": 48.42,
+"e": 48.935,
+"matched": true
+},
+{
+"line": 7,
+"t": "entreprises.",
+"s": 48.935,
+"e": 49.85,
+"matched": true
+},
+{
+"line": 8,
+"t": "Dans",
+"s": 49.98,
+"e": 50.118,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 50.118,
+"e": 50.238,
+"matched": true
+},
+{
+"line": 8,
+"t": "même",
+"s": 50.238,
+"e": 50.43,
+"matched": true
+},
+{
+"line": 8,
+"t": "temps,",
+"s": 50.43,
+"e": 50.835,
+"matched": true
+},
+{
+"line": 8,
+"t": "les",
+"s": 50.835,
+"e": 50.955,
+"matched": true
+},
+{
+"line": 8,
+"t": "créations",
+"s": 50.955,
+"e": 51.381,
+"matched": true
+},
+{
+"line": 8,
+"t": "d'entreprises",
+"s": 51.381,
+"e": 52.01,
+"matched": true
+},
+{
+"line": 8,
+"t": "ont",
+"s": 52.01,
+"e": 52.191,
+"matched": true
+},
+{
+"line": 8,
+"t": "progressé",
+"s": 52.191,
+"e": 52.655,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 52.655,
+"e": 52.775,
+"matched": true
+},
+{
+"line": 8,
+"t": "douze",
+"s": 52.775,
+"e": 52.895,
+"matched": false
+},
+{
+"line": 8,
+"t": "virgule",
+"s": 52.895,
+"e": 53.015,
+"matched": false
+},
+{
+"line": 8,
+"t": "deux",
+"s": 53.015,
+"e": 53.135,
+"matched": false
+},
+{
+"line": 8,
+"t": "pour",
+"s": 53.135,
+"e": 53.255,
+"matched": true
+},
+{
+"line": 8,
+"t": "cent",
+"s": 53.255,
+"e": 53.375,
+"matched": true
+},
+{
+"line": 8,
+"t": "sur",
+"s": 53.375,
+"e": 53.54,
+"matched": true
+},
+{
+"line": 8,
+"t": "douze",
+"s": 53.54,
+"e": 53.8,
+"matched": false
+},
+{
+"line": 8,
+"t": "mois,",
+"s": 53.8,
+"e": 54.325,
+"matched": true
+},
+{
+"line": 8,
+"t": "selon",
+"s": 54.325,
+"e": 54.668,
+"matched": true
+},
+{
+"line": 8,
+"t": "la",
+"s": 54.668,
+"e": 54.8,
+"matched": true
+},
+{
+"line": 8,
+"t": "même",
+"s": 54.8,
+"e": 55.0,
+"matched": true
+},
+{
+"line": 8,
+"t": "publication.",
+"s": 55.0,
+"e": 56.05,
+"matched": true
+},
+{
+"line": 9,
+"t": "Attention",
+"s": 56.215,
+"e": 56.35,
+"matched": true
+},
+{
+"line": 9,
+"t": ":",
+"s": 56.35,
+"e": 56.82,
+"matched": false
+},
+{
+"line": 9,
+"t": "ce",
+"s": 56.82,
+"e": 56.94,
+"matched": true
+},
+{
+"line": 9,
+"t": "chiffre",
+"s": 56.94,
+"e": 57.125,
+"matched": true
+},
+{
+"line": 9,
+"t": "ne",
+"s": 57.125,
+"e": 57.261,
+"matched": true
+},
+{
+"line": 9,
+"t": "dit",
+"s": 57.261,
+"e": 57.455,
+"matched": true
+},
+{
+"line": 9,
+"t": "pas",
+"s": 57.455,
+"e": 57.64,
+"matched": true
+},
+{
+"line": 9,
+"t": "combien",
+"s": 57.64,
+"e": 57.91,
+"matched": true
+},
+{
+"line": 9,
+"t": "d'emplois",
+"s": 57.91,
+"e": 58.41,
+"matched": true
+},
+{
+"line": 9,
+"t": "sont",
+"s": 58.41,
+"e": 58.578,
+"matched": true
+},
+{
+"line": 9,
+"t": "menacés,",
+"s": 58.578,
+"e": 59.05,
+"matched": true
+},
+{
+"line": 9,
+"t": "je",
+"s": 59.05,
+"e": 59.2,
+"matched": true
+},
+{
+"line": 9,
+"t": "n'ai",
+"s": 59.2,
+"e": 59.384,
+"matched": false
+},
+{
+"line": 9,
+"t": "pas",
+"s": 59.384,
+"e": 59.535,
+"matched": true
+},
+{
+"line": 9,
+"t": "trouvé",
+"s": 59.535,
+"e": 59.93,
+"matched": true
+},
+{
+"line": 9,
+"t": "cette",
+"s": 59.93,
+"e": 60.38,
+"matched": true
+},
+{
+"line": 9,
+"t": "donnée.",
+"s": 60.38,
+"e": 60.77,
+"matched": true
+},
+{
+"line": 10,
+"t": "Retenez",
+"s": 60.96,
+"e": 61.115,
+"matched": true
+},
+{
+"line": 10,
+"t": ":",
+"s": 61.115,
+"e": 61.239,
+"matched": false
+},
+{
+"line": 10,
+"t": "le",
+"s": 61.239,
+"e": 61.41,
+"matched": true
+},
+{
+"line": 10,
+"t": "nombre",
+"s": 61.41,
+"e": 61.628,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 61.628,
+"e": 61.748,
+"matched": true
+},
+{
+"line": 10,
+"t": "défaillances",
+"s": 61.748,
+"e": 62.295,
+"matched": true
+},
+{
+"line": 10,
+"t": "est",
+"s": 62.295,
+"e": 62.495,
+"matched": true
+},
+{
+"line": 10,
+"t": "élevé,",
+"s": 62.495,
+"e": 62.885,
+"matched": true
+},
+{
+"line": 10,
+"t": "mais",
+"s": 62.885,
+"e": 63.165,
+"matched": true
+},
+{
+"line": 10,
+"t": "il",
+"s": 63.165,
+"e": 63.285,
+"matched": true
+},
+{
+"line": 10,
+"t": "concerne",
+"s": 63.285,
+"e": 63.715,
+"matched": true
+},
+{
+"line": 10,
+"t": "surtout",
+"s": 63.715,
+"e": 63.99,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 63.99,
+"e": 64.17,
+"matched": true
+},
+{
+"line": 10,
+"t": "très",
+"s": 64.17,
+"e": 64.3,
+"matched": true
+},
+{
+"line": 10,
+"t": "petites",
+"s": 64.3,
+"e": 65.236,
+"matched": true
+},
+{
+"line": 10,
+"t": "entreprises.",
+"s": 65.236,
+"e": 65.565,
+"matched": true
+},
+{
+"line": 11,
+"t": "Dites-moi",
+"s": 65.665,
+"e": 66.033,
+"matched": true
+},
+{
+"line": 11,
+"t": "en",
+"s": 66.033,
+"e": 66.185,
+"matched": true
+},
+{
+"line": 11,
+"t": "commentaire",
+"s": 66.185,
+"e": 66.405,
+"matched": true
+},
+{
+"line": 11,
+"t": ":",
+"s": 66.405,
+"e": 66.751,
+"matched": false
+},
+{
+"line": 11,
+"t": "connaissez-vous",
+"s": 66.751,
+"e": 67.595,
+"matched": true
+},
+{
+"line": 11,
+"t": "une",
+"s": 67.595,
+"e": 67.715,
+"matched": true
+},
+{
+"line": 11,
+"t": "entreprise",
+"s": 67.715,
+"e": 68.14,
+"matched": true
+},
+{
+"line": 11,
+"t": "qui",
+"s": 68.14,
+"e": 68.26,
+"matched": true
+},
+{
+"line": 11,
+"t": "a",
+"s": 68.26,
+"e": 68.38,
+"matched": true
+},
+{
+"line": 11,
+"t": "fermé",
+"s": 68.38,
+"e": 68.54,
+"matched": true
+},
+{
+"line": 11,
+"t": "cette",
+"s": 68.54,
+"e": 68.75,
+"matched": true
+},
+{
+"line": 11,
+"t": "année",
+"s": 68.75,
+"e": 69.105,
+"matched": true
+},
+{
+"line": 11,
+"t": "?",
+"s": 69.105,
+"e": 69.29,
+"matched": false
+},
+{
+"line": 12,
+"t": "Abonnez-vous",
+"s": 69.44,
+"e": 69.907,
+"matched": true
+},
+{
+"line": 12,
+"t": "à",
+"s": 69.907,
+"e": 70.105,
+"matched": true
+},
+{
+"line": 12,
+"t": "Decrypt",
+"s": 70.105,
+"e": 70.28,
+"matched": false
+},
+{
+"line": 12,
+"t": "Business",
+"s": 70.28,
+"e": 70.698,
+"matched": true
+},
+{
+"line": 12,
+"t": "pour",
+"s": 70.698,
+"e": 70.91,
+"matched": true
+},
+{
+"line": 12,
+"t": "comprendre",
+"s": 70.91,
+"e": 71.295,
+"matched": true
+},
+{
+"line": 12,
+"t": "l'économie",
+"s": 71.295,
+"e": 71.895,
+"matched": true
+},
+{
+"line": 12,
+"t": "en",
+"s": 71.895,
+"e": 72.015,
+"matched": true
+},
+{
+"line": 12,
+"t": "quelques",
+"s": 72.015,
+"e": 72.3,
+"matched": true
+},
+{
+"line": 12,
+"t": "minutes.",
+"s": 72.3,
+"e": 72.93,
+"matched": true
+}
+]
