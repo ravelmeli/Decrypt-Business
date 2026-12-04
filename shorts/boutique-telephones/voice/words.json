@@ -1,0 +1,1297 @@
+[
+{
+"line": 0,
+"t": "Dans",
+"s": 0.005,
+"e": 0.199,
+"matched": true
+},
+{
+"line": 0,
+"t": "une",
+"s": 0.199,
+"e": 0.357,
+"matched": true
+},
+{
+"line": 0,
+"t": "boutique",
+"s": 0.357,
+"e": 0.775,
+"matched": true
+},
+{
+"line": 0,
+"t": "de",
+"s": 0.775,
+"e": 1.145,
+"matched": true
+},
+{
+"line": 0,
+"t": "téléphones,",
+"s": 1.145,
+"e": 1.54,
+"matched": false
+},
+{
+"line": 0,
+"t": "le",
+"s": 1.54,
+"e": 1.66,
+"matched": true
+},
+{
+"line": 0,
+"t": "produit",
+"s": 1.66,
+"e": 2.135,
+"matched": true
+},
+{
+"line": 0,
+"t": "vedette",
+"s": 2.135,
+"e": 2.545,
+"matched": false
+},
+{
+"line": 0,
+"t": "n'est",
+"s": 2.545,
+"e": 3.135,
+"matched": true
+},
+{
+"line": 0,
+"t": "pas",
+"s": 3.135,
+"e": 3.255,
+"matched": true
+},
+{
+"line": 0,
+"t": "celui",
+"s": 3.255,
+"e": 3.644,
+"matched": true
+},
+{
+"line": 0,
+"t": "qui",
+"s": 3.644,
+"e": 3.83,
+"matched": true
+},
+{
+"line": 0,
+"t": "rapporte",
+"s": 3.83,
+"e": 4.21,
+"matched": true
+},
+{
+"line": 0,
+"t": "le",
+"s": 4.21,
+"e": 4.33,
+"matched": true
+},
+{
+"line": 0,
+"t": "plus.",
+"s": 4.33,
+"e": 4.955,
+"matched": true
+},
+{
+"line": 1,
+"t": "Selon",
+"s": 5.13,
+"e": 5.321,
+"matched": true
+},
+{
+"line": 1,
+"t": "plusieurs",
+"s": 5.321,
+"e": 5.813,
+"matched": true
+},
+{
+"line": 1,
+"t": "sites",
+"s": 5.813,
+"e": 6.27,
+"matched": true
+},
+{
+"line": 1,
+"t": "de",
+"s": 6.27,
+"e": 6.39,
+"matched": true
+},
+{
+"line": 1,
+"t": "professionnels",
+"s": 6.39,
+"e": 6.966,
+"matched": true
+},
+{
+"line": 1,
+"t": "et",
+"s": 6.966,
+"e": 7.086,
+"matched": true
+},
+{
+"line": 1,
+"t": "de",
+"s": 7.086,
+"e": 7.455,
+"matched": true
+},
+{
+"line": 1,
+"t": "négociation,",
+"s": 7.455,
+"e": 7.995,
+"matched": false
+},
+{
+"line": 1,
+"t": "la",
+"s": 7.995,
+"e": 8.138,
+"matched": true
+},
+{
+"line": 1,
+"t": "marge",
+"s": 8.138,
+"e": 8.345,
+"matched": true
+},
+{
+"line": 1,
+"t": "d'un",
+"s": 8.345,
+"e": 8.55,
+"matched": true
+},
+{
+"line": 1,
+"t": "revendeur",
+"s": 8.55,
+"e": 9.054,
+"matched": true
+},
+{
+"line": 1,
+"t": "sur",
+"s": 9.054,
+"e": 9.175,
+"matched": true
+},
+{
+"line": 1,
+"t": "un",
+"s": 9.175,
+"e": 9.295,
+"matched": true
+},
+{
+"line": 1,
+"t": "smartphone",
+"s": 9.295,
+"e": 9.891,
+"matched": true
+},
+{
+"line": 1,
+"t": "neuf",
+"s": 9.891,
+"e": 10.22,
+"matched": true
+},
+{
+"line": 1,
+"t": "est",
+"s": 10.22,
+"e": 10.415,
+"matched": true
+},
+{
+"line": 1,
+"t": "faible.",
+"s": 10.415,
+"e": 10.955,
+"matched": true
+},
+{
+"line": 2,
+"t": "Sur",
+"s": 11.14,
+"e": 11.26,
+"matched": true
+},
+{
+"line": 2,
+"t": "les",
+"s": 11.26,
+"e": 11.407,
+"matched": true
+},
+{
+"line": 2,
+"t": "accessoires,",
+"s": 11.407,
+"e": 11.905,
+"matched": true
+},
+{
+"line": 2,
+"t": "coques,",
+"s": 11.905,
+"e": 12.65,
+"matched": false
+},
+{
+"line": 2,
+"t": "écouteurs",
+"s": 12.65,
+"e": 13.045,
+"matched": true
+},
+{
+"line": 2,
+"t": "et",
+"s": 13.045,
+"e": 13.165,
+"matched": true
+},
+{
+"line": 2,
+"t": "chargeurs,",
+"s": 13.165,
+"e": 13.637,
+"matched": true
+},
+{
+"line": 2,
+"t": "elle",
+"s": 13.637,
+"e": 14.185,
+"matched": false
+},
+{
+"line": 2,
+"t": "serait",
+"s": 14.185,
+"e": 14.601,
+"matched": false
+},
+{
+"line": 2,
+"t": "nettement",
+"s": 14.601,
+"e": 15.04,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 15.04,
+"e": 15.31,
+"matched": true
+},
+{
+"line": 2,
+"t": "élevée.",
+"s": 15.31,
+"e": 15.355,
+"matched": false
+},
+{
+"line": 3,
+"t": "Ces",
+"s": 15.755,
+"e": 15.883,
+"matched": true
+},
+{
+"line": 3,
+"t": "sites",
+"s": 15.883,
+"e": 16.18,
+"matched": true
+},
+{
+"line": 3,
+"t": "ne",
+"s": 16.18,
+"e": 16.3,
+"matched": true
+},
+{
+"line": 3,
+"t": "donnent",
+"s": 16.3,
+"e": 16.5,
+"matched": true
+},
+{
+"line": 3,
+"t": "pas",
+"s": 16.5,
+"e": 16.74,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 16.74,
+"e": 16.91,
+"matched": true
+},
+{
+"line": 3,
+"t": "source,",
+"s": 16.91,
+"e": 17.045,
+"matched": false
+},
+{
+"line": 3,
+"t": "et",
+"s": 17.045,
+"e": 17.215,
+"matched": true
+},
+{
+"line": 3,
+"t": "leurs",
+"s": 17.215,
+"e": 17.405,
+"matched": true
+},
+{
+"line": 3,
+"t": "chiffres",
+"s": 17.405,
+"e": 17.75,
+"matched": true
+},
+{
+"line": 3,
+"t": "ne",
+"s": 17.75,
+"e": 17.87,
+"matched": true
+},
+{
+"line": 3,
+"t": "concordent",
+"s": 17.87,
+"e": 18.34,
+"matched": true
+},
+{
+"line": 3,
+"t": "pas",
+"s": 18.34,
+"e": 18.555,
+"matched": true
+},
+{
+"line": 3,
+"t": ":",
+"s": 18.555,
+"e": 18.675,
+"matched": false
+},
+{
+"line": 3,
+"t": "je",
+"s": 18.675,
+"e": 18.816,
+"matched": true
+},
+{
+"line": 3,
+"t": "n'en",
+"s": 18.816,
+"e": 18.965,
+"matched": true
+},
+{
+"line": 3,
+"t": "cite",
+"s": 18.965,
+"e": 19.121,
+"matched": true
+},
+{
+"line": 3,
+"t": "donc",
+"s": 19.121,
+"e": 19.355,
+"matched": true
+},
+{
+"line": 3,
+"t": "aucun.",
+"s": 19.355,
+"e": 19.67,
+"matched": true
+},
+{
+"line": 4,
+"t": "Le",
+"s": 20.205,
+"e": 20.335,
+"matched": true
+},
+{
+"line": 4,
+"t": "raisonnement",
+"s": 20.335,
+"e": 21.215,
+"matched": true
+},
+{
+"line": 4,
+"t": "reste",
+"s": 21.215,
+"e": 21.495,
+"matched": true
+},
+{
+"line": 4,
+"t": "simple",
+"s": 21.495,
+"e": 21.797,
+"matched": true
+},
+{
+"line": 4,
+"t": ":",
+"s": 21.797,
+"e": 22.14,
+"matched": false
+},
+{
+"line": 4,
+"t": "le",
+"s": 22.14,
+"e": 22.26,
+"matched": true
+},
+{
+"line": 4,
+"t": "téléphone",
+"s": 22.26,
+"e": 22.79,
+"matched": true
+},
+{
+"line": 4,
+"t": "fait",
+"s": 22.79,
+"e": 23.03,
+"matched": true
+},
+{
+"line": 4,
+"t": "venir",
+"s": 23.03,
+"e": 23.275,
+"matched": true
+},
+{
+"line": 4,
+"t": "le",
+"s": 23.275,
+"e": 23.455,
+"matched": true
+},
+{
+"line": 4,
+"t": "client,",
+"s": 23.455,
+"e": 24.11,
+"matched": true
+},
+{
+"line": 4,
+"t": "l'accessoire",
+"s": 24.11,
+"e": 25.0,
+"matched": true
+},
+{
+"line": 4,
+"t": "fait",
+"s": 25.0,
+"e": 25.25,
+"matched": true
+},
+{
+"line": 4,
+"t": "la",
+"s": 25.25,
+"e": 25.405,
+"matched": true
+},
+{
+"line": 4,
+"t": "marge.",
+"s": 25.405,
+"e": 25.955,
+"matched": true
+},
+{
+"line": 5,
+"t": "Un",
+"s": 26.145,
+"e": 26.265,
+"matched": true
+},
+{
+"line": 5,
+"t": "smartphone",
+"s": 26.265,
+"e": 26.6,
+"matched": true
+},
+{
+"line": 5,
+"t": "se",
+"s": 26.6,
+"e": 26.73,
+"matched": true
+},
+{
+"line": 5,
+"t": "compare",
+"s": 26.73,
+"e": 27.1,
+"matched": true
+},
+{
+"line": 5,
+"t": "partout",
+"s": 27.1,
+"e": 27.384,
+"matched": true
+},
+{
+"line": 5,
+"t": "en",
+"s": 27.384,
+"e": 27.515,
+"matched": true
+},
+{
+"line": 5,
+"t": "ligne,",
+"s": 27.515,
+"e": 27.745,
+"matched": true
+},
+{
+"line": 5,
+"t": "ce",
+"s": 27.745,
+"e": 27.912,
+"matched": true
+},
+{
+"line": 5,
+"t": "qui",
+"s": 27.912,
+"e": 28.07,
+"matched": true
+},
+{
+"line": 5,
+"t": "laisse",
+"s": 28.07,
+"e": 28.342,
+"matched": true
+},
+{
+"line": 5,
+"t": "peu",
+"s": 28.342,
+"e": 28.462,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 28.462,
+"e": 28.655,
+"matched": true
+},
+{
+"line": 5,
+"t": "marge",
+"s": 28.655,
+"e": 28.821,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 28.821,
+"e": 28.987,
+"matched": true
+},
+{
+"line": 5,
+"t": "manoeuvre",
+"s": 28.987,
+"e": 29.153,
+"matched": false
+},
+{
+"line": 5,
+"t": "au",
+"s": 29.153,
+"e": 29.32,
+"matched": false
+},
+{
+"line": 5,
+"t": "revendeur.",
+"s": 29.32,
+"e": 29.955,
+"matched": true
+},
+{
+"line": 6,
+"t": "Un",
+"s": 30.055,
+"e": 30.19,
+"matched": true
+},
+{
+"line": 6,
+"t": "petit",
+"s": 30.19,
+"e": 30.405,
+"matched": true
+},
+{
+"line": 6,
+"t": "accessoire",
+"s": 30.405,
+"e": 31.02,
+"matched": true
+},
+{
+"line": 6,
+"t": "se",
+"s": 31.02,
+"e": 31.27,
+"matched": true
+},
+{
+"line": 6,
+"t": "compare",
+"s": 31.27,
+"e": 31.607,
+"matched": true
+},
+{
+"line": 6,
+"t": "beaucoup",
+"s": 31.607,
+"e": 32.055,
+"matched": true
+},
+{
+"line": 6,
+"t": "moins,",
+"s": 32.055,
+"e": 32.41,
+"matched": true
+},
+{
+"line": 6,
+"t": "et",
+"s": 32.41,
+"e": 32.53,
+"matched": true
+},
+{
+"line": 6,
+"t": "il",
+"s": 32.53,
+"e": 32.667,
+"matched": true
+},
+{
+"line": 6,
+"t": "se",
+"s": 32.667,
+"e": 32.787,
+"matched": true
+},
+{
+"line": 6,
+"t": "propose",
+"s": 32.787,
+"e": 33.23,
+"matched": true
+},
+{
+"line": 6,
+"t": "au",
+"s": 33.23,
+"e": 33.35,
+"matched": true
+},
+{
+"line": 6,
+"t": "comptoir,",
+"s": 33.35,
+"e": 33.777,
+"matched": true
+},
+{
+"line": 6,
+"t": "au",
+"s": 33.777,
+"e": 33.897,
+"matched": true
+},
+{
+"line": 6,
+"t": "moment",
+"s": 33.897,
+"e": 34.215,
+"matched": true
+},
+{
+"line": 6,
+"t": "de",
+"s": 34.215,
+"e": 34.366,
+"matched": true
+},
+{
+"line": 6,
+"t": "payer.",
+"s": 34.366,
+"e": 34.955,
+"matched": true
+},
+{
+"line": 7,
+"t": "Un",
+"s": 35.055,
+"e": 35.175,
+"matched": true
+},
+{
+"line": 7,
+"t": "site",
+"s": 35.175,
+"e": 35.295,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 35.295,
+"e": 35.56,
+"matched": true
+},
+{
+"line": 7,
+"t": "négociation",
+"s": 35.56,
+"e": 35.735,
+"matched": false
+},
+{
+"line": 7,
+"t": "relève",
+"s": 35.735,
+"e": 36.055,
+"matched": true
+},
+{
+"line": 7,
+"t": "d'ailleurs",
+"s": 36.055,
+"e": 36.6,
+"matched": true
+},
+{
+"line": 7,
+"t": "que",
+"s": 36.6,
+"e": 36.72,
+"matched": true
+},
+{
+"line": 7,
+"t": "les",
+"s": 36.72,
+"e": 36.84,
+"matched": true
+},
+{
+"line": 7,
+"t": "enseignes",
+"s": 36.84,
+"e": 37.05,
+"matched": true
+},
+{
+"line": 7,
+"t": "les",
+"s": 37.05,
+"e": 37.17,
+"matched": true
+},
+{
+"line": 7,
+"t": "offrent",
+"s": 37.17,
+"e": 37.412,
+"matched": true
+},
+{
+"line": 7,
+"t": "facilement",
+"s": 37.412,
+"e": 37.81,
+"matched": true
+},
+{
+"line": 7,
+"t": "en",
+"s": 37.81,
+"e": 37.985,
+"matched": true
+},
+{
+"line": 7,
+"t": "fin",
+"s": 37.985,
+"e": 38.2,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 38.2,
+"e": 38.32,
+"matched": true
+},
+{
+"line": 7,
+"t": "discussion",
+"s": 38.32,
+"e": 38.865,
+"matched": true
+},
+{
+"line": 7,
+"t": "pour",
+"s": 38.865,
+"e": 39.02,
+"matched": true
+},
+{
+"line": 7,
+"t": "conclure",
+"s": 39.02,
+"e": 39.33,
+"matched": true
+},
+{
+"line": 7,
+"t": "la",
+"s": 39.33,
+"e": 39.48,
+"matched": true
+},
+{
+"line": 7,
+"t": "vente.",
+"s": 39.48,
+"e": 39.855,
+"matched": true
+},
+{
+"line": 8,
+"t": "Cela",
+"s": 40.385,
+"e": 40.505,
+"matched": false
+},
+{
+"line": 8,
+"t": "suggère",
+"s": 40.505,
+"e": 40.905,
+"matched": true
+},
+{
+"line": 8,
+"t": "une",
+"s": 40.905,
+"e": 41.027,
+"matched": true
+},
+{
+"line": 8,
+"t": "marge",
+"s": 41.027,
+"e": 41.343,
+"matched": true
+},
+{
+"line": 8,
+"t": "confortable,",
+"s": 41.343,
+"e": 42.062,
+"matched": true
+},
+{
+"line": 8,
+"t": "sans",
+"s": 42.062,
+"e": 42.29,
+"matched": true
+},
+{
+"line": 8,
+"t": "permettre",
+"s": 42.29,
+"e": 42.93,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 42.93,
+"e": 43.135,
+"matched": true
+},
+{
+"line": 8,
+"t": "la",
+"s": 43.135,
+"e": 43.255,
+"matched": true
+},
+{
+"line": 8,
+"t": "chiffrer.",
+"s": 43.255,
+"e": 44.87,
+"matched": true
+},
+{
+"line": 9,
+"t": "Retenez",
+"s": 45.625,
+"e": 45.745,
+"matched": false
+},
+{
+"line": 9,
+"t": ":",
+"s": 45.745,
+"e": 45.865,
+"matched": false
+},
+{
+"line": 9,
+"t": "le",
+"s": 45.865,
+"e": 45.985,
+"matched": false
+},
+{
+"line": 9,
+"t": "téléphone",
+"s": 45.985,
+"e": 46.105,
+"matched": false
+},
+{
+"line": 9,
+"t": "attire",
+"s": 46.105,
+"e": 46.225,
+"matched": true
+},
+{
+"line": 9,
+"t": "le",
+"s": 46.225,
+"e": 46.345,
+"matched": true
+},
+{
+"line": 9,
+"t": "client,",
+"s": 46.345,
+"e": 46.79,
+"matched": true
+},
+{
+"line": 9,
+"t": "et",
+"s": 46.79,
+"e": 47.12,
+"matched": true
+},
+{
+"line": 9,
+"t": "c'est",
+"s": 47.12,
+"e": 47.307,
+"matched": true
+},
+{
+"line": 9,
+"t": "autour",
+"s": 47.307,
+"e": 47.6,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 47.6,
+"e": 47.81,
+"matched": true
+},
+{
+"line": 9,
+"t": "lui",
+"s": 47.81,
+"e": 48.055,
+"matched": true
+},
+{
+"line": 9,
+"t": "que",
+"s": 48.055,
+"e": 48.175,
+"matched": true
+},
+{
+"line": 9,
+"t": "la",
+"s": 48.175,
+"e": 48.295,
+"matched": true
+},
+{
+"line": 9,
+"t": "marge",
+"s": 48.295,
+"e": 48.827,
+"matched": true
+},
+{
+"line": 9,
+"t": "serait",
+"s": 48.827,
+"e": 49.025,
+"matched": true
+},
+{
+"line": 9,
+"t": "la",
+"s": 49.025,
+"e": 49.145,
+"matched": true
+},
+{
+"line": 9,
+"t": "plus",
+"s": 49.145,
+"e": 49.52,
+"matched": true
+},
+{
+"line": 9,
+"t": "forte.",
+"s": 49.52,
+"e": 49.915,
+"matched": true
+},
+{
+"line": 10,
+"t": "Dites-moi",
+"s": 50.42,
+"e": 50.54,
+"matched": false
+},
+{
+"line": 10,
+"t": "en",
+"s": 50.54,
+"e": 50.66,
+"matched": true
+},
+{
+"line": 10,
+"t": "commentaire",
+"s": 50.66,
+"e": 50.885,
+"matched": true
+},
+{
+"line": 10,
+"t": ":",
+"s": 50.885,
+"e": 51.295,
+"matched": false
+},
+{
+"line": 10,
+"t": "combien",
+"s": 51.295,
+"e": 51.821,
+"matched": true
+},
+{
+"line": 10,
+"t": "d'accessoires",
+"s": 51.821,
+"e": 52.745,
+"matched": true
+},
+{
+"line": 10,
+"t": "avez-vous",
+"s": 52.745,
+"e": 53.153,
+"matched": true
+},
+{
+"line": 10,
+"t": "achetés",
+"s": 53.153,
+"e": 53.57,
+"matched": false
+},
+{
+"line": 10,
+"t": "avec",
+"s": 53.57,
+"e": 53.915,
+"matched": true
+},
+{
+"line": 10,
+"t": "votre",
+"s": 53.915,
+"e": 54.24,
+"matched": true
+},
+{
+"line": 10,
+"t": "dernier",
+"s": 54.24,
+"e": 54.915,
+"matched": true
+},
+{
+"line": 10,
+"t": "téléphone",
+"s": 54.915,
+"e": 55.871,
+"matched": true
+},
+{
+"line": 10,
+"t": "?",
+"s": 55.871,
+"e": 56.875,
+"matched": false
+},
+{
+"line": 11,
+"t": "Abonnez-vous",
+"s": 57.16,
+"e": 57.28,
+"matched": false
+},
+{
+"line": 11,
+"t": "à",
+"s": 57.28,
+"e": 57.4,
+"matched": false
+},
+{
+"line": 11,
+"t": "Decrypt",
+"s": 57.4,
+"e": 57.52,
+"matched": false
+},
+{
+"line": 11,
+"t": "Business",
+"s": 57.52,
+"e": 57.64,
+"matched": true
+},
+{
+"line": 11,
+"t": "pour",
+"s": 57.64,
+"e": 57.76,
+"matched": true
+},
+{
+"line": 11,
+"t": "comprendre",
+"s": 57.76,
+"e": 58.062,
+"matched": true
+},
+{
+"line": 11,
+"t": "l'économie",
+"s": 58.062,
+"e": 58.545,
+"matched": true
+},
+{
+"line": 11,
+"t": "en",
+"s": 58.545,
+"e": 58.665,
+"matched": true
+},
+{
+"line": 11,
+"t": "quelques",
+"s": 58.665,
+"e": 58.892,
+"matched": true
+},
+{
+"line": 11,
+"t": "minutes.",
+"s": 58.892,
+"e": 59.46,
+"matched": true
+}
+]

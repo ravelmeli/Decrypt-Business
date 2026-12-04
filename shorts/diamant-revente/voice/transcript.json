@@ -1,0 +1,1298 @@
+[
+  {
+    "text": "Un",
+    "start": 0,
+    "end": 0.14,
+    "id": "w0"
+  },
+  {
+    "text": "diamant",
+    "start": 0.14,
+    "end": 0.65,
+    "id": "w1"
+  },
+  {
+    "text": "acheté",
+    "start": 0.65,
+    "end": 1.05,
+    "id": "w2"
+  },
+  {
+    "text": "en",
+    "start": 1.13,
+    "end": 1.23,
+    "id": "w3"
+  },
+  {
+    "text": "bijouterie",
+    "start": 1.23,
+    "end": 1.9,
+    "id": "w4"
+  },
+  {
+    "text": "revendu",
+    "start": 2.05,
+    "end": 2.63,
+    "id": "w5"
+  },
+  {
+    "text": "le",
+    "start": 2.63,
+    "end": 2.81,
+    "id": "w6"
+  },
+  {
+    "text": "jour",
+    "start": 2.81,
+    "end": 3.17,
+    "id": "w7"
+  },
+  {
+    "text": "même,",
+    "start": 3.17,
+    "end": 3.68,
+    "id": "w8"
+  },
+  {
+    "text": "combien",
+    "start": 3.72,
+    "end": 4.09,
+    "id": "w9"
+  },
+  {
+    "text": "récupère-t-on?",
+    "start": 4.09,
+    "end": 4.98,
+    "id": "w10"
+  },
+  {
+    "text": "Il",
+    "start": 5.04,
+    "end": 5.23,
+    "id": "w11"
+  },
+  {
+    "text": "n'existe",
+    "start": 5.23,
+    "end": 5.98,
+    "id": "w12"
+  },
+  {
+    "text": "aucun",
+    "start": 5.98,
+    "end": 6.46,
+    "id": "w13"
+  },
+  {
+    "text": "prix",
+    "start": 6.46,
+    "end": 6.84,
+    "id": "w14"
+  },
+  {
+    "text": "officiel.",
+    "start": 6.84,
+    "end": 7.96,
+    "id": "w15"
+  },
+  {
+    "text": "Selon",
+    "start": 7.96,
+    "end": 8.28,
+    "id": "w16"
+  },
+  {
+    "text": "Boursorama,",
+    "start": 8.28,
+    "end": 9,
+    "id": "w17"
+  },
+  {
+    "text": "le",
+    "start": 9.09,
+    "end": 9.18,
+    "id": "w18"
+  },
+  {
+    "text": "diamant",
+    "start": 9.18,
+    "end": 9.55,
+    "id": "w19"
+  },
+  {
+    "text": "ne",
+    "start": 9.63,
+    "end": 9.76,
+    "id": "w20"
+  },
+  {
+    "text": "bénéficie",
+    "start": 9.76,
+    "end": 10.32,
+    "id": "w21"
+  },
+  {
+    "text": "d'aucune",
+    "start": 10.32,
+    "end": 10.83,
+    "id": "w22"
+  },
+  {
+    "text": "cotation",
+    "start": 10.83,
+    "end": 11.24,
+    "id": "w23"
+  },
+  {
+    "text": "officielle.",
+    "start": 11.66,
+    "end": 12.23,
+    "id": "w24"
+  },
+  {
+    "text": "Dans",
+    "start": 12.28,
+    "end": 12.58,
+    "id": "w25"
+  },
+  {
+    "text": "un",
+    "start": 12.58,
+    "end": 12.73,
+    "id": "w26"
+  },
+  {
+    "text": "article",
+    "start": 12.73,
+    "end": 13.26,
+    "id": "w27"
+  },
+  {
+    "text": "publié",
+    "start": 13.26,
+    "end": 13.71,
+    "id": "w28"
+  },
+  {
+    "text": "en",
+    "start": 13.71,
+    "end": 13.86,
+    "id": "w29"
+  },
+  {
+    "text": "mai",
+    "start": 13.86,
+    "end": 14.09,
+    "id": "w30"
+  },
+  {
+    "text": "2026,",
+    "start": 14.09,
+    "end": 15.2,
+    "id": "w31"
+  },
+  {
+    "text": "le",
+    "start": 15.2,
+    "end": 15.33,
+    "id": "w32"
+  },
+  {
+    "text": "site",
+    "start": 15.33,
+    "end": 15.56,
+    "id": "w33"
+  },
+  {
+    "text": "écrit",
+    "start": 15.56,
+    "end": 16,
+    "id": "w34"
+  },
+  {
+    "text": "que",
+    "start": 16,
+    "end": 16.13,
+    "id": "w35"
+  },
+  {
+    "text": "l'écart",
+    "start": 16.13,
+    "end": 16.55,
+    "id": "w36"
+  },
+  {
+    "text": "entre",
+    "start": 16.62,
+    "end": 16.91,
+    "id": "w37"
+  },
+  {
+    "text": "le",
+    "start": 16.91,
+    "end": 17.04,
+    "id": "w38"
+  },
+  {
+    "text": "prix",
+    "start": 17.04,
+    "end": 17.26,
+    "id": "w39"
+  },
+  {
+    "text": "d'achat",
+    "start": 17.44,
+    "end": 17.91,
+    "id": "w40"
+  },
+  {
+    "text": "et",
+    "start": 17.92,
+    "end": 18.04,
+    "id": "w41"
+  },
+  {
+    "text": "le",
+    "start": 18.04,
+    "end": 18.16,
+    "id": "w42"
+  },
+  {
+    "text": "prix",
+    "start": 18.16,
+    "end": 18.41,
+    "id": "w43"
+  },
+  {
+    "text": "de",
+    "start": 18.41,
+    "end": 18.53,
+    "id": "w44"
+  },
+  {
+    "text": "revente",
+    "start": 18.53,
+    "end": 18.97,
+    "id": "w45"
+  },
+  {
+    "text": "peut",
+    "start": 19.05,
+    "end": 19.22,
+    "id": "w46"
+  },
+  {
+    "text": "atteindre",
+    "start": 19.22,
+    "end": 19.78,
+    "id": "w47"
+  },
+  {
+    "text": "30",
+    "start": 19.78,
+    "end": 20.16,
+    "id": "w48"
+  },
+  {
+    "text": "à",
+    "start": 20.16,
+    "end": 20.22,
+    "id": "w49"
+  },
+  {
+    "text": "50",
+    "start": 20.22,
+    "end": 20.59,
+    "id": "w50"
+  },
+  {
+    "text": "%.",
+    "start": 20.6,
+    "end": 20.92,
+    "id": "w51"
+  },
+  {
+    "text": "Ce",
+    "start": 20.92,
+    "end": 21.05,
+    "id": "w52"
+  },
+  {
+    "text": "chiffre",
+    "start": 21.05,
+    "end": 21.51,
+    "id": "w53"
+  },
+  {
+    "text": "n'est",
+    "start": 21.51,
+    "end": 21.83,
+    "id": "w54"
+  },
+  {
+    "text": "rattaché",
+    "start": 21.83,
+    "end": 22.36,
+    "id": "w55"
+  },
+  {
+    "text": "à",
+    "start": 22.36,
+    "end": 22.42,
+    "id": "w56"
+  },
+  {
+    "text": "aucune",
+    "start": 22.42,
+    "end": 22.82,
+    "id": "w57"
+  },
+  {
+    "text": "source",
+    "start": 22.82,
+    "end": 23.22,
+    "id": "w58"
+  },
+  {
+    "text": "précise",
+    "start": 23.22,
+    "end": 23.69,
+    "id": "w59"
+  },
+  {
+    "text": "à",
+    "start": 23.69,
+    "end": 23.74,
+    "id": "w60"
+  },
+  {
+    "text": "prendre",
+    "start": 23.74,
+    "end": 24.2,
+    "id": "w61"
+  },
+  {
+    "text": "comme",
+    "start": 24.2,
+    "end": 24.64,
+    "id": "w62"
+  },
+  {
+    "text": "un",
+    "start": 24.64,
+    "end": 24.68,
+    "id": "w63"
+  },
+  {
+    "text": "ordre",
+    "start": 24.7,
+    "end": 25.01,
+    "id": "w64"
+  },
+  {
+    "text": "de",
+    "start": 25.01,
+    "end": 25.14,
+    "id": "w65"
+  },
+  {
+    "text": "grandeur.",
+    "start": 25.14,
+    "end": 25.88,
+    "id": "w66"
+  },
+  {
+    "text": "Pourquoi",
+    "start": 25.88,
+    "end": 27.78,
+    "id": "w67"
+  },
+  {
+    "text": "un",
+    "start": 27.78,
+    "end": 28.25,
+    "id": "w68"
+  },
+  {
+    "text": "tel",
+    "start": 28.25,
+    "end": 28.96,
+    "id": "w69"
+  },
+  {
+    "text": "écart?",
+    "start": 28.96,
+    "end": 30.86,
+    "id": "w70"
+  },
+  {
+    "text": "Le",
+    "start": 30.86,
+    "end": 30.903,
+    "id": "w71"
+  },
+  {
+    "text": "prix",
+    "start": 30.903,
+    "end": 30.947,
+    "id": "w72"
+  },
+  {
+    "text": "payé",
+    "start": 30.947,
+    "end": 30.99,
+    "id": "w73"
+  },
+  {
+    "text": "contient",
+    "start": 30.99,
+    "end": 31.09,
+    "id": "w74"
+  },
+  {
+    "text": "la",
+    "start": 31.1,
+    "end": 31.12,
+    "id": "w75"
+  },
+  {
+    "text": "marge",
+    "start": 31.12,
+    "end": 31.18,
+    "id": "w76"
+  },
+  {
+    "text": "du",
+    "start": 31.18,
+    "end": 31.2,
+    "id": "w77"
+  },
+  {
+    "text": "vendeur,",
+    "start": 31.2,
+    "end": 31.3,
+    "id": "w78"
+  },
+  {
+    "text": "le",
+    "start": 31.3,
+    "end": 31.31,
+    "id": "w79"
+  },
+  {
+    "text": "coût",
+    "start": 31.33,
+    "end": 31.36,
+    "id": "w80"
+  },
+  {
+    "text": "de",
+    "start": 31.36,
+    "end": 31.38,
+    "id": "w81"
+  },
+  {
+    "text": "la",
+    "start": 31.38,
+    "end": 31.4,
+    "id": "w82"
+  },
+  {
+    "text": "certification,",
+    "start": 31.64,
+    "end": 31.88,
+    "id": "w83"
+  },
+  {
+    "text": "l'assurance,",
+    "start": 31.88,
+    "end": 32.79,
+    "id": "w84"
+  },
+  {
+    "text": "la",
+    "start": 32.79,
+    "end": 32.92,
+    "id": "w85"
+  },
+  {
+    "text": "garde",
+    "start": 33.01,
+    "end": 33.28,
+    "id": "w86"
+  },
+  {
+    "text": "et",
+    "start": 33.28,
+    "end": 33.42,
+    "id": "w87"
+  },
+  {
+    "text": "la",
+    "start": 33.42,
+    "end": 33.56,
+    "id": "w88"
+  },
+  {
+    "text": "commission.",
+    "start": 33.57,
+    "end": 34.48,
+    "id": "w89"
+  },
+  {
+    "text": "A",
+    "start": 34.48,
+    "end": 34.55,
+    "id": "w90"
+  },
+  {
+    "text": "la",
+    "start": 34.55,
+    "end": 34.69,
+    "id": "w91"
+  },
+  {
+    "text": "revente,",
+    "start": 34.69,
+    "end": 35.32,
+    "id": "w92"
+  },
+  {
+    "text": "on",
+    "start": 35.32,
+    "end": 35.46,
+    "id": "w93"
+  },
+  {
+    "text": "ne",
+    "start": 35.46,
+    "end": 35.52,
+    "id": "w94"
+  },
+  {
+    "text": "retrouve",
+    "start": 35.61,
+    "end": 36.16,
+    "id": "w95"
+  },
+  {
+    "text": "rien",
+    "start": 36.16,
+    "end": 36.38,
+    "id": "w96"
+  },
+  {
+    "text": "de",
+    "start": 36.53,
+    "end": 36.58,
+    "id": "w97"
+  },
+  {
+    "text": "tout",
+    "start": 36.59,
+    "end": 36.86,
+    "id": "w98"
+  },
+  {
+    "text": "cela.",
+    "start": 36.86,
+    "end": 37.4,
+    "id": "w99"
+  },
+  {
+    "text": "Un",
+    "start": 37.4,
+    "end": 37.53,
+    "id": "w100"
+  },
+  {
+    "text": "site",
+    "start": 37.53,
+    "end": 37.8,
+    "id": "w101"
+  },
+  {
+    "text": "américain",
+    "start": 37.8,
+    "end": 38.4,
+    "id": "w102"
+  },
+  {
+    "text": "qui",
+    "start": 38.4,
+    "end": 38.6,
+    "id": "w103"
+  },
+  {
+    "text": "met",
+    "start": 38.6,
+    "end": 38.8,
+    "id": "w104"
+  },
+  {
+    "text": "en",
+    "start": 38.8,
+    "end": 38.93,
+    "id": "w105"
+  },
+  {
+    "text": "relation",
+    "start": 38.93,
+    "end": 39.46,
+    "id": "w106"
+  },
+  {
+    "text": "vendeur",
+    "start": 39.46,
+    "end": 39.91,
+    "id": "w107"
+  },
+  {
+    "text": "et",
+    "start": 39.91,
+    "end": 40.04,
+    "id": "w108"
+  },
+  {
+    "text": "acheteur",
+    "start": 40.04,
+    "end": 40.64,
+    "id": "w109"
+  },
+  {
+    "text": "avance",
+    "start": 40.64,
+    "end": 41.12,
+    "id": "w110"
+  },
+  {
+    "text": "que",
+    "start": 41.12,
+    "end": 41.23,
+    "id": "w111"
+  },
+  {
+    "text": "les",
+    "start": 41.23,
+    "end": 41.34,
+    "id": "w112"
+  },
+  {
+    "text": "diamants",
+    "start": 41.34,
+    "end": 41.64,
+    "id": "w113"
+  },
+  {
+    "text": "naturels",
+    "start": 41.64,
+    "end": 41.96,
+    "id": "w114"
+  },
+  {
+    "text": "se",
+    "start": 41.96,
+    "end": 42.1,
+    "id": "w115"
+  },
+  {
+    "text": "revendent",
+    "start": 42.1,
+    "end": 42.66,
+    "id": "w116"
+  },
+  {
+    "text": "25",
+    "start": 42.78,
+    "end": 43.16,
+    "id": "w117"
+  },
+  {
+    "text": "à",
+    "start": 43.16,
+    "end": 43.23,
+    "id": "w118"
+  },
+  {
+    "text": "50",
+    "start": 43.23,
+    "end": 43.66,
+    "id": "w119"
+  },
+  {
+    "text": "%",
+    "start": 43.66,
+    "end": 43.73,
+    "id": "w120"
+  },
+  {
+    "text": "de",
+    "start": 43.73,
+    "end": 43.86,
+    "id": "w121"
+  },
+  {
+    "text": "leur",
+    "start": 44.02,
+    "end": 44.15,
+    "id": "w122"
+  },
+  {
+    "text": "prix",
+    "start": 44.15,
+    "end": 44.43,
+    "id": "w123"
+  },
+  {
+    "text": "de",
+    "start": 44.43,
+    "end": 44.57,
+    "id": "w124"
+  },
+  {
+    "text": "détail.",
+    "start": 44.57,
+    "end": 45.24,
+    "id": "w125"
+  },
+  {
+    "text": "Les",
+    "start": 45.28,
+    "end": 45.46,
+    "id": "w126"
+  },
+  {
+    "text": "deux",
+    "start": 45.46,
+    "end": 45.7,
+    "id": "w127"
+  },
+  {
+    "text": "fourchettes",
+    "start": 45.7,
+    "end": 46.33,
+    "id": "w128"
+  },
+  {
+    "text": "ne",
+    "start": 46.41,
+    "end": 46.48,
+    "id": "w129"
+  },
+  {
+    "text": "sont",
+    "start": 46.48,
+    "end": 46.72,
+    "id": "w130"
+  },
+  {
+    "text": "pas",
+    "start": 46.72,
+    "end": 46.87,
+    "id": "w131"
+  },
+  {
+    "text": "identiques",
+    "start": 46.95,
+    "end": 47.56,
+    "id": "w132"
+  },
+  {
+    "text": "et",
+    "start": 47.56,
+    "end": 47.67,
+    "id": "w133"
+  },
+  {
+    "text": "aucune",
+    "start": 47.67,
+    "end": 47.99,
+    "id": "w134"
+  },
+  {
+    "text": "ne",
+    "start": 47.99,
+    "end": 48.09,
+    "id": "w135"
+  },
+  {
+    "text": "vient",
+    "start": 48.1,
+    "end": 48.37,
+    "id": "w136"
+  },
+  {
+    "text": "d'une",
+    "start": 48.37,
+    "end": 48.56,
+    "id": "w137"
+  },
+  {
+    "text": "étude",
+    "start": 48.74,
+    "end": 48.85,
+    "id": "w138"
+  },
+  {
+    "text": "indépendante.",
+    "start": 49,
+    "end": 49.69,
+    "id": "w139"
+  },
+  {
+    "text": "À",
+    "start": 49.76,
+    "end": 49.83,
+    "id": "w140"
+  },
+  {
+    "text": "propos",
+    "start": 49.83,
+    "end": 50.26,
+    "id": "w141"
+  },
+  {
+    "text": "des",
+    "start": 50.26,
+    "end": 50.46,
+    "id": "w142"
+  },
+  {
+    "text": "diamants",
+    "start": 50.58,
+    "end": 51.03,
+    "id": "w143"
+  },
+  {
+    "text": "d'investissement,",
+    "start": 51.03,
+    "end": 52.36,
+    "id": "w144"
+  },
+  {
+    "text": "l'autorité",
+    "start": 52.36,
+    "end": 52.85,
+    "id": "w145"
+  },
+  {
+    "text": "des",
+    "start": 52.85,
+    "end": 53.01,
+    "id": "w146"
+  },
+  {
+    "text": "marchés",
+    "start": 53.01,
+    "end": 53.34,
+    "id": "w147"
+  },
+  {
+    "text": "financiers",
+    "start": 53.48,
+    "end": 53.88,
+    "id": "w148"
+  },
+  {
+    "text": "conseille",
+    "start": 53.88,
+    "end": 54.17,
+    "id": "w149"
+  },
+  {
+    "text": "de",
+    "start": 54.2,
+    "end": 54.31,
+    "id": "w150"
+  },
+  {
+    "text": "se",
+    "start": 54.31,
+    "end": 54.42,
+    "id": "w151"
+  },
+  {
+    "text": "demander",
+    "start": 54.42,
+    "end": 54.88,
+    "id": "w152"
+  },
+  {
+    "text": "comment",
+    "start": 54.88,
+    "end": 55.24,
+    "id": "w153"
+  },
+  {
+    "text": "la",
+    "start": 55.33,
+    "end": 55.39,
+    "id": "w154"
+  },
+  {
+    "text": "valeur",
+    "start": 55.39,
+    "end": 55.74,
+    "id": "w155"
+  },
+  {
+    "text": "est",
+    "start": 55.74,
+    "end": 55.91,
+    "id": "w156"
+  },
+  {
+    "text": "fixée",
+    "start": 55.91,
+    "end": 56.1,
+    "id": "w157"
+  },
+  {
+    "text": "et",
+    "start": 56.25,
+    "end": 56.3,
+    "id": "w158"
+  },
+  {
+    "text": "de",
+    "start": 56.31,
+    "end": 56.41,
+    "id": "w159"
+  },
+  {
+    "text": "se",
+    "start": 56.41,
+    "end": 56.5,
+    "id": "w160"
+  },
+  {
+    "text": "renseigner",
+    "start": 56.56,
+    "end": 57.09,
+    "id": "w161"
+  },
+  {
+    "text": "sur",
+    "start": 57.09,
+    "end": 57.26,
+    "id": "w162"
+  },
+  {
+    "text": "les",
+    "start": 57.26,
+    "end": 57.43,
+    "id": "w163"
+  },
+  {
+    "text": "conditions",
+    "start": 57.43,
+    "end": 58.01,
+    "id": "w164"
+  },
+  {
+    "text": "de",
+    "start": 58.01,
+    "end": 58.24,
+    "id": "w165"
+  },
+  {
+    "text": "revente.",
+    "start": 58.24,
+    "end": 59.24,
+    "id": "w166"
+  },
+  {
+    "text": "Elle",
+    "start": 59.24,
+    "end": 59.44,
+    "id": "w167"
+  },
+  {
+    "text": "rappelle",
+    "start": 59.44,
+    "end": 59.85,
+    "id": "w168"
+  },
+  {
+    "text": "aussi",
+    "start": 59.85,
+    "end": 60.1,
+    "id": "w169"
+  },
+  {
+    "text": "que",
+    "start": 60.1,
+    "end": 60.25,
+    "id": "w170"
+  },
+  {
+    "text": "ce",
+    "start": 60.25,
+    "end": 60.28,
+    "id": "w171"
+  },
+  {
+    "text": "marché",
+    "start": 60.37,
+    "end": 60.65,
+    "id": "w172"
+  },
+  {
+    "text": "a",
+    "start": 60.65,
+    "end": 60.7,
+    "id": "w173"
+  },
+  {
+    "text": "connu",
+    "start": 60.7,
+    "end": 60.95,
+    "id": "w174"
+  },
+  {
+    "text": "des",
+    "start": 60.95,
+    "end": 61.1,
+    "id": "w175"
+  },
+  {
+    "text": "baisses",
+    "start": 61.1,
+    "end": 61.45,
+    "id": "w176"
+  },
+  {
+    "text": "et",
+    "start": 61.45,
+    "end": 61.54,
+    "id": "w177"
+  },
+  {
+    "text": "en",
+    "start": 61.6,
+    "end": 61.65,
+    "id": "w178"
+  },
+  {
+    "text": "connaîtra",
+    "start": 61.65,
+    "end": 62.1,
+    "id": "w179"
+  },
+  {
+    "text": "encore.",
+    "start": 62.1,
+    "end": 62.52,
+    "id": "w180"
+  },
+  {
+    "text": "Retenez,",
+    "start": 62.64,
+    "end": 63.22,
+    "id": "w181"
+  },
+  {
+    "text": "un",
+    "start": 63.22,
+    "end": 63.34,
+    "id": "w182"
+  },
+  {
+    "text": "diamant",
+    "start": 63.46,
+    "end": 63.8,
+    "id": "w183"
+  },
+  {
+    "text": "se",
+    "start": 63.8,
+    "end": 63.93,
+    "id": "w184"
+  },
+  {
+    "text": "vend",
+    "start": 63.93,
+    "end": 64.19,
+    "id": "w185"
+  },
+  {
+    "text": "cher",
+    "start": 64.19,
+    "end": 64.45,
+    "id": "w186"
+  },
+  {
+    "text": "en",
+    "start": 64.45,
+    "end": 64.54,
+    "id": "w187"
+  },
+  {
+    "text": "vitrine,",
+    "start": 64.69,
+    "end": 65.16,
+    "id": "w188"
+  },
+  {
+    "text": "mais",
+    "start": 65.16,
+    "end": 65.42,
+    "id": "w189"
+  },
+  {
+    "text": "se",
+    "start": 65.42,
+    "end": 65.55,
+    "id": "w190"
+  },
+  {
+    "text": "rachète",
+    "start": 65.55,
+    "end": 65.92,
+    "id": "w191"
+  },
+  {
+    "text": "bien",
+    "start": 65.92,
+    "end": 66.36,
+    "id": "w192"
+  },
+  {
+    "text": "moins",
+    "start": 66.36,
+    "end": 66.57,
+    "id": "w193"
+  },
+  {
+    "text": "cher.",
+    "start": 66.57,
+    "end": 67.05,
+    "id": "w194"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 67.12,
+    "end": 67.59,
+    "id": "w195"
+  },
+  {
+    "text": "en",
+    "start": 67.59,
+    "end": 67.69,
+    "id": "w196"
+  },
+  {
+    "text": "commentaire,",
+    "start": 67.69,
+    "end": 68.37,
+    "id": "w197"
+  },
+  {
+    "text": "achetteuriez-vous",
+    "start": 68.37,
+    "end": 69.26,
+    "id": "w198"
+  },
+  {
+    "text": "à",
+    "start": 69.26,
+    "end": 69.31,
+    "id": "w199"
+  },
+  {
+    "text": "un",
+    "start": 69.31,
+    "end": 69.41,
+    "id": "w200"
+  },
+  {
+    "text": "diamant",
+    "start": 69.41,
+    "end": 69.78,
+    "id": "w201"
+  },
+  {
+    "text": "en",
+    "start": 69.78,
+    "end": 69.88,
+    "id": "w202"
+  },
+  {
+    "text": "pensant",
+    "start": 69.88,
+    "end": 70.25,
+    "id": "w203"
+  },
+  {
+    "text": "le",
+    "start": 70.25,
+    "end": 70.35,
+    "id": "w204"
+  },
+  {
+    "text": "revendre?",
+    "start": 70.35,
+    "end": 71.04,
+    "id": "w205"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 71.04,
+    "end": 72.04,
+    "id": "w206"
+  },
+  {
+    "text": "à",
+    "start": 72.04,
+    "end": 72.09,
+    "id": "w207"
+  },
+  {
+    "text": "Descript",
+    "start": 72.09,
+    "end": 72.5,
+    "id": "w208"
+  },
+  {
+    "text": "Business",
+    "start": 72.5,
+    "end": 72.92,
+    "id": "w209"
+  },
+  {
+    "text": "pour",
+    "start": 72.92,
+    "end": 73.08,
+    "id": "w210"
+  },
+  {
+    "text": "comprendre",
+    "start": 73.17,
+    "end": 73.63,
+    "id": "w211"
+  },
+  {
+    "text": "l'économie",
+    "start": 73.71,
+    "end": 74.17,
+    "id": "w212"
+  },
+  {
+    "text": "en",
+    "start": 74.18,
+    "end": 74.27,
+    "id": "w213"
+  },
+  {
+    "text": "quelques",
+    "start": 74.27,
+    "end": 74.69,
+    "id": "w214"
+  },
+  {
+    "text": "minutes.",
+    "start": 74.69,
+    "end": 75.16,
+    "id": "w215"
+  }
+]

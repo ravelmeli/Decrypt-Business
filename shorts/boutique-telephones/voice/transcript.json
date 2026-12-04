@@ -1,0 +1,1076 @@
+[
+  {
+    "text": "Dans",
+    "start": 0.01,
+    "end": 0.21,
+    "id": "w0"
+  },
+  {
+    "text": "une",
+    "start": 0.21,
+    "end": 0.37,
+    "id": "w1"
+  },
+  {
+    "text": "boutique",
+    "start": 0.37,
+    "end": 0.79,
+    "id": "w2"
+  },
+  {
+    "text": "de",
+    "start": 0.79,
+    "end": 0.85,
+    "id": "w3"
+  },
+  {
+    "text": "téléphone,",
+    "start": 0.91,
+    "end": 1.39,
+    "id": "w4"
+  },
+  {
+    "text": "le",
+    "start": 1.55,
+    "end": 1.65,
+    "id": "w5"
+  },
+  {
+    "text": "produit",
+    "start": 1.65,
+    "end": 2.11,
+    "id": "w6"
+  },
+  {
+    "text": "Vaudette",
+    "start": 2.11,
+    "end": 2.46,
+    "id": "w7"
+  },
+  {
+    "text": "n'est",
+    "start": 2.67,
+    "end": 2.94,
+    "id": "w8"
+  },
+  {
+    "text": "pas",
+    "start": 3.14,
+    "end": 3.26,
+    "id": "w9"
+  },
+  {
+    "text": "celui",
+    "start": 3.26,
+    "end": 3.68,
+    "id": "w10"
+  },
+  {
+    "text": "qui",
+    "start": 3.68,
+    "end": 3.83,
+    "id": "w11"
+  },
+  {
+    "text": "rapporte",
+    "start": 3.83,
+    "end": 4.17,
+    "id": "w12"
+  },
+  {
+    "text": "le",
+    "start": 4.21,
+    "end": 4.28,
+    "id": "w13"
+  },
+  {
+    "text": "plus.",
+    "start": 4.28,
+    "end": 5,
+    "id": "w14"
+  },
+  {
+    "text": "Selon",
+    "start": 5.01,
+    "end": 5.28,
+    "id": "w15"
+  },
+  {
+    "text": "plusieurs",
+    "start": 5.28,
+    "end": 5.78,
+    "id": "w16"
+  },
+  {
+    "text": "sites",
+    "start": 5.78,
+    "end": 6.05,
+    "id": "w17"
+  },
+  {
+    "text": "de",
+    "start": 6.15,
+    "end": 6.17,
+    "id": "w18"
+  },
+  {
+    "text": "professionnels",
+    "start": 6.17,
+    "end": 6.95,
+    "id": "w19"
+  },
+  {
+    "text": "et",
+    "start": 6.95,
+    "end": 7.06,
+    "id": "w20"
+  },
+  {
+    "text": "de",
+    "start": 7.06,
+    "end": 7.17,
+    "id": "w21"
+  },
+  {
+    "text": "négociations,",
+    "start": 7.17,
+    "end": 7.94,
+    "id": "w22"
+  },
+  {
+    "text": "la",
+    "start": 7.94,
+    "end": 8.14,
+    "id": "w23"
+  },
+  {
+    "text": "marge",
+    "start": 8.14,
+    "end": 8.34,
+    "id": "w24"
+  },
+  {
+    "text": "d'un",
+    "start": 8.35,
+    "end": 8.55,
+    "id": "w25"
+  },
+  {
+    "text": "revendeur",
+    "start": 8.55,
+    "end": 9.03,
+    "id": "w26"
+  },
+  {
+    "text": "sur",
+    "start": 9.07,
+    "end": 9.17,
+    "id": "w27"
+  },
+  {
+    "text": "un",
+    "start": 9.21,
+    "end": 9.22,
+    "id": "w28"
+  },
+  {
+    "text": "smartphone",
+    "start": 9.22,
+    "end": 9.6,
+    "id": "w29"
+  },
+  {
+    "text": "neuf",
+    "start": 9.92,
+    "end": 10.16,
+    "id": "w30"
+  },
+  {
+    "text": "est",
+    "start": 10.19,
+    "end": 10.43,
+    "id": "w31"
+  },
+  {
+    "text": "faible.",
+    "start": 10.53,
+    "end": 11,
+    "id": "w32"
+  },
+  {
+    "text": "Sur",
+    "start": 11.01,
+    "end": 11.18,
+    "id": "w33"
+  },
+  {
+    "text": "les",
+    "start": 11.18,
+    "end": 11.36,
+    "id": "w34"
+  },
+  {
+    "text": "accessoires,",
+    "start": 11.36,
+    "end": 12.05,
+    "id": "w35"
+  },
+  {
+    "text": "coq,",
+    "start": 12.15,
+    "end": 12.39,
+    "id": "w36"
+  },
+  {
+    "text": "écouteurs",
+    "start": 12.55,
+    "end": 12.98,
+    "id": "w37"
+  },
+  {
+    "text": "et",
+    "start": 12.98,
+    "end": 13.1,
+    "id": "w38"
+  },
+  {
+    "text": "chargeurs,",
+    "start": 13.1,
+    "end": 13.76,
+    "id": "w39"
+  },
+  {
+    "text": "elles",
+    "start": 13.76,
+    "end": 13.94,
+    "id": "w40"
+  },
+  {
+    "text": "seraient",
+    "start": 14.14,
+    "end": 14.54,
+    "id": "w41"
+  },
+  {
+    "text": "nettement",
+    "start": 14.54,
+    "end": 15.08,
+    "id": "w42"
+  },
+  {
+    "text": "plus",
+    "start": 15.08,
+    "end": 15.29,
+    "id": "w43"
+  },
+  {
+    "text": "élevées.",
+    "start": 15.38,
+    "end": 16,
+    "id": "w44"
+  },
+  {
+    "text": "Ces",
+    "start": 16.01,
+    "end": 16.14,
+    "id": "w45"
+  },
+  {
+    "text": "sites",
+    "start": 16.14,
+    "end": 16.38,
+    "id": "w46"
+  },
+  {
+    "text": "ne",
+    "start": 16.38,
+    "end": 16.47,
+    "id": "w47"
+  },
+  {
+    "text": "donnent",
+    "start": 16.47,
+    "end": 16.8,
+    "id": "w48"
+  },
+  {
+    "text": "pas",
+    "start": 16.8,
+    "end": 16.94,
+    "id": "w49"
+  },
+  {
+    "text": "de",
+    "start": 16.94,
+    "end": 17.03,
+    "id": "w50"
+  },
+  {
+    "text": "sources",
+    "start": 17.03,
+    "end": 17.36,
+    "id": "w51"
+  },
+  {
+    "text": "et",
+    "start": 17.36,
+    "end": 17.39,
+    "id": "w52"
+  },
+  {
+    "text": "leurs",
+    "start": 17.55,
+    "end": 17.69,
+    "id": "w53"
+  },
+  {
+    "text": "chiffres",
+    "start": 17.69,
+    "end": 18.07,
+    "id": "w54"
+  },
+  {
+    "text": "ne",
+    "start": 18.07,
+    "end": 18.16,
+    "id": "w55"
+  },
+  {
+    "text": "concordent",
+    "start": 18.16,
+    "end": 18.63,
+    "id": "w56"
+  },
+  {
+    "text": "pas.",
+    "start": 18.67,
+    "end": 18.94,
+    "id": "w57"
+  },
+  {
+    "text": "Je",
+    "start": 18.94,
+    "end": 19.13,
+    "id": "w58"
+  },
+  {
+    "text": "n'en",
+    "start": 19.13,
+    "end": 19.26,
+    "id": "w59"
+  },
+  {
+    "text": "cite",
+    "start": 19.26,
+    "end": 19.41,
+    "id": "w60"
+  },
+  {
+    "text": "donc",
+    "start": 19.44,
+    "end": 19.62,
+    "id": "w61"
+  },
+  {
+    "text": "aucun.",
+    "start": 19.62,
+    "end": 20,
+    "id": "w62"
+  },
+  {
+    "text": "Le",
+    "start": 20.01,
+    "end": 20.14,
+    "id": "w63"
+  },
+  {
+    "text": "raisonnement",
+    "start": 20.14,
+    "end": 20.97,
+    "id": "w64"
+  },
+  {
+    "text": "reste",
+    "start": 20.97,
+    "end": 21.33,
+    "id": "w65"
+  },
+  {
+    "text": "simple.",
+    "start": 21.33,
+    "end": 22,
+    "id": "w66"
+  },
+  {
+    "text": "Le",
+    "start": 22,
+    "end": 22.12,
+    "id": "w67"
+  },
+  {
+    "text": "téléphone",
+    "start": 22.12,
+    "end": 22.7,
+    "id": "w68"
+  },
+  {
+    "text": "fait",
+    "start": 22.7,
+    "end": 22.94,
+    "id": "w69"
+  },
+  {
+    "text": "venir",
+    "start": 22.95,
+    "end": 23.27,
+    "id": "w70"
+  },
+  {
+    "text": "le",
+    "start": 23.27,
+    "end": 23.35,
+    "id": "w71"
+  },
+  {
+    "text": "client.",
+    "start": 23.38,
+    "end": 24,
+    "id": "w72"
+  },
+  {
+    "text": "L'accessoire",
+    "start": 24,
+    "end": 24.62,
+    "id": "w73"
+  },
+  {
+    "text": "fait",
+    "start": 25,
+    "end": 25.19,
+    "id": "w74"
+  },
+  {
+    "text": "la",
+    "start": 25.19,
+    "end": 25.34,
+    "id": "w75"
+  },
+  {
+    "text": "marge.",
+    "start": 25.34,
+    "end": 26,
+    "id": "w76"
+  },
+  {
+    "text": "Un",
+    "start": 26.01,
+    "end": 26.1,
+    "id": "w77"
+  },
+  {
+    "text": "smartphone",
+    "start": 26.1,
+    "end": 26.56,
+    "id": "w78"
+  },
+  {
+    "text": "se",
+    "start": 26.65,
+    "end": 26.69,
+    "id": "w79"
+  },
+  {
+    "text": "compare",
+    "start": 26.69,
+    "end": 27.03,
+    "id": "w80"
+  },
+  {
+    "text": "partout",
+    "start": 27.03,
+    "end": 27.37,
+    "id": "w81"
+  },
+  {
+    "text": "en",
+    "start": 27.37,
+    "end": 27.39,
+    "id": "w82"
+  },
+  {
+    "text": "ligne,",
+    "start": 27.55,
+    "end": 27.74,
+    "id": "w83"
+  },
+  {
+    "text": "ce",
+    "start": 27.82,
+    "end": 27.91,
+    "id": "w84"
+  },
+  {
+    "text": "qui",
+    "start": 27.91,
+    "end": 28.06,
+    "id": "w85"
+  },
+  {
+    "text": "laisse",
+    "start": 28.06,
+    "end": 28.32,
+    "id": "w86"
+  },
+  {
+    "text": "peu",
+    "start": 28.35,
+    "end": 28.46,
+    "id": "w87"
+  },
+  {
+    "text": "de",
+    "start": 28.46,
+    "end": 28.67,
+    "id": "w88"
+  },
+  {
+    "text": "marge",
+    "start": 28.67,
+    "end": 28.84,
+    "id": "w89"
+  },
+  {
+    "text": "de",
+    "start": 28.84,
+    "end": 28.94,
+    "id": "w90"
+  },
+  {
+    "text": "manœuvre",
+    "start": 28.94,
+    "end": 29.31,
+    "id": "w91"
+  },
+  {
+    "text": "revendeur.",
+    "start": 29.35,
+    "end": 30,
+    "id": "w92"
+  },
+  {
+    "text": "Un",
+    "start": 30.01,
+    "end": 30.12,
+    "id": "w93"
+  },
+  {
+    "text": "petit",
+    "start": 30.12,
+    "end": 30.43,
+    "id": "w94"
+  },
+  {
+    "text": "accessoire",
+    "start": 30.43,
+    "end": 31.04,
+    "id": "w95"
+  },
+  {
+    "text": "se",
+    "start": 31.04,
+    "end": 31.16,
+    "id": "w96"
+  },
+  {
+    "text": "compare",
+    "start": 31.16,
+    "end": 31.59,
+    "id": "w97"
+  },
+  {
+    "text": "beaucoup",
+    "start": 31.59,
+    "end": 32.08,
+    "id": "w98"
+  },
+  {
+    "text": "moins",
+    "start": 32.08,
+    "end": 32.39,
+    "id": "w99"
+  },
+  {
+    "text": "et",
+    "start": 32.39,
+    "end": 32.46,
+    "id": "w100"
+  },
+  {
+    "text": "il",
+    "start": 32.46,
+    "end": 32.67,
+    "id": "w101"
+  },
+  {
+    "text": "se",
+    "start": 32.67,
+    "end": 32.75,
+    "id": "w102"
+  },
+  {
+    "text": "propose",
+    "start": 32.75,
+    "end": 33.18,
+    "id": "w103"
+  },
+  {
+    "text": "au",
+    "start": 33.18,
+    "end": 33.28,
+    "id": "w104"
+  },
+  {
+    "text": "comptoir",
+    "start": 33.34,
+    "end": 33.68,
+    "id": "w105"
+  },
+  {
+    "text": "au",
+    "start": 33.8,
+    "end": 33.9,
+    "id": "w106"
+  },
+  {
+    "text": "moment",
+    "start": 33.92,
+    "end": 34.28,
+    "id": "w107"
+  },
+  {
+    "text": "de",
+    "start": 34.28,
+    "end": 34.4,
+    "id": "w108"
+  },
+  {
+    "text": "payer.",
+    "start": 34.4,
+    "end": 35,
+    "id": "w109"
+  },
+  {
+    "text": "Un",
+    "start": 35.01,
+    "end": 35.08,
+    "id": "w110"
+  },
+  {
+    "text": "site",
+    "start": 35.08,
+    "end": 35.23,
+    "id": "w111"
+  },
+  {
+    "text": "de",
+    "start": 35.26,
+    "end": 35.32,
+    "id": "w112"
+  },
+  {
+    "text": "négociations",
+    "start": 35.32,
+    "end": 35.81,
+    "id": "w113"
+  },
+  {
+    "text": "relève",
+    "start": 35.81,
+    "end": 36.05,
+    "id": "w114"
+  },
+  {
+    "text": "d'ailleurs",
+    "start": 36.05,
+    "end": 36.38,
+    "id": "w115"
+  },
+  {
+    "text": "que",
+    "start": 36.55,
+    "end": 36.58,
+    "id": "w116"
+  },
+  {
+    "text": "les",
+    "start": 36.58,
+    "end": 36.7,
+    "id": "w117"
+  },
+  {
+    "text": "enseignes",
+    "start": 36.7,
+    "end": 37.06,
+    "id": "w118"
+  },
+  {
+    "text": "les",
+    "start": 37.06,
+    "end": 37.18,
+    "id": "w119"
+  },
+  {
+    "text": "offrent",
+    "start": 37.18,
+    "end": 37.46,
+    "id": "w120"
+  },
+  {
+    "text": "facilement",
+    "start": 37.46,
+    "end": 37.94,
+    "id": "w121"
+  },
+  {
+    "text": "en",
+    "start": 37.94,
+    "end": 38.14,
+    "id": "w122"
+  },
+  {
+    "text": "fin",
+    "start": 38.14,
+    "end": 38.28,
+    "id": "w123"
+  },
+  {
+    "text": "de",
+    "start": 38.28,
+    "end": 38.39,
+    "id": "w124"
+  },
+  {
+    "text": "discussion",
+    "start": 38.39,
+    "end": 39,
+    "id": "w125"
+  },
+  {
+    "text": "pour",
+    "start": 39,
+    "end": 39.17,
+    "id": "w126"
+  },
+  {
+    "text": "conclure",
+    "start": 39.21,
+    "end": 39.53,
+    "id": "w127"
+  },
+  {
+    "text": "la",
+    "start": 39.53,
+    "end": 39.61,
+    "id": "w128"
+  },
+  {
+    "text": "vente.",
+    "start": 39.61,
+    "end": 40,
+    "id": "w129"
+  },
+  {
+    "text": "Cela",
+    "start": 40.01,
+    "end": 40.26,
+    "id": "w130"
+  },
+  {
+    "text": "suggère",
+    "start": 40.27,
+    "end": 40.7,
+    "id": "w131"
+  },
+  {
+    "text": "une",
+    "start": 40.73,
+    "end": 40.94,
+    "id": "w132"
+  },
+  {
+    "text": "marge",
+    "start": 40.94,
+    "end": 41.27,
+    "id": "w133"
+  },
+  {
+    "text": "confortable",
+    "start": 41.27,
+    "end": 42.02,
+    "id": "w134"
+  },
+  {
+    "text": "sans",
+    "start": 42.02,
+    "end": 42.29,
+    "id": "w135"
+  },
+  {
+    "text": "permettre",
+    "start": 42.29,
+    "end": 42.91,
+    "id": "w136"
+  },
+  {
+    "text": "de",
+    "start": 42.91,
+    "end": 42.94,
+    "id": "w137"
+  },
+  {
+    "text": "la",
+    "start": 43.14,
+    "end": 43.17,
+    "id": "w138"
+  },
+  {
+    "text": "chiffrer.",
+    "start": 43.17,
+    "end": 44,
+    "id": "w139"
+  },
+  {
+    "text": "Retenez,",
+    "start": 44.01,
+    "end": 44.78,
+    "id": "w140"
+  },
+  {
+    "text": "le",
+    "start": 44.78,
+    "end": 44.95,
+    "id": "w141"
+  },
+  {
+    "text": "téléphone",
+    "start": 44.95,
+    "end": 45.74,
+    "id": "w142"
+  },
+  {
+    "text": "attire",
+    "start": 45.74,
+    "end": 46.26,
+    "id": "w143"
+  },
+  {
+    "text": "le",
+    "start": 46.26,
+    "end": 46.43,
+    "id": "w144"
+  },
+  {
+    "text": "client",
+    "start": 46.43,
+    "end": 46.94,
+    "id": "w145"
+  },
+  {
+    "text": "et",
+    "start": 46.94,
+    "end": 47.14,
+    "id": "w146"
+  },
+  {
+    "text": "c'est",
+    "start": 47.14,
+    "end": 47.41,
+    "id": "w147"
+  },
+  {
+    "text": "autour",
+    "start": 47.41,
+    "end": 47.68,
+    "id": "w148"
+  },
+  {
+    "text": "de",
+    "start": 47.8,
+    "end": 47.9,
+    "id": "w149"
+  },
+  {
+    "text": "lui",
+    "start": 47.92,
+    "end": 48.09,
+    "id": "w150"
+  },
+  {
+    "text": "que",
+    "start": 48.09,
+    "end": 48.27,
+    "id": "w151"
+  },
+  {
+    "text": "la",
+    "start": 48.27,
+    "end": 48.39,
+    "id": "w152"
+  },
+  {
+    "text": "marge",
+    "start": 48.39,
+    "end": 48.62,
+    "id": "w153"
+  },
+  {
+    "text": "serait",
+    "start": 48.92,
+    "end": 49.06,
+    "id": "w154"
+  },
+  {
+    "text": "la",
+    "start": 49.06,
+    "end": 49.19,
+    "id": "w155"
+  },
+  {
+    "text": "plus",
+    "start": 49.19,
+    "end": 49.43,
+    "id": "w156"
+  },
+  {
+    "text": "forte.",
+    "start": 49.53,
+    "end": 50,
+    "id": "w157"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 50.01,
+    "end": 50.56,
+    "id": "w158"
+  },
+  {
+    "text": "en",
+    "start": 50.65,
+    "end": 50.7,
+    "id": "w159"
+  },
+  {
+    "text": "commentaire,",
+    "start": 50.72,
+    "end": 51.6,
+    "id": "w160"
+  },
+  {
+    "text": "combien",
+    "start": 51.6,
+    "end": 52.08,
+    "id": "w161"
+  },
+  {
+    "text": "d'accessoires",
+    "start": 52.08,
+    "end": 52.94,
+    "id": "w162"
+  },
+  {
+    "text": "avez-vous",
+    "start": 52.94,
+    "end": 53.54,
+    "id": "w163"
+  },
+  {
+    "text": "acheté",
+    "start": 53.54,
+    "end": 53.94,
+    "id": "w164"
+  },
+  {
+    "text": "avec",
+    "start": 53.94,
+    "end": 54.17,
+    "id": "w165"
+  },
+  {
+    "text": "votre",
+    "start": 54.21,
+    "end": 54.55,
+    "id": "w166"
+  },
+  {
+    "text": "dernier",
+    "start": 54.55,
+    "end": 55.03,
+    "id": "w167"
+  },
+  {
+    "text": "téléphone?",
+    "start": 55.19,
+    "end": 56,
+    "id": "w168"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 56.01,
+    "end": 56.55,
+    "id": "w169"
+  },
+  {
+    "text": "à",
+    "start": 56.55,
+    "end": 56.56,
+    "id": "w170"
+  },
+  {
+    "text": "Décrit",
+    "start": 56.63,
+    "end": 56.85,
+    "id": "w171"
+  },
+  {
+    "text": "Business",
+    "start": 56.91,
+    "end": 57.24,
+    "id": "w172"
+  },
+  {
+    "text": "pour",
+    "start": 57.24,
+    "end": 57.38,
+    "id": "w173"
+  },
+  {
+    "text": "comprendre",
+    "start": 57.55,
+    "end": 57.91,
+    "id": "w174"
+  },
+  {
+    "text": "l'économie",
+    "start": 57.91,
+    "end": 58.36,
+    "id": "w175"
+  },
+  {
+    "text": "en",
+    "start": 58.36,
+    "end": 58.45,
+    "id": "w176"
+  },
+  {
+    "text": "quelques",
+    "start": 58.45,
+    "end": 58.83,
+    "id": "w177"
+  },
+  {
+    "text": "minutes.",
+    "start": 58.83,
+    "end": 59.46,
+    "id": "w178"
+  }
+]

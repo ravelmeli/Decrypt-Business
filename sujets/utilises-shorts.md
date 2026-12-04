@@ -15,3 +15,5 @@ Source : `idees-shorts.md` (65 sujets numérotés, réservés aux Shorts). Alert
 | 2026-12-02 | n°56 Usine textile (`shorts/usine-textile`) | lot 5 (choisi) | 2/3 (cycle 3) |
 | 2026-12-03 | Actualité : le chômage à 8,2 % au 3e trimestre 2026 (`shorts/chomage-t3-2026`) | lot 6 (actualité, validé par l'utilisateur) | 3/3 (cycle 3) |
 | 2026-12-03 | Actualité : plus de 71 000 défaillances d'entreprises (`shorts/defaillances-2026`) | lot 6 (actualité, ajouté à la demande de l'utilisateur) | hors cycle, le cycle 4 reprend ensuite avec le 1/3 |
+| 2026-12-04 | n°80 Diamant (`shorts/diamant-revente`) | lot 7 (choisi) | 1/3 (cycle 4) |
+| 2026-12-04 | n°90 Boutique de téléphones (`shorts/boutique-telephones`) | lot 7 (choisi, traité sans chiffres de marge faute de source) | 2/3 (cycle 4) |
