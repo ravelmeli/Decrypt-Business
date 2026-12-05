@@ -17,3 +17,5 @@ Source : `idees-shorts.md` (65 sujets numérotés, réservés aux Shorts). Alert
 | 2026-12-03 | Actualité : plus de 71 000 défaillances d'entreprises (`shorts/defaillances-2026`) | lot 6 (actualité, ajouté à la demande de l'utilisateur) | hors cycle, le cycle 4 reprend ensuite avec le 1/3 |
 | 2026-12-04 | n°80 Diamant (`shorts/diamant-revente`) | lot 7 (choisi) | 1/3 (cycle 4) |
 | 2026-12-04 | n°90 Boutique de téléphones (`shorts/boutique-telephones`) | lot 7 (choisi, traité sans chiffres de marge faute de source) | 2/3 (cycle 4) |
+| 2026-12-05 | Actualité : Black Friday 2026, record en ligne aux États-Unis (`shorts/blackfriday-2026`) | lot 8 (actualité, validé par l'utilisateur) | 3/3 (cycle 4) |
+| 2026-12-05 | Actualité : pouvoir d'achat des ménages en baisse, prévision Insee (`shorts/pouvoir-achat-2026`) | lot 8 (actualité, ajouté à la demande de l'utilisateur) | hors cycle, le cycle 5 reprend ensuite avec le 1/3 |
