@@ -1,0 +1,1976 @@
+[
+{
+"line": 0,
+"t": "Un",
+"s": 0.0,
+"e": 0.12,
+"matched": true
+},
+{
+"line": 0,
+"t": "litre",
+"s": 0.12,
+"e": 0.33,
+"matched": true
+},
+{
+"line": 0,
+"t": "d'eau",
+"s": 0.33,
+"e": 0.733,
+"matched": true
+},
+{
+"line": 0,
+"t": "du",
+"s": 0.733,
+"e": 0.853,
+"matched": true
+},
+{
+"line": 0,
+"t": "robinet",
+"s": 0.853,
+"e": 1.345,
+"matched": true
+},
+{
+"line": 0,
+"t": "coûte",
+"s": 1.345,
+"e": 1.57,
+"matched": true
+},
+{
+"line": 0,
+"t": "environ",
+"s": 1.57,
+"e": 2.16,
+"matched": true
+},
+{
+"line": 0,
+"t": "un",
+"s": 2.16,
+"e": 2.28,
+"matched": true
+},
+{
+"line": 0,
+"t": "demi-centime",
+"s": 2.28,
+"e": 2.635,
+"matched": true
+},
+{
+"line": 0,
+"t": ":",
+"s": 2.635,
+"e": 2.99,
+"matched": false
+},
+{
+"line": 0,
+"t": "en",
+"s": 2.99,
+"e": 3.11,
+"matched": true
+},
+{
+"line": 0,
+"t": "bouteille,",
+"s": 3.11,
+"e": 3.73,
+"matched": true
+},
+{
+"line": 0,
+"t": "il",
+"s": 3.73,
+"e": 3.851,
+"matched": true
+},
+{
+"line": 0,
+"t": "peut",
+"s": 3.851,
+"e": 4.12,
+"matched": true
+},
+{
+"line": 0,
+"t": "coûter",
+"s": 4.12,
+"e": 4.57,
+"matched": true
+},
+{
+"line": 0,
+"t": "plus",
+"s": 4.57,
+"e": 4.73,
+"matched": true
+},
+{
+"line": 0,
+"t": "de",
+"s": 4.73,
+"e": 4.955,
+"matched": true
+},
+{
+"line": 0,
+"t": "quarante",
+"s": 4.955,
+"e": 5.197,
+"matched": false
+},
+{
+"line": 0,
+"t": "fois",
+"s": 5.197,
+"e": 5.495,
+"matched": true
+},
+{
+"line": 0,
+"t": "plus.",
+"s": 5.495,
+"e": 5.93,
+"matched": true
+},
+{
+"line": 1,
+"t": "Selon",
+"s": 6.76,
+"e": 6.88,
+"matched": false
+},
+{
+"line": 1,
+"t": "l'observatoire",
+"s": 6.88,
+"e": 7.0,
+"matched": false
+},
+{
+"line": 1,
+"t": "national",
+"s": 7.0,
+"e": 7.28,
+"matched": true
+},
+{
+"line": 1,
+"t": "des",
+"s": 7.28,
+"e": 7.729,
+"matched": true
+},
+{
+"line": 1,
+"t": "services",
+"s": 7.729,
+"e": 8.11,
+"matched": true
+},
+{
+"line": 1,
+"t": "d'eau,",
+"s": 8.11,
+"e": 8.576,
+"matched": true
+},
+{
+"line": 1,
+"t": "le",
+"s": 8.576,
+"e": 8.696,
+"matched": true
+},
+{
+"line": 1,
+"t": "prix",
+"s": 8.696,
+"e": 8.965,
+"matched": true
+},
+{
+"line": 1,
+"t": "moyen",
+"s": 8.965,
+"e": 9.165,
+"matched": true
+},
+{
+"line": 1,
+"t": "est",
+"s": 9.165,
+"e": 9.362,
+"matched": true
+},
+{
+"line": 1,
+"t": "d'environ",
+"s": 9.362,
+"e": 9.72,
+"matched": true
+},
+{
+"line": 1,
+"t": "quatre",
+"s": 9.72,
+"e": 10.25,
+"matched": false
+},
+{
+"line": 1,
+"t": "euros",
+"s": 10.25,
+"e": 10.665,
+"matched": false
+},
+{
+"line": 1,
+"t": "soixante-dix",
+"s": 10.665,
+"e": 11.065,
+"matched": false
+},
+{
+"line": 1,
+"t": "à",
+"s": 11.065,
+"e": 11.34,
+"matched": true
+},
+{
+"line": 1,
+"t": "quatre",
+"s": 11.34,
+"e": 11.575,
+"matched": false
+},
+{
+"line": 1,
+"t": "euros",
+"s": 11.575,
+"e": 11.8,
+"matched": false
+},
+{
+"line": 1,
+"t": "quatre-vingt-dix",
+"s": 11.8,
+"e": 11.945,
+"matched": false
+},
+{
+"line": 1,
+"t": "le",
+"s": 11.945,
+"e": 12.28,
+"matched": true
+},
+{
+"line": 1,
+"t": "mètre",
+"s": 12.28,
+"e": 12.46,
+"matched": true
+},
+{
+"line": 1,
+"t": "cube,",
+"s": 12.46,
+"e": 12.91,
+"matched": true
+},
+{
+"line": 1,
+"t": "assainissement",
+"s": 12.91,
+"e": 13.845,
+"matched": true
+},
+{
+"line": 1,
+"t": "compris.",
+"s": 13.845,
+"e": 14.71,
+"matched": true
+},
+{
+"line": 2,
+"t": "Un",
+"s": 15.41,
+"e": 15.53,
+"matched": false
+},
+{
+"line": 2,
+"t": "mètre",
+"s": 15.53,
+"e": 15.71,
+"matched": true
+},
+{
+"line": 2,
+"t": "cube,",
+"s": 15.71,
+"e": 16.015,
+"matched": true
+},
+{
+"line": 2,
+"t": "c'est",
+"s": 16.015,
+"e": 16.38,
+"matched": true
+},
+{
+"line": 2,
+"t": "mille",
+"s": 16.38,
+"e": 16.566,
+"matched": true
+},
+{
+"line": 2,
+"t": "litres",
+"s": 16.566,
+"e": 16.837,
+"matched": true
+},
+{
+"line": 2,
+"t": ":",
+"s": 16.837,
+"e": 17.15,
+"matched": false
+},
+{
+"line": 2,
+"t": "cela",
+"s": 17.15,
+"e": 17.42,
+"matched": true
+},
+{
+"line": 2,
+"t": "fait",
+"s": 17.42,
+"e": 17.61,
+"matched": true
+},
+{
+"line": 2,
+"t": "donc",
+"s": 17.61,
+"e": 17.805,
+"matched": true
+},
+{
+"line": 2,
+"t": "environ",
+"s": 17.805,
+"e": 18.215,
+"matched": true
+},
+{
+"line": 2,
+"t": "un",
+"s": 18.215,
+"e": 18.535,
+"matched": true
+},
+{
+"line": 2,
+"t": "demi-centime",
+"s": 18.535,
+"e": 19.04,
+"matched": true
+},
+{
+"line": 2,
+"t": "le",
+"s": 19.04,
+"e": 19.23,
+"matched": true
+},
+{
+"line": 2,
+"t": "litre.",
+"s": 19.23,
+"e": 20.72,
+"matched": true
+},
+{
+"line": 3,
+"t": "Côté",
+"s": 21.075,
+"e": 21.195,
+"matched": false
+},
+{
+"line": 3,
+"t": "bouteilles,",
+"s": 21.195,
+"e": 21.315,
+"matched": false
+},
+{
+"line": 3,
+"t": "des",
+"s": 21.315,
+"e": 21.435,
+"matched": true
+},
+{
+"line": 3,
+"t": "comparatifs",
+"s": 21.435,
+"e": 21.59,
+"matched": true
+},
+{
+"line": 3,
+"t": "grand",
+"s": 21.59,
+"e": 21.866,
+"matched": false
+},
+{
+"line": 3,
+"t": "public",
+"s": 21.866,
+"e": 22.265,
+"matched": false
+},
+{
+"line": 3,
+"t": "donnent",
+"s": 22.265,
+"e": 22.632,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 22.632,
+"e": 22.84,
+"matched": true
+},
+{
+"line": 3,
+"t": "vingt",
+"s": 22.84,
+"e": 23.105,
+"matched": false
+},
+{
+"line": 3,
+"t": "centimes",
+"s": 23.105,
+"e": 23.405,
+"matched": true
+},
+{
+"line": 3,
+"t": "le",
+"s": 23.405,
+"e": 23.735,
+"matched": true
+},
+{
+"line": 3,
+"t": "litre",
+"s": 23.735,
+"e": 23.95,
+"matched": true
+},
+{
+"line": 3,
+"t": "pour",
+"s": 23.95,
+"e": 24.21,
+"matched": true
+},
+{
+"line": 3,
+"t": "les",
+"s": 24.21,
+"e": 24.33,
+"matched": true
+},
+{
+"line": 3,
+"t": "premiers",
+"s": 24.33,
+"e": 24.49,
+"matched": true
+},
+{
+"line": 3,
+"t": "prix",
+"s": 24.49,
+"e": 24.885,
+"matched": true
+},
+{
+"line": 3,
+"t": "à",
+"s": 24.885,
+"e": 25.07,
+"matched": true
+},
+{
+"line": 3,
+"t": "plus",
+"s": 25.07,
+"e": 25.19,
+"matched": true
+},
+{
+"line": 3,
+"t": "d'un",
+"s": 25.19,
+"e": 25.385,
+"matched": false
+},
+{
+"line": 3,
+"t": "euro",
+"s": 25.385,
+"e": 25.573,
+"matched": false
+},
+{
+"line": 3,
+"t": "cinquante",
+"s": 25.573,
+"e": 25.85,
+"matched": false
+},
+{
+"line": 3,
+"t": "pour",
+"s": 25.85,
+"e": 25.975,
+"matched": true
+},
+{
+"line": 3,
+"t": "les",
+"s": 25.975,
+"e": 26.104,
+"matched": true
+},
+{
+"line": 3,
+"t": "marques",
+"s": 26.104,
+"e": 26.575,
+"matched": true
+},
+{
+"line": 3,
+"t": "premium.",
+"s": 26.575,
+"e": 27.045,
+"matched": false
+},
+{
+"line": 4,
+"t": "Ces",
+"s": 27.515,
+"e": 27.635,
+"matched": false
+},
+{
+"line": 4,
+"t": "comparatifs",
+"s": 27.635,
+"e": 27.755,
+"matched": false
+},
+{
+"line": 4,
+"t": "ne",
+"s": 27.755,
+"e": 27.875,
+"matched": true
+},
+{
+"line": 4,
+"t": "citent",
+"s": 27.875,
+"e": 27.995,
+"matched": true
+},
+{
+"line": 4,
+"t": "pas",
+"s": 27.995,
+"e": 28.115,
+"matched": true
+},
+{
+"line": 4,
+"t": "leurs",
+"s": 28.115,
+"e": 28.515,
+"matched": true
+},
+{
+"line": 4,
+"t": "sources",
+"s": 28.515,
+"e": 28.715,
+"matched": true
+},
+{
+"line": 4,
+"t": ":",
+"s": 28.715,
+"e": 28.985,
+"matched": false
+},
+{
+"line": 4,
+"t": "ce",
+"s": 28.985,
+"e": 29.155,
+"matched": true
+},
+{
+"line": 4,
+"t": "sont",
+"s": 29.155,
+"e": 29.335,
+"matched": true
+},
+{
+"line": 4,
+"t": "des",
+"s": 29.335,
+"e": 29.6,
+"matched": true
+},
+{
+"line": 4,
+"t": "ordres",
+"s": 29.6,
+"e": 30.017,
+"matched": true
+},
+{
+"line": 4,
+"t": "de",
+"s": 30.017,
+"e": 30.173,
+"matched": true
+},
+{
+"line": 4,
+"t": "grandeur.",
+"s": 30.173,
+"e": 30.945,
+"matched": true
+},
+{
+"line": 5,
+"t": "Pour",
+"s": 31.655,
+"e": 31.775,
+"matched": false
+},
+{
+"line": 5,
+"t": "une",
+"s": 31.775,
+"e": 31.895,
+"matched": false
+},
+{
+"line": 5,
+"t": "bouteille",
+"s": 31.895,
+"e": 32.02,
+"matched": true
+},
+{
+"line": 5,
+"t": "à",
+"s": 32.02,
+"e": 32.195,
+"matched": true
+},
+{
+"line": 5,
+"t": "vingt",
+"s": 32.195,
+"e": 32.35,
+"matched": false
+},
+{
+"line": 5,
+"t": "centimes",
+"s": 32.35,
+"e": 32.795,
+"matched": true
+},
+{
+"line": 5,
+"t": "le",
+"s": 32.795,
+"e": 32.915,
+"matched": true
+},
+{
+"line": 5,
+"t": "litre,",
+"s": 32.915,
+"e": 33.175,
+"matched": true
+},
+{
+"line": 5,
+"t": "l'écart",
+"s": 33.175,
+"e": 33.6,
+"matched": true
+},
+{
+"line": 5,
+"t": "avec",
+"s": 33.6,
+"e": 33.81,
+"matched": true
+},
+{
+"line": 5,
+"t": "le",
+"s": 33.81,
+"e": 33.953,
+"matched": true
+},
+{
+"line": 5,
+"t": "robinet",
+"s": 33.953,
+"e": 34.414,
+"matched": true
+},
+{
+"line": 5,
+"t": "dépasse",
+"s": 34.414,
+"e": 34.82,
+"matched": true
+},
+{
+"line": 5,
+"t": "déjà",
+"s": 34.82,
+"e": 35.13,
+"matched": true
+},
+{
+"line": 5,
+"t": "quarante",
+"s": 35.13,
+"e": 35.46,
+"matched": false
+},
+{
+"line": 5,
+"t": "fois",
+"s": 35.46,
+"e": 35.765,
+"matched": true
+},
+{
+"line": 5,
+"t": ":",
+"s": 35.765,
+"e": 35.885,
+"matched": false
+},
+{
+"line": 5,
+"t": "c'est",
+"s": 35.885,
+"e": 36.26,
+"matched": true
+},
+{
+"line": 5,
+"t": "mon",
+"s": 36.26,
+"e": 36.38,
+"matched": true
+},
+{
+"line": 5,
+"t": "calcul.",
+"s": 36.38,
+"e": 36.86,
+"matched": true
+},
+{
+"line": 6,
+"t": "Les",
+"s": 37.59,
+"e": 37.71,
+"matched": false
+},
+{
+"line": 6,
+"t": "Français",
+"s": 37.71,
+"e": 37.83,
+"matched": false
+},
+{
+"line": 6,
+"t": "boiraient",
+"s": 37.83,
+"e": 38.127,
+"matched": true
+},
+{
+"line": 6,
+"t": "environ",
+"s": 38.127,
+"e": 38.46,
+"matched": true
+},
+{
+"line": 6,
+"t": "cent",
+"s": 38.46,
+"e": 38.705,
+"matched": false
+},
+{
+"line": 6,
+"t": "trente-cinq",
+"s": 38.705,
+"e": 39.18,
+"matched": false
+},
+{
+"line": 6,
+"t": "litres",
+"s": 39.18,
+"e": 39.47,
+"matched": true
+},
+{
+"line": 6,
+"t": "d'eau",
+"s": 39.47,
+"e": 39.74,
+"matched": true
+},
+{
+"line": 6,
+"t": "en",
+"s": 39.74,
+"e": 40.142,
+"matched": true
+},
+{
+"line": 6,
+"t": "bouteille",
+"s": 40.142,
+"e": 40.48,
+"matched": false
+},
+{
+"line": 6,
+"t": "par",
+"s": 40.48,
+"e": 40.612,
+"matched": true
+},
+{
+"line": 6,
+"t": "an,",
+"s": 40.612,
+"e": 40.756,
+"matched": true
+},
+{
+"line": 6,
+"t": "selon",
+"s": 40.756,
+"e": 41.065,
+"matched": true
+},
+{
+"line": 6,
+"t": "une",
+"s": 41.065,
+"e": 41.185,
+"matched": true
+},
+{
+"line": 6,
+"t": "estimation",
+"s": 41.185,
+"e": 41.735,
+"matched": true
+},
+{
+"line": 6,
+"t": "reprise",
+"s": 41.735,
+"e": 42.17,
+"matched": true
+},
+{
+"line": 6,
+"t": "par",
+"s": 42.17,
+"e": 42.29,
+"matched": true
+},
+{
+"line": 6,
+"t": "la",
+"s": 42.29,
+"e": 42.425,
+"matched": true
+},
+{
+"line": 6,
+"t": "Fondation",
+"s": 42.425,
+"e": 42.935,
+"matched": true
+},
+{
+"line": 6,
+"t": "Jean-Jaurès.",
+"s": 42.935,
+"e": 43.625,
+"matched": false
+},
+{
+"line": 7,
+"t": "À",
+"s": 44.13,
+"e": 44.267,
+"matched": true
+},
+{
+"line": 7,
+"t": "vingt",
+"s": 44.267,
+"e": 44.475,
+"matched": false
+},
+{
+"line": 7,
+"t": "centimes",
+"s": 44.475,
+"e": 44.655,
+"matched": true
+},
+{
+"line": 7,
+"t": "le",
+"s": 44.655,
+"e": 44.815,
+"matched": true
+},
+{
+"line": 7,
+"t": "litre,",
+"s": 44.815,
+"e": 45.14,
+"matched": true
+},
+{
+"line": 7,
+"t": "cela",
+"s": 45.14,
+"e": 45.35,
+"matched": true
+},
+{
+"line": 7,
+"t": "ferait",
+"s": 45.35,
+"e": 45.82,
+"matched": true
+},
+{
+"line": 7,
+"t": "environ",
+"s": 45.82,
+"e": 46.142,
+"matched": true
+},
+{
+"line": 7,
+"t": "vingt-sept",
+"s": 46.142,
+"e": 46.535,
+"matched": false
+},
+{
+"line": 7,
+"t": "euros",
+"s": 46.535,
+"e": 46.86,
+"matched": false
+},
+{
+"line": 7,
+"t": "par",
+"s": 46.86,
+"e": 46.98,
+"matched": true
+},
+{
+"line": 7,
+"t": "an,",
+"s": 46.98,
+"e": 47.171,
+"matched": true
+},
+{
+"line": 7,
+"t": "contre",
+"s": 47.171,
+"e": 47.465,
+"matched": true
+},
+{
+"line": 7,
+"t": "moins",
+"s": 47.465,
+"e": 47.881,
+"matched": true
+},
+{
+"line": 7,
+"t": "d'un",
+"s": 47.881,
+"e": 48.19,
+"matched": true
+},
+{
+"line": 7,
+"t": "euro",
+"s": 48.19,
+"e": 48.389,
+"matched": true
+},
+{
+"line": 7,
+"t": "au",
+"s": 48.389,
+"e": 48.62,
+"matched": true
+},
+{
+"line": 7,
+"t": "robinet.",
+"s": 48.62,
+"e": 49.14,
+"matched": true
+},
+{
+"line": 8,
+"t": "Pourquoi",
+"s": 49.995,
+"e": 50.115,
+"matched": false
+},
+{
+"line": 8,
+"t": "un",
+"s": 50.115,
+"e": 50.235,
+"matched": true
+},
+{
+"line": 8,
+"t": "tel",
+"s": 50.235,
+"e": 50.37,
+"matched": true
+},
+{
+"line": 8,
+"t": "écart",
+"s": 50.37,
+"e": 50.818,
+"matched": true
+},
+{
+"line": 8,
+"t": "?",
+"s": 50.818,
+"e": 51.189,
+"matched": false
+},
+{
+"line": 8,
+"t": "On",
+"s": 51.189,
+"e": 51.375,
+"matched": true
+},
+{
+"line": 8,
+"t": "avance",
+"s": 51.375,
+"e": 51.689,
+"matched": true
+},
+{
+"line": 8,
+"t": "qu'il",
+"s": 51.689,
+"e": 51.95,
+"matched": true
+},
+{
+"line": 8,
+"t": "paie",
+"s": 51.95,
+"e": 52.248,
+"matched": true
+},
+{
+"line": 8,
+"t": "l'emballage,",
+"s": 52.248,
+"e": 53.005,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 53.005,
+"e": 53.3,
+"matched": true
+},
+{
+"line": 8,
+"t": "transport",
+"s": 53.3,
+"e": 53.547,
+"matched": true
+},
+{
+"line": 8,
+"t": "et",
+"s": 53.547,
+"e": 53.667,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 53.667,
+"e": 53.787,
+"matched": true
+},
+{
+"line": 8,
+"t": "marketing,",
+"s": 53.787,
+"e": 54.055,
+"matched": true
+},
+{
+"line": 8,
+"t": "mais",
+"s": 54.055,
+"e": 54.23,
+"matched": true
+},
+{
+"line": 8,
+"t": "je",
+"s": 54.23,
+"e": 54.423,
+"matched": true
+},
+{
+"line": 8,
+"t": "n'ai",
+"s": 54.423,
+"e": 54.63,
+"matched": true
+},
+{
+"line": 8,
+"t": "pas",
+"s": 54.63,
+"e": 54.77,
+"matched": true
+},
+{
+"line": 8,
+"t": "trouvé",
+"s": 54.77,
+"e": 55.075,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 55.075,
+"e": 55.213,
+"matched": true
+},
+{
+"line": 8,
+"t": "décomposition",
+"s": 55.213,
+"e": 55.877,
+"matched": true
+},
+{
+"line": 8,
+"t": "chiffrée",
+"s": 55.877,
+"e": 56.3,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 56.3,
+"e": 56.47,
+"matched": true
+},
+{
+"line": 8,
+"t": "ce",
+"s": 56.47,
+"e": 56.59,
+"matched": true
+},
+{
+"line": 8,
+"t": "prix.",
+"s": 56.59,
+"e": 56.955,
+"matched": true
+},
+{
+"line": 9,
+"t": "Côté",
+"s": 57.755,
+"e": 57.875,
+"matched": false
+},
+{
+"line": 9,
+"t": "plastique,",
+"s": 57.875,
+"e": 58.68,
+"matched": true
+},
+{
+"line": 9,
+"t": "l'Ademe",
+"s": 58.68,
+"e": 59.59,
+"matched": false
+},
+{
+"line": 9,
+"t": "compte",
+"s": 59.59,
+"e": 59.96,
+"matched": true
+},
+{
+"line": 9,
+"t": "environ",
+"s": 59.96,
+"e": 60.2,
+"matched": true
+},
+{
+"line": 9,
+"t": "trois",
+"s": 60.2,
+"e": 60.44,
+"matched": false
+},
+{
+"line": 9,
+"t": "cent",
+"s": 60.44,
+"e": 60.56,
+"matched": false
+},
+{
+"line": 9,
+"t": "cinquante",
+"s": 60.56,
+"e": 60.955,
+"matched": false
+},
+{
+"line": 9,
+"t": "mille",
+"s": 60.955,
+"e": 61.127,
+"matched": false
+},
+{
+"line": 9,
+"t": "tonnes",
+"s": 61.127,
+"e": 61.39,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 61.39,
+"e": 61.51,
+"matched": true
+},
+{
+"line": 9,
+"t": "bouteilles",
+"s": 61.51,
+"e": 61.63,
+"matched": true
+},
+{
+"line": 9,
+"t": "plastique",
+"s": 61.63,
+"e": 61.75,
+"matched": false
+},
+{
+"line": 9,
+"t": "pour",
+"s": 61.75,
+"e": 61.87,
+"matched": true
+},
+{
+"line": 9,
+"t": "boissons",
+"s": 61.87,
+"e": 62.1,
+"matched": false
+},
+{
+"line": 9,
+"t": "par",
+"s": 62.1,
+"e": 62.4,
+"matched": false
+},
+{
+"line": 9,
+"t": "an",
+"s": 62.4,
+"e": 62.76,
+"matched": false
+},
+{
+"line": 9,
+"t": "en",
+"s": 62.76,
+"e": 62.92,
+"matched": true
+},
+{
+"line": 9,
+"t": "France,",
+"s": 62.92,
+"e": 63.49,
+"matched": true
+},
+{
+"line": 9,
+"t": "dont",
+"s": 63.49,
+"e": 63.95,
+"matched": true
+},
+{
+"line": 9,
+"t": "cinquante-huit",
+"s": 63.95,
+"e": 64.27,
+"matched": false
+},
+{
+"line": 9,
+"t": "pour",
+"s": 64.27,
+"e": 64.46,
+"matched": true
+},
+{
+"line": 9,
+"t": "cent",
+"s": 64.46,
+"e": 64.83,
+"matched": true
+},
+{
+"line": 9,
+"t": "collectées",
+"s": 64.83,
+"e": 65.13,
+"matched": false
+},
+{
+"line": 9,
+"t": "en",
+"s": 65.13,
+"e": 65.25,
+"matched": true
+},
+{
+"line": 9,
+"t": "deux",
+"s": 65.25,
+"e": 65.37,
+"matched": false
+},
+{
+"line": 9,
+"t": "mille",
+"s": 65.37,
+"e": 65.49,
+"matched": false
+},
+{
+"line": 9,
+"t": "vingt-quatre.",
+"s": 65.49,
+"e": 65.33,
+"matched": false
+},
+{
+"line": 10,
+"t": "Attention",
+"s": 65.43,
+"e": 65.675,
+"matched": true
+},
+{
+"line": 10,
+"t": ":",
+"s": 65.675,
+"e": 66.076,
+"matched": false
+},
+{
+"line": 10,
+"t": "ce",
+"s": 66.076,
+"e": 66.196,
+"matched": true
+},
+{
+"line": 10,
+"t": "sont",
+"s": 66.196,
+"e": 66.5,
+"matched": true
+},
+{
+"line": 10,
+"t": "des",
+"s": 66.5,
+"e": 66.62,
+"matched": true
+},
+{
+"line": 10,
+"t": "ordres",
+"s": 66.62,
+"e": 67.035,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 67.035,
+"e": 67.19,
+"matched": true
+},
+{
+"line": 10,
+"t": "grandeur,",
+"s": 67.19,
+"e": 67.736,
+"matched": true
+},
+{
+"line": 10,
+"t": "le",
+"s": 67.736,
+"e": 67.863,
+"matched": true
+},
+{
+"line": 10,
+"t": "prix",
+"s": 67.863,
+"e": 68.16,
+"matched": true
+},
+{
+"line": 10,
+"t": "du",
+"s": 68.16,
+"e": 68.28,
+"matched": true
+},
+{
+"line": 10,
+"t": "robinet",
+"s": 68.28,
+"e": 68.682,
+"matched": true
+},
+{
+"line": 10,
+"t": "varie",
+"s": 68.682,
+"e": 68.96,
+"matched": true
+},
+{
+"line": 10,
+"t": "selon",
+"s": 68.96,
+"e": 69.305,
+"matched": true
+},
+{
+"line": 10,
+"t": "les",
+"s": 69.305,
+"e": 69.57,
+"matched": true
+},
+{
+"line": 10,
+"t": "communes",
+"s": 69.57,
+"e": 70.06,
+"matched": true
+},
+{
+"line": 10,
+"t": "et",
+"s": 70.06,
+"e": 70.18,
+"matched": true
+},
+{
+"line": 10,
+"t": "celui",
+"s": 70.18,
+"e": 70.535,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 70.535,
+"e": 70.655,
+"matched": true
+},
+{
+"line": 10,
+"t": "la",
+"s": 70.655,
+"e": 70.825,
+"matched": true
+},
+{
+"line": 10,
+"t": "bouteille",
+"s": 70.825,
+"e": 71.365,
+"matched": true
+},
+{
+"line": 10,
+"t": "selon",
+"s": 71.365,
+"e": 71.611,
+"matched": true
+},
+{
+"line": 10,
+"t": "la",
+"s": 71.611,
+"e": 71.876,
+"matched": true
+},
+{
+"line": 10,
+"t": "marque.",
+"s": 71.876,
+"e": 72.28,
+"matched": true
+},
+{
+"line": 11,
+"t": "Retenez",
+"s": 72.85,
+"e": 73.06,
+"matched": false
+},
+{
+"line": 11,
+"t": ":",
+"s": 73.06,
+"e": 73.18,
+"matched": false
+},
+{
+"line": 11,
+"t": "l'eau",
+"s": 73.18,
+"e": 73.3,
+"matched": false
+},
+{
+"line": 11,
+"t": "en",
+"s": 73.3,
+"e": 73.42,
+"matched": false
+},
+{
+"line": 11,
+"t": "bouteille",
+"s": 73.42,
+"e": 73.825,
+"matched": true
+},
+{
+"line": 11,
+"t": "coûte",
+"s": 73.825,
+"e": 74.154,
+"matched": true
+},
+{
+"line": 11,
+"t": "des",
+"s": 74.154,
+"e": 74.445,
+"matched": true
+},
+{
+"line": 11,
+"t": "dizaines",
+"s": 74.445,
+"e": 74.972,
+"matched": true
+},
+{
+"line": 11,
+"t": "de",
+"s": 74.972,
+"e": 75.092,
+"matched": true
+},
+{
+"line": 11,
+"t": "fois",
+"s": 75.092,
+"e": 75.31,
+"matched": true
+},
+{
+"line": 11,
+"t": "plus",
+"s": 75.31,
+"e": 75.517,
+"matched": true
+},
+{
+"line": 11,
+"t": "cher",
+"s": 75.517,
+"e": 75.79,
+"matched": true
+},
+{
+"line": 11,
+"t": "que",
+"s": 75.79,
+"e": 75.91,
+"matched": true
+},
+{
+"line": 11,
+"t": "celle",
+"s": 75.91,
+"e": 76.03,
+"matched": true
+},
+{
+"line": 11,
+"t": "du",
+"s": 76.03,
+"e": 76.15,
+"matched": true
+},
+{
+"line": 11,
+"t": "robinet,",
+"s": 76.15,
+"e": 76.27,
+"matched": true
+},
+{
+"line": 11,
+"t": "mais",
+"s": 76.27,
+"e": 76.39,
+"matched": true
+},
+{
+"line": 11,
+"t": "je",
+"s": 76.39,
+"e": 76.51,
+"matched": true
+},
+{
+"line": 11,
+"t": "n'ai",
+"s": 76.51,
+"e": 76.63,
+"matched": true
+},
+{
+"line": 11,
+"t": "pas",
+"s": 76.63,
+"e": 76.8,
+"matched": true
+},
+{
+"line": 11,
+"t": "trouvé",
+"s": 76.8,
+"e": 77.416,
+"matched": true
+},
+{
+"line": 11,
+"t": "le",
+"s": 77.416,
+"e": 77.536,
+"matched": true
+},
+{
+"line": 11,
+"t": "détail",
+"s": 77.536,
+"e": 77.935,
+"matched": true
+},
+{
+"line": 11,
+"t": "de",
+"s": 77.935,
+"e": 78.055,
+"matched": true
+},
+{
+"line": 11,
+"t": "ce",
+"s": 78.055,
+"e": 78.28,
+"matched": true
+},
+{
+"line": 11,
+"t": "prix.",
+"s": 78.28,
+"e": 78.84,
+"matched": true
+},
+{
+"line": 12,
+"t": "Dites-moi",
+"s": 79.49,
+"e": 79.61,
+"matched": false
+},
+{
+"line": 12,
+"t": "en",
+"s": 79.61,
+"e": 79.73,
+"matched": true
+},
+{
+"line": 12,
+"t": "commentaire",
+"s": 79.73,
+"e": 79.85,
+"matched": true
+},
+{
+"line": 12,
+"t": ":",
+"s": 79.85,
+"e": 79.99,
+"matched": false
+},
+{
+"line": 12,
+"t": "combien",
+"s": 79.99,
+"e": 80.354,
+"matched": true
+},
+{
+"line": 12,
+"t": "de",
+"s": 80.354,
+"e": 80.488,
+"matched": true
+},
+{
+"line": 12,
+"t": "bouteilles",
+"s": 80.488,
+"e": 80.775,
+"matched": true
+},
+{
+"line": 12,
+"t": "d'eau",
+"s": 80.775,
+"e": 81.067,
+"matched": false
+},
+{
+"line": 12,
+"t": "avez-vous",
+"s": 81.067,
+"e": 81.265,
+"matched": true
+},
+{
+"line": 12,
+"t": "achetées",
+"s": 81.265,
+"e": 81.415,
+"matched": false
+},
+{
+"line": 12,
+"t": "cette",
+"s": 81.415,
+"e": 81.535,
+"matched": true
+},
+{
+"line": 12,
+"t": "semaine",
+"s": 81.535,
+"e": 82.005,
+"matched": true
+},
+{
+"line": 12,
+"t": "?",
+"s": 82.005,
+"e": 82.52,
+"matched": false
+},
+{
+"line": 13,
+"t": "Abonnez-vous",
+"s": 83.065,
+"e": 83.185,
+"matched": false
+},
+{
+"line": 13,
+"t": "à",
+"s": 83.185,
+"e": 83.349,
+"matched": true
+},
+{
+"line": 13,
+"t": "Decrypt",
+"s": 83.349,
+"e": 83.65,
+"matched": false
+},
+{
+"line": 13,
+"t": "Business",
+"s": 83.65,
+"e": 84.33,
+"matched": true
+},
+{
+"line": 13,
+"t": "pour",
+"s": 84.33,
+"e": 84.45,
+"matched": true
+},
+{
+"line": 13,
+"t": "comprendre",
+"s": 84.45,
+"e": 84.75,
+"matched": true
+},
+{
+"line": 13,
+"t": "l'économie",
+"s": 84.75,
+"e": 85.205,
+"matched": true
+},
+{
+"line": 13,
+"t": "en",
+"s": 85.205,
+"e": 85.589,
+"matched": true
+},
+{
+"line": 13,
+"t": "quelques",
+"s": 85.589,
+"e": 85.722,
+"matched": true
+},
+{
+"line": 13,
+"t": "minutes.",
+"s": 85.722,
+"e": 86.1,
+"matched": true
+}
+]

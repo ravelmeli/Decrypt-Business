@@ -1,0 +1,1586 @@
+[
+  {
+    "text": "Un",
+    "start": 0,
+    "end": 0.12,
+    "id": "w0"
+  },
+  {
+    "text": "litre",
+    "start": 0.12,
+    "end": 0.43,
+    "id": "w1"
+  },
+  {
+    "text": "d'eau",
+    "start": 0.43,
+    "end": 0.74,
+    "id": "w2"
+  },
+  {
+    "text": "du",
+    "start": 0.74,
+    "end": 0.86,
+    "id": "w3"
+  },
+  {
+    "text": "robinet",
+    "start": 0.86,
+    "end": 1.29,
+    "id": "w4"
+  },
+  {
+    "text": "coûte",
+    "start": 1.35,
+    "end": 1.61,
+    "id": "w5"
+  },
+  {
+    "text": "environ",
+    "start": 1.61,
+    "end": 1.94,
+    "id": "w6"
+  },
+  {
+    "text": "un",
+    "start": 2.16,
+    "end": 2.17,
+    "id": "w7"
+  },
+  {
+    "text": "demi-centime.",
+    "start": 2.17,
+    "end": 3,
+    "id": "w8"
+  },
+  {
+    "text": "En",
+    "start": 3,
+    "end": 3.12,
+    "id": "w9"
+  },
+  {
+    "text": "bouteille,",
+    "start": 3.12,
+    "end": 3.77,
+    "id": "w10"
+  },
+  {
+    "text": "il",
+    "start": 3.77,
+    "end": 3.89,
+    "id": "w11"
+  },
+  {
+    "text": "peut",
+    "start": 3.89,
+    "end": 4.11,
+    "id": "w12"
+  },
+  {
+    "text": "coûter",
+    "start": 4.17,
+    "end": 4.4,
+    "id": "w13"
+  },
+  {
+    "text": "plus",
+    "start": 4.59,
+    "end": 4.76,
+    "id": "w14"
+  },
+  {
+    "text": "de",
+    "start": 4.76,
+    "end": 4.88,
+    "id": "w15"
+  },
+  {
+    "text": "40",
+    "start": 4.88,
+    "end": 5.25,
+    "id": "w16"
+  },
+  {
+    "text": "fois",
+    "start": 5.25,
+    "end": 5.5,
+    "id": "w17"
+  },
+  {
+    "text": "plus.",
+    "start": 5.5,
+    "end": 5.99,
+    "id": "w18"
+  },
+  {
+    "text": "Selon",
+    "start": 6,
+    "end": 6.29,
+    "id": "w19"
+  },
+  {
+    "text": "l'Observatoire",
+    "start": 6.36,
+    "end": 7.2,
+    "id": "w20"
+  },
+  {
+    "text": "national",
+    "start": 7.22,
+    "end": 7.75,
+    "id": "w21"
+  },
+  {
+    "text": "des",
+    "start": 7.75,
+    "end": 7.94,
+    "id": "w22"
+  },
+  {
+    "text": "services",
+    "start": 8.16,
+    "end": 8.48,
+    "id": "w23"
+  },
+  {
+    "text": "d'eau,",
+    "start": 8.48,
+    "end": 8.99,
+    "id": "w24"
+  },
+  {
+    "text": "le",
+    "start": 8.99,
+    "end": 9.07,
+    "id": "w25"
+  },
+  {
+    "text": "prix",
+    "start": 9.07,
+    "end": 9.13,
+    "id": "w26"
+  },
+  {
+    "text": "moyen",
+    "start": 9.46,
+    "end": 9.6,
+    "id": "w27"
+  },
+  {
+    "text": "est",
+    "start": 9.6,
+    "end": 9.76,
+    "id": "w28"
+  },
+  {
+    "text": "d'environ",
+    "start": 9.76,
+    "end": 10.24,
+    "id": "w29"
+  },
+  {
+    "text": "4,70",
+    "start": 10.24,
+    "end": 10.65,
+    "id": "w30"
+  },
+  {
+    "text": "€",
+    "start": 10.73,
+    "end": 11.39,
+    "id": "w31"
+  },
+  {
+    "text": "à",
+    "start": 11.5,
+    "end": 11.57,
+    "id": "w32"
+  },
+  {
+    "text": "4,90",
+    "start": 11.57,
+    "end": 12.32,
+    "id": "w33"
+  },
+  {
+    "text": "€",
+    "start": 12.32,
+    "end": 12.38,
+    "id": "w34"
+  },
+  {
+    "text": "le",
+    "start": 12.39,
+    "end": 12.53,
+    "id": "w35"
+  },
+  {
+    "text": "mètre",
+    "start": 12.53,
+    "end": 12.86,
+    "id": "w36"
+  },
+  {
+    "text": "cube,",
+    "start": 12.86,
+    "end": 13.27,
+    "id": "w37"
+  },
+  {
+    "text": "assainissement",
+    "start": 13.27,
+    "end": 14.23,
+    "id": "w38"
+  },
+  {
+    "text": "compris.",
+    "start": 14.23,
+    "end": 15,
+    "id": "w39"
+  },
+  {
+    "text": "Un",
+    "start": 15,
+    "end": 15.12,
+    "id": "w40"
+  },
+  {
+    "text": "mètre",
+    "start": 15.12,
+    "end": 15.4,
+    "id": "w41"
+  },
+  {
+    "text": "cube,",
+    "start": 15.42,
+    "end": 15.79,
+    "id": "w42"
+  },
+  {
+    "text": "c'est",
+    "start": 15.79,
+    "end": 16.09,
+    "id": "w43"
+  },
+  {
+    "text": "mille",
+    "start": 16.09,
+    "end": 16.4,
+    "id": "w44"
+  },
+  {
+    "text": "litres.",
+    "start": 16.4,
+    "end": 16.94,
+    "id": "w45"
+  },
+  {
+    "text": "Cela",
+    "start": 17,
+    "end": 17.27,
+    "id": "w46"
+  },
+  {
+    "text": "fait",
+    "start": 17.27,
+    "end": 17.54,
+    "id": "w47"
+  },
+  {
+    "text": "donc",
+    "start": 17.54,
+    "end": 17.81,
+    "id": "w48"
+  },
+  {
+    "text": "environ",
+    "start": 17.81,
+    "end": 18.29,
+    "id": "w49"
+  },
+  {
+    "text": "un",
+    "start": 18.29,
+    "end": 18.41,
+    "id": "w50"
+  },
+  {
+    "text": "demi-centime",
+    "start": 18.58,
+    "end": 19.22,
+    "id": "w51"
+  },
+  {
+    "text": "le",
+    "start": 19.22,
+    "end": 19.35,
+    "id": "w52"
+  },
+  {
+    "text": "litre.",
+    "start": 19.35,
+    "end": 19.99,
+    "id": "w53"
+  },
+  {
+    "text": "Côté",
+    "start": 20,
+    "end": 20.25,
+    "id": "w54"
+  },
+  {
+    "text": "bouteille,",
+    "start": 20.25,
+    "end": 21,
+    "id": "w55"
+  },
+  {
+    "text": "des",
+    "start": 21,
+    "end": 21.11,
+    "id": "w56"
+  },
+  {
+    "text": "comparatifs",
+    "start": 21.11,
+    "end": 21.41,
+    "id": "w57"
+  },
+  {
+    "text": "grands",
+    "start": 21.59,
+    "end": 21.73,
+    "id": "w58"
+  },
+  {
+    "text": "publics",
+    "start": 21.73,
+    "end": 21.95,
+    "id": "w59"
+  },
+  {
+    "text": "donnent",
+    "start": 22.16,
+    "end": 22.6,
+    "id": "w60"
+  },
+  {
+    "text": "de",
+    "start": 22.6,
+    "end": 22.71,
+    "id": "w61"
+  },
+  {
+    "text": "20",
+    "start": 22.71,
+    "end": 22.99,
+    "id": "w62"
+  },
+  {
+    "text": "centimes",
+    "start": 23.03,
+    "end": 23.5,
+    "id": "w63"
+  },
+  {
+    "text": "le",
+    "start": 23.5,
+    "end": 23.64,
+    "id": "w64"
+  },
+  {
+    "text": "litre",
+    "start": 23.64,
+    "end": 23.95,
+    "id": "w65"
+  },
+  {
+    "text": "pour",
+    "start": 23.95,
+    "end": 24.13,
+    "id": "w66"
+  },
+  {
+    "text": "les",
+    "start": 24.13,
+    "end": 24.23,
+    "id": "w67"
+  },
+  {
+    "text": "premiers",
+    "start": 24.23,
+    "end": 24.5,
+    "id": "w68"
+  },
+  {
+    "text": "prix,",
+    "start": 24.5,
+    "end": 25,
+    "id": "w69"
+  },
+  {
+    "text": "à",
+    "start": 25,
+    "end": 25.04,
+    "id": "w70"
+  },
+  {
+    "text": "plus",
+    "start": 25.04,
+    "end": 25.22,
+    "id": "w71"
+  },
+  {
+    "text": "d'1,50",
+    "start": 25.22,
+    "end": 25.79,
+    "id": "w72"
+  },
+  {
+    "text": "€",
+    "start": 25.79,
+    "end": 25.83,
+    "id": "w73"
+  },
+  {
+    "text": "pour",
+    "start": 25.83,
+    "end": 26.01,
+    "id": "w74"
+  },
+  {
+    "text": "les",
+    "start": 26.01,
+    "end": 26.12,
+    "id": "w75"
+  },
+  {
+    "text": "marques",
+    "start": 26.18,
+    "end": 26.41,
+    "id": "w76"
+  },
+  {
+    "text": "premiums.",
+    "start": 26.58,
+    "end": 26.94,
+    "id": "w77"
+  },
+  {
+    "text": "Ces",
+    "start": 27,
+    "end": 27.15,
+    "id": "w78"
+  },
+  {
+    "text": "comparatifs",
+    "start": 27.15,
+    "end": 27.67,
+    "id": "w79"
+  },
+  {
+    "text": "ne",
+    "start": 27.67,
+    "end": 27.76,
+    "id": "w80"
+  },
+  {
+    "text": "citent",
+    "start": 27.77,
+    "end": 28.06,
+    "id": "w81"
+  },
+  {
+    "text": "pas",
+    "start": 28.06,
+    "end": 28.2,
+    "id": "w82"
+  },
+  {
+    "text": "leurs",
+    "start": 28.2,
+    "end": 28.41,
+    "id": "w83"
+  },
+  {
+    "text": "sources.",
+    "start": 28.59,
+    "end": 28.94,
+    "id": "w84"
+  },
+  {
+    "text": "Ce",
+    "start": 29,
+    "end": 29.14,
+    "id": "w85"
+  },
+  {
+    "text": "sont",
+    "start": 29.14,
+    "end": 29.4,
+    "id": "w86"
+  },
+  {
+    "text": "des",
+    "start": 29.42,
+    "end": 29.63,
+    "id": "w87"
+  },
+  {
+    "text": "ordres",
+    "start": 29.63,
+    "end": 30.05,
+    "id": "w88"
+  },
+  {
+    "text": "de",
+    "start": 30.05,
+    "end": 30.12,
+    "id": "w89"
+  },
+  {
+    "text": "grandeur.",
+    "start": 30.2,
+    "end": 30.94,
+    "id": "w90"
+  },
+  {
+    "text": "Pour",
+    "start": 31,
+    "end": 31.2,
+    "id": "w91"
+  },
+  {
+    "text": "une",
+    "start": 31.2,
+    "end": 31.29,
+    "id": "w92"
+  },
+  {
+    "text": "bouteille",
+    "start": 31.36,
+    "end": 31.77,
+    "id": "w93"
+  },
+  {
+    "text": "à",
+    "start": 31.78,
+    "end": 31.83,
+    "id": "w94"
+  },
+  {
+    "text": "20",
+    "start": 31.83,
+    "end": 32.11,
+    "id": "w95"
+  },
+  {
+    "text": "centimes",
+    "start": 32.11,
+    "end": 32.4,
+    "id": "w96"
+  },
+  {
+    "text": "le",
+    "start": 32.58,
+    "end": 32.61,
+    "id": "w97"
+  },
+  {
+    "text": "litre,",
+    "start": 32.61,
+    "end": 32.94,
+    "id": "w98"
+  },
+  {
+    "text": "l'écart",
+    "start": 33,
+    "end": 33.45,
+    "id": "w99"
+  },
+  {
+    "text": "avec",
+    "start": 33.45,
+    "end": 33.72,
+    "id": "w100"
+  },
+  {
+    "text": "le",
+    "start": 33.72,
+    "end": 33.85,
+    "id": "w101"
+  },
+  {
+    "text": "robinet",
+    "start": 33.85,
+    "end": 34.29,
+    "id": "w102"
+  },
+  {
+    "text": "dépasse",
+    "start": 34.35,
+    "end": 34.79,
+    "id": "w103"
+  },
+  {
+    "text": "déjà",
+    "start": 34.79,
+    "end": 34.94,
+    "id": "w104"
+  },
+  {
+    "text": "40",
+    "start": 35.16,
+    "end": 35.46,
+    "id": "w105"
+  },
+  {
+    "text": "fois.",
+    "start": 35.46,
+    "end": 35.99,
+    "id": "w106"
+  },
+  {
+    "text": "C'est",
+    "start": 36,
+    "end": 36.27,
+    "id": "w107"
+  },
+  {
+    "text": "mon",
+    "start": 36.27,
+    "end": 36.44,
+    "id": "w108"
+  },
+  {
+    "text": "calcul.",
+    "start": 36.44,
+    "end": 37,
+    "id": "w109"
+  },
+  {
+    "text": "Les",
+    "start": 37,
+    "end": 37.18,
+    "id": "w110"
+  },
+  {
+    "text": "Français",
+    "start": 37.18,
+    "end": 37.7,
+    "id": "w111"
+  },
+  {
+    "text": "boiraient",
+    "start": 37.7,
+    "end": 38.26,
+    "id": "w112"
+  },
+  {
+    "text": "environ",
+    "start": 38.26,
+    "end": 38.7,
+    "id": "w113"
+  },
+  {
+    "text": "135",
+    "start": 38.7,
+    "end": 39.27,
+    "id": "w114"
+  },
+  {
+    "text": "litres",
+    "start": 39.27,
+    "end": 39.65,
+    "id": "w115"
+  },
+  {
+    "text": "d'eau",
+    "start": 39.65,
+    "end": 39.99,
+    "id": "w116"
+  },
+  {
+    "text": "en",
+    "start": 39.99,
+    "end": 40.07,
+    "id": "w117"
+  },
+  {
+    "text": "bouteilles",
+    "start": 40.07,
+    "end": 40.67,
+    "id": "w118"
+  },
+  {
+    "text": "par",
+    "start": 40.73,
+    "end": 40.85,
+    "id": "w119"
+  },
+  {
+    "text": "an,",
+    "start": 40.85,
+    "end": 41,
+    "id": "w120"
+  },
+  {
+    "text": "selon",
+    "start": 41,
+    "end": 41.28,
+    "id": "w121"
+  },
+  {
+    "text": "une",
+    "start": 41.28,
+    "end": 41.45,
+    "id": "w122"
+  },
+  {
+    "text": "estimation",
+    "start": 41.45,
+    "end": 42.02,
+    "id": "w123"
+  },
+  {
+    "text": "reprise",
+    "start": 42.02,
+    "end": 42.4,
+    "id": "w124"
+  },
+  {
+    "text": "par",
+    "start": 42.58,
+    "end": 42.59,
+    "id": "w125"
+  },
+  {
+    "text": "la",
+    "start": 42.59,
+    "end": 42.7,
+    "id": "w126"
+  },
+  {
+    "text": "Fondation",
+    "start": 42.7,
+    "end": 43.2,
+    "id": "w127"
+  },
+  {
+    "text": "Jean-Jorès.",
+    "start": 43.2,
+    "end": 43.99,
+    "id": "w128"
+  },
+  {
+    "text": "À",
+    "start": 44,
+    "end": 44.04,
+    "id": "w129"
+  },
+  {
+    "text": "20",
+    "start": 44.04,
+    "end": 44.28,
+    "id": "w130"
+  },
+  {
+    "text": "centimes",
+    "start": 44.28,
+    "end": 44.6,
+    "id": "w131"
+  },
+  {
+    "text": "le",
+    "start": 44.6,
+    "end": 44.68,
+    "id": "w132"
+  },
+  {
+    "text": "litre,",
+    "start": 44.68,
+    "end": 45,
+    "id": "w133"
+  },
+  {
+    "text": "cela",
+    "start": 45,
+    "end": 45.27,
+    "id": "w134"
+  },
+  {
+    "text": "ferait",
+    "start": 45.27,
+    "end": 45.67,
+    "id": "w135"
+  },
+  {
+    "text": "environ",
+    "start": 45.67,
+    "end": 45.94,
+    "id": "w136"
+  },
+  {
+    "text": "27",
+    "start": 46.17,
+    "end": 46.56,
+    "id": "w137"
+  },
+  {
+    "text": "€",
+    "start": 46.56,
+    "end": 46.62,
+    "id": "w138"
+  },
+  {
+    "text": "par",
+    "start": 46.62,
+    "end": 46.79,
+    "id": "w139"
+  },
+  {
+    "text": "an,",
+    "start": 46.79,
+    "end": 47,
+    "id": "w140"
+  },
+  {
+    "text": "contre",
+    "start": 47,
+    "end": 47.38,
+    "id": "w141"
+  },
+  {
+    "text": "moins",
+    "start": 47.38,
+    "end": 47.7,
+    "id": "w142"
+  },
+  {
+    "text": "d'un",
+    "start": 47.7,
+    "end": 47.94,
+    "id": "w143"
+  },
+  {
+    "text": "euro",
+    "start": 47.94,
+    "end": 48.12,
+    "id": "w144"
+  },
+  {
+    "text": "au",
+    "start": 48.2,
+    "end": 48.29,
+    "id": "w145"
+  },
+  {
+    "text": "robinet.",
+    "start": 48.35,
+    "end": 48.94,
+    "id": "w146"
+  },
+  {
+    "text": "Pourquoi",
+    "start": 49,
+    "end": 49.75,
+    "id": "w147"
+  },
+  {
+    "text": "un",
+    "start": 49.76,
+    "end": 49.95,
+    "id": "w148"
+  },
+  {
+    "text": "tel",
+    "start": 49.95,
+    "end": 50.23,
+    "id": "w149"
+  },
+  {
+    "text": "écart?",
+    "start": 50.23,
+    "end": 50.94,
+    "id": "w150"
+  },
+  {
+    "text": "On",
+    "start": 51,
+    "end": 51.13,
+    "id": "w151"
+  },
+  {
+    "text": "avance",
+    "start": 51.13,
+    "end": 51.52,
+    "id": "w152"
+  },
+  {
+    "text": "qu'il",
+    "start": 51.52,
+    "end": 51.84,
+    "id": "w153"
+  },
+  {
+    "text": "paie",
+    "start": 51.84,
+    "end": 52.1,
+    "id": "w154"
+  },
+  {
+    "text": "l'emballage,",
+    "start": 52.1,
+    "end": 52.94,
+    "id": "w155"
+  },
+  {
+    "text": "le",
+    "start": 52.94,
+    "end": 53.16,
+    "id": "w156"
+  },
+  {
+    "text": "transport",
+    "start": 53.16,
+    "end": 53.45,
+    "id": "w157"
+  },
+  {
+    "text": "et",
+    "start": 53.45,
+    "end": 53.53,
+    "id": "w158"
+  },
+  {
+    "text": "le",
+    "start": 53.53,
+    "end": 53.61,
+    "id": "w159"
+  },
+  {
+    "text": "marketing,",
+    "start": 53.61,
+    "end": 54,
+    "id": "w160"
+  },
+  {
+    "text": "mais",
+    "start": 54,
+    "end": 54.22,
+    "id": "w161"
+  },
+  {
+    "text": "je",
+    "start": 54.22,
+    "end": 54.29,
+    "id": "w162"
+  },
+  {
+    "text": "n'ai",
+    "start": 54.36,
+    "end": 54.54,
+    "id": "w163"
+  },
+  {
+    "text": "pas",
+    "start": 54.54,
+    "end": 54.71,
+    "id": "w164"
+  },
+  {
+    "text": "trouvé",
+    "start": 54.71,
+    "end": 55.04,
+    "id": "w165"
+  },
+  {
+    "text": "de",
+    "start": 55.04,
+    "end": 55.12,
+    "id": "w166"
+  },
+  {
+    "text": "décomposition",
+    "start": 55.18,
+    "end": 55.87,
+    "id": "w167"
+  },
+  {
+    "text": "chiffrée",
+    "start": 55.87,
+    "end": 56.31,
+    "id": "w168"
+  },
+  {
+    "text": "de",
+    "start": 56.31,
+    "end": 56.42,
+    "id": "w169"
+  },
+  {
+    "text": "ce",
+    "start": 56.42,
+    "end": 56.53,
+    "id": "w170"
+  },
+  {
+    "text": "prix.",
+    "start": 56.53,
+    "end": 56.99,
+    "id": "w171"
+  },
+  {
+    "text": "Côté",
+    "start": 57,
+    "end": 57.52,
+    "id": "w172"
+  },
+  {
+    "text": "plastique,",
+    "start": 57.52,
+    "end": 58.94,
+    "id": "w173"
+  },
+  {
+    "text": "la",
+    "start": 58.94,
+    "end": 59.16,
+    "id": "w174"
+  },
+  {
+    "text": "DEM",
+    "start": 59.16,
+    "end": 59.27,
+    "id": "w175"
+  },
+  {
+    "text": "compte",
+    "start": 59.27,
+    "end": 59.6,
+    "id": "w176"
+  },
+  {
+    "text": "environ",
+    "start": 59.6,
+    "end": 59.97,
+    "id": "w177"
+  },
+  {
+    "text": "350",
+    "start": 59.99,
+    "end": 60,
+    "id": "w178"
+  },
+  {
+    "text": "000",
+    "start": 60.46,
+    "end": 60.74,
+    "id": "w179"
+  },
+  {
+    "text": "tonnes",
+    "start": 60.74,
+    "end": 60.95,
+    "id": "w180"
+  },
+  {
+    "text": "de",
+    "start": 60.95,
+    "end": 60.967,
+    "id": "w181"
+  },
+  {
+    "text": "bouteilles",
+    "start": 60.967,
+    "end": 60.983,
+    "id": "w182"
+  },
+  {
+    "text": "plastiques",
+    "start": 60.983,
+    "end": 61,
+    "id": "w183"
+  },
+  {
+    "text": "pour",
+    "start": 61,
+    "end": 61.28,
+    "id": "w184"
+  },
+  {
+    "text": "boire",
+    "start": 61.28,
+    "end": 61.63,
+    "id": "w185"
+  },
+  {
+    "text": "son",
+    "start": 61.63,
+    "end": 61.84,
+    "id": "w186"
+  },
+  {
+    "text": "parent",
+    "start": 61.84,
+    "end": 62.26,
+    "id": "w187"
+  },
+  {
+    "text": "en",
+    "start": 62.26,
+    "end": 62.4,
+    "id": "w188"
+  },
+  {
+    "text": "France,",
+    "start": 62.4,
+    "end": 62.94,
+    "id": "w189"
+  },
+  {
+    "text": "dont",
+    "start": 63,
+    "end": 63.29,
+    "id": "w190"
+  },
+  {
+    "text": "58",
+    "start": 63.37,
+    "end": 63.8,
+    "id": "w191"
+  },
+  {
+    "text": "%",
+    "start": 63.8,
+    "end": 63.87,
+    "id": "w192"
+  },
+  {
+    "text": "collectés",
+    "start": 63.87,
+    "end": 64.6,
+    "id": "w193"
+  },
+  {
+    "text": "en",
+    "start": 64.6,
+    "end": 64.76,
+    "id": "w194"
+  },
+  {
+    "text": "2024.",
+    "start": 64.76,
+    "end": 65.99,
+    "id": "w195"
+  },
+  {
+    "text": "Attention,",
+    "start": 66,
+    "end": 66.56,
+    "id": "w196"
+  },
+  {
+    "text": "ce",
+    "start": 66.56,
+    "end": 66.66,
+    "id": "w197"
+  },
+  {
+    "text": "sont",
+    "start": 66.66,
+    "end": 66.86,
+    "id": "w198"
+  },
+  {
+    "text": "des",
+    "start": 66.86,
+    "end": 67.01,
+    "id": "w199"
+  },
+  {
+    "text": "ordres",
+    "start": 67.01,
+    "end": 67.29,
+    "id": "w200"
+  },
+  {
+    "text": "de",
+    "start": 67.35,
+    "end": 67.41,
+    "id": "w201"
+  },
+  {
+    "text": "grandeur.",
+    "start": 67.58,
+    "end": 67.94,
+    "id": "w202"
+  },
+  {
+    "text": "Le",
+    "start": 68,
+    "end": 68.11,
+    "id": "w203"
+  },
+  {
+    "text": "prix",
+    "start": 68.11,
+    "end": 68.28,
+    "id": "w204"
+  },
+  {
+    "text": "du",
+    "start": 68.37,
+    "end": 68.44,
+    "id": "w205"
+  },
+  {
+    "text": "robinet",
+    "start": 68.44,
+    "end": 68.82,
+    "id": "w206"
+  },
+  {
+    "text": "varie",
+    "start": 68.82,
+    "end": 69.09,
+    "id": "w207"
+  },
+  {
+    "text": "selon",
+    "start": 69.09,
+    "end": 69.36,
+    "id": "w208"
+  },
+  {
+    "text": "les",
+    "start": 69.36,
+    "end": 69.4,
+    "id": "w209"
+  },
+  {
+    "text": "communes",
+    "start": 69.59,
+    "end": 69.94,
+    "id": "w210"
+  },
+  {
+    "text": "et",
+    "start": 70,
+    "end": 70.11,
+    "id": "w211"
+  },
+  {
+    "text": "celui",
+    "start": 70.11,
+    "end": 70.38,
+    "id": "w212"
+  },
+  {
+    "text": "de",
+    "start": 70.38,
+    "end": 70.49,
+    "id": "w213"
+  },
+  {
+    "text": "la",
+    "start": 70.49,
+    "end": 70.6,
+    "id": "w214"
+  },
+  {
+    "text": "bouteille",
+    "start": 70.6,
+    "end": 71.09,
+    "id": "w215"
+  },
+  {
+    "text": "selon",
+    "start": 71.09,
+    "end": 71.36,
+    "id": "w216"
+  },
+  {
+    "text": "la",
+    "start": 71.36,
+    "end": 71.41,
+    "id": "w217"
+  },
+  {
+    "text": "marque.",
+    "start": 71.59,
+    "end": 71.94,
+    "id": "w218"
+  },
+  {
+    "text": "Retenez.",
+    "start": 72,
+    "end": 73,
+    "id": "w219"
+  },
+  {
+    "text": "Laurent",
+    "start": 73,
+    "end": 73.45,
+    "id": "w220"
+  },
+  {
+    "text": "Bouteille",
+    "start": 73.45,
+    "end": 74.03,
+    "id": "w221"
+  },
+  {
+    "text": "coûte",
+    "start": 74.03,
+    "end": 74.29,
+    "id": "w222"
+  },
+  {
+    "text": "des",
+    "start": 74.35,
+    "end": 74.4,
+    "id": "w223"
+  },
+  {
+    "text": "dizaines",
+    "start": 74.59,
+    "end": 74.94,
+    "id": "w224"
+  },
+  {
+    "text": "de",
+    "start": 75.16,
+    "end": 75.18,
+    "id": "w225"
+  },
+  {
+    "text": "fois",
+    "start": 75.18,
+    "end": 75.44,
+    "id": "w226"
+  },
+  {
+    "text": "plus",
+    "start": 75.44,
+    "end": 75.7,
+    "id": "w227"
+  },
+  {
+    "text": "cher",
+    "start": 75.7,
+    "end": 75.99,
+    "id": "w228"
+  },
+  {
+    "text": "que",
+    "start": 75.99,
+    "end": 76,
+    "id": "w229"
+  },
+  {
+    "text": "celle",
+    "start": 76,
+    "end": 76,
+    "id": "w230"
+  },
+  {
+    "text": "du",
+    "start": 76,
+    "end": 76,
+    "id": "w231"
+  },
+  {
+    "text": "robinet,",
+    "start": 76,
+    "end": 76,
+    "id": "w232"
+  },
+  {
+    "text": "mais",
+    "start": 76,
+    "end": 76.29,
+    "id": "w233"
+  },
+  {
+    "text": "je",
+    "start": 76.37,
+    "end": 76.46,
+    "id": "w234"
+  },
+  {
+    "text": "n'ai",
+    "start": 76.46,
+    "end": 76.75,
+    "id": "w235"
+  },
+  {
+    "text": "pas",
+    "start": 76.75,
+    "end": 76.97,
+    "id": "w236"
+  },
+  {
+    "text": "trouvé",
+    "start": 76.97,
+    "end": 77.4,
+    "id": "w237"
+  },
+  {
+    "text": "le",
+    "start": 77.58,
+    "end": 77.6,
+    "id": "w238"
+  },
+  {
+    "text": "détail",
+    "start": 77.6,
+    "end": 77.94,
+    "id": "w239"
+  },
+  {
+    "text": "de",
+    "start": 78.16,
+    "end": 78.21,
+    "id": "w240"
+  },
+  {
+    "text": "ce",
+    "start": 78.21,
+    "end": 78.36,
+    "id": "w241"
+  },
+  {
+    "text": "prix.",
+    "start": 78.36,
+    "end": 78.99,
+    "id": "w242"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 79,
+    "end": 79.38,
+    "id": "w243"
+  },
+  {
+    "text": "en",
+    "start": 79.39,
+    "end": 79.48,
+    "id": "w244"
+  },
+  {
+    "text": "commentaire",
+    "start": 79.48,
+    "end": 80,
+    "id": "w245"
+  },
+  {
+    "text": "combien",
+    "start": 80,
+    "end": 80.36,
+    "id": "w246"
+  },
+  {
+    "text": "de",
+    "start": 80.36,
+    "end": 80.41,
+    "id": "w247"
+  },
+  {
+    "text": "bouteilles",
+    "start": 80.51,
+    "end": 80.94,
+    "id": "w248"
+  },
+  {
+    "text": "doigts",
+    "start": 81.05,
+    "end": 81.15,
+    "id": "w249"
+  },
+  {
+    "text": "avez-vous",
+    "start": 81.16,
+    "end": 81.39,
+    "id": "w250"
+  },
+  {
+    "text": "acheté",
+    "start": 81.39,
+    "end": 81.55,
+    "id": "w251"
+  },
+  {
+    "text": "cette",
+    "start": 81.55,
+    "end": 81.68,
+    "id": "w252"
+  },
+  {
+    "text": "semaine?",
+    "start": 81.68,
+    "end": 82,
+    "id": "w253"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 82,
+    "end": 82.79,
+    "id": "w254"
+  },
+  {
+    "text": "à",
+    "start": 82.79,
+    "end": 82.85,
+    "id": "w255"
+  },
+  {
+    "text": "Descript",
+    "start": 82.85,
+    "end": 83.39,
+    "id": "w256"
+  },
+  {
+    "text": "Business",
+    "start": 83.39,
+    "end": 83.94,
+    "id": "w257"
+  },
+  {
+    "text": "pour",
+    "start": 84.16,
+    "end": 84.19,
+    "id": "w258"
+  },
+  {
+    "text": "comprendre",
+    "start": 84.19,
+    "end": 84.67,
+    "id": "w259"
+  },
+  {
+    "text": "l'économie",
+    "start": 84.67,
+    "end": 85.1,
+    "id": "w260"
+  },
+  {
+    "text": "en",
+    "start": 85.1,
+    "end": 85.13,
+    "id": "w261"
+  },
+  {
+    "text": "quelques",
+    "start": 85.46,
+    "end": 85.6,
+    "id": "w262"
+  },
+  {
+    "text": "minutes.",
+    "start": 85.6,
+    "end": 86,
+    "id": "w263"
+  }
+]

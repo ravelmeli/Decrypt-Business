@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "text": "Un litre d'eau du robinet coûte environ un demi-centime : en bouteille, il peut coûter plus de quarante fois plus.",
+  "start": 0.0,
+  "end": 5.93
+ },
+ {
+  "i": 1,
+  "text": "Selon l'observatoire national des services d'eau, le prix moyen est d'environ quatre euros soixante-dix à quatre euros quatre-vingt-dix le mètre cube, assainissement compris.",
+  "start": 6.77,
+  "end": 14.71
+ },
+ {
+  "i": 2,
+  "text": "Un mètre cube, c'est mille litres : cela fait donc environ un demi-centime le litre.",
+  "start": 15.41,
+  "end": 20.72
+ },
+ {
+  "i": 3,
+  "text": "Côté bouteilles, des comparatifs grand public donnent de vingt centimes le litre pour les premiers prix à plus d'un euro cinquante pour les marques premium.",
+  "start": 21.08,
+  "end": 27.045
+ },
+ {
+  "i": 4,
+  "text": "Ces comparatifs ne citent pas leurs sources : ce sont des ordres de grandeur.",
+  "start": 27.535,
+  "end": 30.945
+ },
+ {
+  "i": 5,
+  "text": "Pour une bouteille à vingt centimes le litre, l'écart avec le robinet dépasse déjà quarante fois : c'est mon calcul.",
+  "start": 31.655,
+  "end": 36.86
+ },
+ {
+  "i": 6,
+  "text": "Les Français boiraient environ cent trente-cinq litres d'eau en bouteille par an, selon une estimation reprise par la Fondation Jean-Jaurès.",
+  "start": 37.59,
+  "end": 43.625
+ },
+ {
+  "i": 7,
+  "text": "À vingt centimes le litre, cela ferait environ vingt-sept euros par an, contre moins d'un euro au robinet.",
+  "start": 44.125,
+  "end": 49.14
+ },
+ {
+  "i": 8,
+  "text": "Pourquoi un tel écart ? On avance qu'il paie l'emballage, le transport et le marketing, mais je n'ai pas trouvé de décomposition chiffrée de ce prix.",
+  "start": 49.995,
+  "end": 56.955
+ },
+ {
+  "i": 9,
+  "text": "Côté plastique, l'Ademe compte environ trois cent cinquante mille tonnes de bouteilles plastique pour boissons par an en France, dont cinquante-huit pour cent collectées en deux mille vingt-quatre.",
+  "start": 57.76,
+  "end": 65.33
+ },
+ {
+  "i": 10,
+  "text": "Attention : ce sont des ordres de grandeur, le prix du robinet varie selon les communes et celui de la bouteille selon la marque.",
+  "start": 65.43,
+  "end": 72.28
+ },
+ {
+  "i": 11,
+  "text": "Retenez : l'eau en bouteille coûte des dizaines de fois plus cher que celle du robinet, mais je n'ai pas trouvé le détail de ce prix.",
+  "start": 72.79,
+  "end": 78.84
+ },
+ {
+  "i": 12,
+  "text": "Dites-moi en commentaire : combien de bouteilles d'eau avez-vous achetées cette semaine ?",
+  "start": 79.49,
+  "end": 82.52
+ },
+ {
+  "i": 13,
+  "text": "Abonnez-vous à Decrypt Business pour comprendre l'économie en quelques minutes.",
+  "start": 83.065,
+  "end": 86.1
+ }
+]
