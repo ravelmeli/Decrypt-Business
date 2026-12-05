@@ -1,0 +1,1232 @@
+[
+  {
+    "text": "Le",
+    "start": 0.11,
+    "end": 0.14,
+    "id": "w0"
+  },
+  {
+    "text": "jeu",
+    "start": 0.14,
+    "end": 0.35,
+    "id": "w1"
+  },
+  {
+    "text": "est",
+    "start": 0.35,
+    "end": 0.56,
+    "id": "w2"
+  },
+  {
+    "text": "gratuit,",
+    "start": 0.56,
+    "end": 1.24,
+    "id": "w3"
+  },
+  {
+    "text": "mais",
+    "start": 1.24,
+    "end": 1.42,
+    "id": "w4"
+  },
+  {
+    "text": "très",
+    "start": 1.42,
+    "end": 1.69,
+    "id": "w5"
+  },
+  {
+    "text": "peu",
+    "start": 1.69,
+    "end": 1.78,
+    "id": "w6"
+  },
+  {
+    "text": "de",
+    "start": 1.91,
+    "end": 1.93,
+    "id": "w7"
+  },
+  {
+    "text": "joueurs",
+    "start": 1.93,
+    "end": 2.29,
+    "id": "w8"
+  },
+  {
+    "text": "paient",
+    "start": 2.41,
+    "end": 2.6,
+    "id": "w9"
+  },
+  {
+    "text": "pour",
+    "start": 2.71,
+    "end": 2.8,
+    "id": "w10"
+  },
+  {
+    "text": "tous",
+    "start": 2.92,
+    "end": 3.04,
+    "id": "w11"
+  },
+  {
+    "text": "les",
+    "start": 3.04,
+    "end": 3.17,
+    "id": "w12"
+  },
+  {
+    "text": "autres.",
+    "start": 3.2,
+    "end": 3.68,
+    "id": "w13"
+  },
+  {
+    "text": "Un",
+    "start": 3.81,
+    "end": 3.83,
+    "id": "w14"
+  },
+  {
+    "text": "jeu",
+    "start": 3.83,
+    "end": 4.03,
+    "id": "w15"
+  },
+  {
+    "text": "gratuit,",
+    "start": 4.03,
+    "end": 4.54,
+    "id": "w16"
+  },
+  {
+    "text": "dit",
+    "start": 4.68,
+    "end": 4.82,
+    "id": "w17"
+  },
+  {
+    "text": "Free",
+    "start": 4.82,
+    "end": 5.08,
+    "id": "w18"
+  },
+  {
+    "text": "To",
+    "start": 5.08,
+    "end": 5.12,
+    "id": "w19"
+  },
+  {
+    "text": "Play,",
+    "start": 5.26,
+    "end": 5.64,
+    "id": "w20"
+  },
+  {
+    "text": "gagne",
+    "start": 5.64,
+    "end": 5.9,
+    "id": "w21"
+  },
+  {
+    "text": "son",
+    "start": 5.9,
+    "end": 5.99,
+    "id": "w22"
+  },
+  {
+    "text": "argent",
+    "start": 6.15,
+    "end": 6.3,
+    "id": "w23"
+  },
+  {
+    "text": "grâce",
+    "start": 6.41,
+    "end": 6.65,
+    "id": "w24"
+  },
+  {
+    "text": "aux",
+    "start": 6.65,
+    "end": 6.81,
+    "id": "w25"
+  },
+  {
+    "text": "achats",
+    "start": 6.81,
+    "end": 7.12,
+    "id": "w26"
+  },
+  {
+    "text": "à",
+    "start": 7.12,
+    "end": 7.18,
+    "id": "w27"
+  },
+  {
+    "text": "l'intérieur",
+    "start": 7.18,
+    "end": 7.84,
+    "id": "w28"
+  },
+  {
+    "text": "du",
+    "start": 7.84,
+    "end": 7.92,
+    "id": "w29"
+  },
+  {
+    "text": "jeu.",
+    "start": 7.92,
+    "end": 8.4,
+    "id": "w30"
+  },
+  {
+    "text": "Or,",
+    "start": 8.51,
+    "end": 8.62,
+    "id": "w31"
+  },
+  {
+    "text": "selon",
+    "start": 8.62,
+    "end": 8.9,
+    "id": "w32"
+  },
+  {
+    "text": "un",
+    "start": 8.9,
+    "end": 9.01,
+    "id": "w33"
+  },
+  {
+    "text": "rapport",
+    "start": 9.01,
+    "end": 9.4,
+    "id": "w34"
+  },
+  {
+    "text": "de",
+    "start": 9.4,
+    "end": 9.51,
+    "id": "w35"
+  },
+  {
+    "text": "la",
+    "start": 9.51,
+    "end": 9.56,
+    "id": "w36"
+  },
+  {
+    "text": "société",
+    "start": 9.62,
+    "end": 9.83,
+    "id": "w37"
+  },
+  {
+    "text": "SWERVE,",
+    "start": 10.09,
+    "end": 10.5,
+    "id": "w38"
+  },
+  {
+    "text": "publié",
+    "start": 10.5,
+    "end": 10.87,
+    "id": "w39"
+  },
+  {
+    "text": "en",
+    "start": 10.87,
+    "end": 10.99,
+    "id": "w40"
+  },
+  {
+    "text": "2014,",
+    "start": 10.99,
+    "end": 11.88,
+    "id": "w41"
+  },
+  {
+    "text": "seulement",
+    "start": 12.02,
+    "end": 12.45,
+    "id": "w42"
+  },
+  {
+    "text": "1,5%",
+    "start": 12.45,
+    "end": 12.99,
+    "id": "w43"
+  },
+  {
+    "text": "des",
+    "start": 12.99,
+    "end": 13.17,
+    "id": "w44"
+  },
+  {
+    "text": "joueurs",
+    "start": 13.17,
+    "end": 13.59,
+    "id": "w45"
+  },
+  {
+    "text": "avaient",
+    "start": 13.59,
+    "end": 14.02,
+    "id": "w46"
+  },
+  {
+    "text": "dépensé",
+    "start": 14.02,
+    "end": 14.44,
+    "id": "w47"
+  },
+  {
+    "text": "de",
+    "start": 14.44,
+    "end": 14.5,
+    "id": "w48"
+  },
+  {
+    "text": "l'argent.",
+    "start": 14.6,
+    "end": 15.14,
+    "id": "w49"
+  },
+  {
+    "text": "Et",
+    "start": 15.25,
+    "end": 15.26,
+    "id": "w50"
+  },
+  {
+    "text": "d'après",
+    "start": 15.26,
+    "end": 15.66,
+    "id": "w51"
+  },
+  {
+    "text": "ce",
+    "start": 15.66,
+    "end": 15.78,
+    "id": "w52"
+  },
+  {
+    "text": "même",
+    "start": 15.78,
+    "end": 15.98,
+    "id": "w53"
+  },
+  {
+    "text": "rapport,",
+    "start": 16.12,
+    "end": 16.56,
+    "id": "w54"
+  },
+  {
+    "text": "0,15%",
+    "start": 16.81,
+    "end": 17.43,
+    "id": "w55"
+  },
+  {
+    "text": "des",
+    "start": 17.59,
+    "end": 17.72,
+    "id": "w56"
+  },
+  {
+    "text": "joueurs",
+    "start": 17.72,
+    "end": 18.3,
+    "id": "w57"
+  },
+  {
+    "text": "généraient",
+    "start": 18.3,
+    "end": 18.85,
+    "id": "w58"
+  },
+  {
+    "text": "la",
+    "start": 18.85,
+    "end": 19.08,
+    "id": "w59"
+  },
+  {
+    "text": "moitié",
+    "start": 19.08,
+    "end": 19.4,
+    "id": "w60"
+  },
+  {
+    "text": "des",
+    "start": 19.4,
+    "end": 19.47,
+    "id": "w61"
+  },
+  {
+    "text": "achats",
+    "start": 19.6,
+    "end": 19.94,
+    "id": "w62"
+  },
+  {
+    "text": "intégrés.",
+    "start": 19.94,
+    "end": 20.7,
+    "id": "w63"
+  },
+  {
+    "text": "On",
+    "start": 20.7,
+    "end": 20.82,
+    "id": "w64"
+  },
+  {
+    "text": "les",
+    "start": 20.82,
+    "end": 20.97,
+    "id": "w65"
+  },
+  {
+    "text": "appelle",
+    "start": 20.97,
+    "end": 21.35,
+    "id": "w66"
+  },
+  {
+    "text": "les",
+    "start": 21.35,
+    "end": 21.51,
+    "id": "w67"
+  },
+  {
+    "text": "baleines,",
+    "start": 21.51,
+    "end": 22.08,
+    "id": "w68"
+  },
+  {
+    "text": "ce",
+    "start": 22.08,
+    "end": 22.12,
+    "id": "w69"
+  },
+  {
+    "text": "sont",
+    "start": 22.39,
+    "end": 22.42,
+    "id": "w70"
+  },
+  {
+    "text": "les",
+    "start": 22.42,
+    "end": 22.48,
+    "id": "w71"
+  },
+  {
+    "text": "plus",
+    "start": 22.61,
+    "end": 22.82,
+    "id": "w72"
+  },
+  {
+    "text": "gros",
+    "start": 22.82,
+    "end": 22.99,
+    "id": "w73"
+  },
+  {
+    "text": "dépensiers.",
+    "start": 23.15,
+    "end": 23.84,
+    "id": "w74"
+  },
+  {
+    "text": "Une",
+    "start": 23.96,
+    "end": 24.03,
+    "id": "w75"
+  },
+  {
+    "text": "autre",
+    "start": 24.03,
+    "end": 24.34,
+    "id": "w76"
+  },
+  {
+    "text": "étude",
+    "start": 24.34,
+    "end": 24.65,
+    "id": "w77"
+  },
+  {
+    "text": "de",
+    "start": 24.65,
+    "end": 24.68,
+    "id": "w78"
+  },
+  {
+    "text": "Playnomex",
+    "start": 24.82,
+    "end": 25.33,
+    "id": "w79"
+  },
+  {
+    "text": "en",
+    "start": 25.33,
+    "end": 25.53,
+    "id": "w80"
+  },
+  {
+    "text": "2013",
+    "start": 25.53,
+    "end": 26.18,
+    "id": "w81"
+  },
+  {
+    "text": "trouve",
+    "start": 26.38,
+    "end": 26.58,
+    "id": "w82"
+  },
+  {
+    "text": "qu'1%",
+    "start": 26.58,
+    "end": 26.91,
+    "id": "w83"
+  },
+  {
+    "text": "des",
+    "start": 26.95,
+    "end": 27.1,
+    "id": "w84"
+  },
+  {
+    "text": "joueurs",
+    "start": 27.1,
+    "end": 27.43,
+    "id": "w85"
+  },
+  {
+    "text": "payants",
+    "start": 27.49,
+    "end": 27.68,
+    "id": "w86"
+  },
+  {
+    "text": "rapportaient",
+    "start": 27.95,
+    "end": 28.49,
+    "id": "w87"
+  },
+  {
+    "text": "environ",
+    "start": 28.49,
+    "end": 28.86,
+    "id": "w88"
+  },
+  {
+    "text": "1,3",
+    "start": 28.97,
+    "end": 29.29,
+    "id": "w89"
+  },
+  {
+    "text": "du",
+    "start": 29.29,
+    "end": 29.39,
+    "id": "w90"
+  },
+  {
+    "text": "chiffre",
+    "start": 29.39,
+    "end": 29.76,
+    "id": "w91"
+  },
+  {
+    "text": "d'affaires.",
+    "start": 29.76,
+    "end": 30.56,
+    "id": "w92"
+  },
+  {
+    "text": "Attention,",
+    "start": 30.68,
+    "end": 31.09,
+    "id": "w93"
+  },
+  {
+    "text": "ces",
+    "start": 31.09,
+    "end": 31.22,
+    "id": "w94"
+  },
+  {
+    "text": "études",
+    "start": 31.22,
+    "end": 31.4,
+    "id": "w95"
+  },
+  {
+    "text": "ne",
+    "start": 31.54,
+    "end": 31.6,
+    "id": "w96"
+  },
+  {
+    "text": "mesurent",
+    "start": 31.6,
+    "end": 31.98,
+    "id": "w97"
+  },
+  {
+    "text": "pas",
+    "start": 31.98,
+    "end": 31.99,
+    "id": "w98"
+  },
+  {
+    "text": "la",
+    "start": 31.99,
+    "end": 32.25,
+    "id": "w99"
+  },
+  {
+    "text": "même",
+    "start": 32.25,
+    "end": 32.34,
+    "id": "w100"
+  },
+  {
+    "text": "chose,",
+    "start": 32.47,
+    "end": 32.82,
+    "id": "w101"
+  },
+  {
+    "text": "leurs",
+    "start": 32.82,
+    "end": 33.08,
+    "id": "w102"
+  },
+  {
+    "text": "chiffres",
+    "start": 33.08,
+    "end": 33.49,
+    "id": "w103"
+  },
+  {
+    "text": "ne",
+    "start": 33.51,
+    "end": 33.59,
+    "id": "w104"
+  },
+  {
+    "text": "sont",
+    "start": 33.59,
+    "end": 33.8,
+    "id": "w105"
+  },
+  {
+    "text": "donc",
+    "start": 33.8,
+    "end": 33.98,
+    "id": "w106"
+  },
+  {
+    "text": "pas",
+    "start": 33.98,
+    "end": 34.13,
+    "id": "w107"
+  },
+  {
+    "text": "comparables",
+    "start": 34.47,
+    "end": 34.72,
+    "id": "w108"
+  },
+  {
+    "text": "entre",
+    "start": 34.73,
+    "end": 34.88,
+    "id": "w109"
+  },
+  {
+    "text": "eux.",
+    "start": 35.02,
+    "end": 35.36,
+    "id": "w110"
+  },
+  {
+    "text": "Plus",
+    "start": 35.48,
+    "end": 35.58,
+    "id": "w111"
+  },
+  {
+    "text": "récemment,",
+    "start": 35.58,
+    "end": 36.16,
+    "id": "w112"
+  },
+  {
+    "text": "DeltaDNA,",
+    "start": 36.16,
+    "end": 36.68,
+    "id": "w113"
+  },
+  {
+    "text": "sur",
+    "start": 36.68,
+    "end": 36.78,
+    "id": "w114"
+  },
+  {
+    "text": "plus",
+    "start": 37.05,
+    "end": 37.06,
+    "id": "w115"
+  },
+  {
+    "text": "de",
+    "start": 37.06,
+    "end": 37.14,
+    "id": "w116"
+  },
+  {
+    "text": "800",
+    "start": 37.27,
+    "end": 37.65,
+    "id": "w117"
+  },
+  {
+    "text": "millions",
+    "start": 37.67,
+    "end": 38.09,
+    "id": "w118"
+  },
+  {
+    "text": "de",
+    "start": 38.09,
+    "end": 38.18,
+    "id": "w119"
+  },
+  {
+    "text": "joueurs,",
+    "start": 38.28,
+    "end": 38.76,
+    "id": "w120"
+  },
+  {
+    "text": "compte",
+    "start": 38.88,
+    "end": 39.18,
+    "id": "w121"
+  },
+  {
+    "text": "4,02%",
+    "start": 39.19,
+    "end": 40.04,
+    "id": "w122"
+  },
+  {
+    "text": "de",
+    "start": 40.04,
+    "end": 40.18,
+    "id": "w123"
+  },
+  {
+    "text": "payants",
+    "start": 40.18,
+    "end": 40.67,
+    "id": "w124"
+  },
+  {
+    "text": "en",
+    "start": 40.67,
+    "end": 40.81,
+    "id": "w125"
+  },
+  {
+    "text": "Amérique",
+    "start": 40.81,
+    "end": 41.36,
+    "id": "w126"
+  },
+  {
+    "text": "du",
+    "start": 41.47,
+    "end": 41.5,
+    "id": "w127"
+  },
+  {
+    "text": "Nord",
+    "start": 41.55,
+    "end": 41.86,
+    "id": "w128"
+  },
+  {
+    "text": "et",
+    "start": 41.86,
+    "end": 42.04,
+    "id": "w129"
+  },
+  {
+    "text": "2,43%",
+    "start": 42.04,
+    "end": 43.09,
+    "id": "w130"
+  },
+  {
+    "text": "en",
+    "start": 43.22,
+    "end": 43.36,
+    "id": "w131"
+  },
+  {
+    "text": "Europe.",
+    "start": 43.36,
+    "end": 44.24,
+    "id": "w132"
+  },
+  {
+    "text": "La",
+    "start": 44.24,
+    "end": 44.38,
+    "id": "w133"
+  },
+  {
+    "text": "société",
+    "start": 44.38,
+    "end": 44.69,
+    "id": "w134"
+  },
+  {
+    "text": "ajoute",
+    "start": 44.75,
+    "end": 45.01,
+    "id": "w135"
+  },
+  {
+    "text": "que",
+    "start": 45.01,
+    "end": 45.1,
+    "id": "w136"
+  },
+  {
+    "text": "les",
+    "start": 45.24,
+    "end": 45.31,
+    "id": "w137"
+  },
+  {
+    "text": "jeux",
+    "start": 45.31,
+    "end": 45.51,
+    "id": "w138"
+  },
+  {
+    "text": "comptent",
+    "start": 45.51,
+    "end": 45.91,
+    "id": "w139"
+  },
+  {
+    "text": "aujourd'hui",
+    "start": 45.95,
+    "end": 46.46,
+    "id": "w140"
+  },
+  {
+    "text": "davantage",
+    "start": 46.46,
+    "end": 46.86,
+    "id": "w141"
+  },
+  {
+    "text": "de",
+    "start": 46.96,
+    "end": 47.01,
+    "id": "w142"
+  },
+  {
+    "text": "petits",
+    "start": 47.05,
+    "end": 47.31,
+    "id": "w143"
+  },
+  {
+    "text": "payeurs,",
+    "start": 47.31,
+    "end": 47.78,
+    "id": "w144"
+  },
+  {
+    "text": "à",
+    "start": 47.83,
+    "end": 47.86,
+    "id": "w145"
+  },
+  {
+    "text": "côté",
+    "start": 47.86,
+    "end": 48.2,
+    "id": "w146"
+  },
+  {
+    "text": "des",
+    "start": 48.2,
+    "end": 48.37,
+    "id": "w147"
+  },
+  {
+    "text": "baleines.",
+    "start": 48.37,
+    "end": 49.07,
+    "id": "w148"
+  },
+  {
+    "text": "Ces",
+    "start": 49.28,
+    "end": 49.31,
+    "id": "w149"
+  },
+  {
+    "text": "études",
+    "start": 49.31,
+    "end": 49.58,
+    "id": "w150"
+  },
+  {
+    "text": "datent",
+    "start": 49.65,
+    "end": 49.91,
+    "id": "w151"
+  },
+  {
+    "text": "de",
+    "start": 49.91,
+    "end": 50,
+    "id": "w152"
+  },
+  {
+    "text": "2013",
+    "start": 50.14,
+    "end": 50.59,
+    "id": "w153"
+  },
+  {
+    "text": "à",
+    "start": 50.59,
+    "end": 50.85,
+    "id": "w154"
+  },
+  {
+    "text": "2018,",
+    "start": 50.85,
+    "end": 51.38,
+    "id": "w155"
+  },
+  {
+    "text": "je",
+    "start": 51.38,
+    "end": 51.45,
+    "id": "w156"
+  },
+  {
+    "text": "n'ai",
+    "start": 51.53,
+    "end": 51.68,
+    "id": "w157"
+  },
+  {
+    "text": "pas",
+    "start": 51.68,
+    "end": 51.76,
+    "id": "w158"
+  },
+  {
+    "text": "trouvé",
+    "start": 51.87,
+    "end": 52.13,
+    "id": "w159"
+  },
+  {
+    "text": "de",
+    "start": 52.13,
+    "end": 52.23,
+    "id": "w160"
+  },
+  {
+    "text": "données",
+    "start": 52.23,
+    "end": 52.57,
+    "id": "w161"
+  },
+  {
+    "text": "récentes",
+    "start": 52.57,
+    "end": 52.98,
+    "id": "w162"
+  },
+  {
+    "text": "et",
+    "start": 52.98,
+    "end": 53.1,
+    "id": "w163"
+  },
+  {
+    "text": "fiables.",
+    "start": 53.1,
+    "end": 53.66,
+    "id": "w164"
+  },
+  {
+    "text": "Retenez,",
+    "start": 53.78,
+    "end": 54.17,
+    "id": "w165"
+  },
+  {
+    "text": "un",
+    "start": 54.17,
+    "end": 54.28,
+    "id": "w166"
+  },
+  {
+    "text": "jeu",
+    "start": 54.28,
+    "end": 54.45,
+    "id": "w167"
+  },
+  {
+    "text": "gratuit",
+    "start": 54.45,
+    "end": 54.81,
+    "id": "w168"
+  },
+  {
+    "text": "repose",
+    "start": 54.89,
+    "end": 55.08,
+    "id": "w169"
+  },
+  {
+    "text": "sur",
+    "start": 55.22,
+    "end": 55.37,
+    "id": "w170"
+  },
+  {
+    "text": "une",
+    "start": 55.37,
+    "end": 55.44,
+    "id": "w171"
+  },
+  {
+    "text": "minorité",
+    "start": 55.57,
+    "end": 55.95,
+    "id": "w172"
+  },
+  {
+    "text": "de",
+    "start": 55.95,
+    "end": 56.11,
+    "id": "w173"
+  },
+  {
+    "text": "joueurs",
+    "start": 56.11,
+    "end": 56.46,
+    "id": "w174"
+  },
+  {
+    "text": "qui",
+    "start": 56.58,
+    "end": 56.68,
+    "id": "w175"
+  },
+  {
+    "text": "paient,",
+    "start": 56.68,
+    "end": 57.16,
+    "id": "w176"
+  },
+  {
+    "text": "mais",
+    "start": 57.28,
+    "end": 57.45,
+    "id": "w177"
+  },
+  {
+    "text": "la",
+    "start": 57.45,
+    "end": 57.58,
+    "id": "w178"
+  },
+  {
+    "text": "part",
+    "start": 57.59,
+    "end": 57.88,
+    "id": "w179"
+  },
+  {
+    "text": "exacte",
+    "start": 57.88,
+    "end": 58.31,
+    "id": "w180"
+  },
+  {
+    "text": "varie",
+    "start": 58.39,
+    "end": 58.58,
+    "id": "w181"
+  },
+  {
+    "text": "selon",
+    "start": 58.85,
+    "end": 58.94,
+    "id": "w182"
+  },
+  {
+    "text": "les",
+    "start": 59.07,
+    "end": 59.23,
+    "id": "w183"
+  },
+  {
+    "text": "études.",
+    "start": 59.26,
+    "end": 59.96,
+    "id": "w184"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 60.01,
+    "end": 60.38,
+    "id": "w185"
+  },
+  {
+    "text": "en",
+    "start": 60.45,
+    "end": 60.51,
+    "id": "w186"
+  },
+  {
+    "text": "commentaire,",
+    "start": 60.51,
+    "end": 61.22,
+    "id": "w187"
+  },
+  {
+    "text": "avez-vous",
+    "start": 61.22,
+    "end": 61.75,
+    "id": "w188"
+  },
+  {
+    "text": "déjà",
+    "start": 61.86,
+    "end": 62,
+    "id": "w189"
+  },
+  {
+    "text": "payé",
+    "start": 62,
+    "end": 62.24,
+    "id": "w190"
+  },
+  {
+    "text": "dans",
+    "start": 62.24,
+    "end": 62.48,
+    "id": "w191"
+  },
+  {
+    "text": "un",
+    "start": 62.48,
+    "end": 62.56,
+    "id": "w192"
+  },
+  {
+    "text": "jeu",
+    "start": 62.66,
+    "end": 62.76,
+    "id": "w193"
+  },
+  {
+    "text": "gratuit?",
+    "start": 62.88,
+    "end": 63.4,
+    "id": "w194"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 63.55,
+    "end": 63.99,
+    "id": "w195"
+  },
+  {
+    "text": "à",
+    "start": 63.99,
+    "end": 64.03,
+    "id": "w196"
+  },
+  {
+    "text": "Descripts",
+    "start": 64.03,
+    "end": 64.42,
+    "id": "w197"
+  },
+  {
+    "text": "Business",
+    "start": 64.44,
+    "end": 64.78,
+    "id": "w198"
+  },
+  {
+    "text": "pour",
+    "start": 64.78,
+    "end": 64.88,
+    "id": "w199"
+  },
+  {
+    "text": "comprendre",
+    "start": 65.15,
+    "end": 65.41,
+    "id": "w200"
+  },
+  {
+    "text": "l'économie",
+    "start": 65.41,
+    "end": 65.75,
+    "id": "w201"
+  },
+  {
+    "text": "en",
+    "start": 65.91,
+    "end": 65.93,
+    "id": "w202"
+  },
+  {
+    "text": "quelques",
+    "start": 65.93,
+    "end": 66.26,
+    "id": "w203"
+  },
+  {
+    "text": "minutes.",
+    "start": 66.38,
+    "end": 66.74,
+    "id": "w204"
+  }
+]

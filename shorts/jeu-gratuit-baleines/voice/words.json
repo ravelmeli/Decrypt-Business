@@ -1,0 +1,1696 @@
+[
+{
+"line": 0,
+"t": "Le",
+"s": 0.1,
+"e": 0.22,
+"matched": true
+},
+{
+"line": 0,
+"t": "jeu",
+"s": 0.22,
+"e": 0.34,
+"matched": true
+},
+{
+"line": 0,
+"t": "est",
+"s": 0.34,
+"e": 0.487,
+"matched": true
+},
+{
+"line": 0,
+"t": "gratuit,",
+"s": 0.487,
+"e": 1.133,
+"matched": true
+},
+{
+"line": 0,
+"t": "mais",
+"s": 1.133,
+"e": 1.304,
+"matched": true
+},
+{
+"line": 0,
+"t": "très",
+"s": 1.304,
+"e": 1.51,
+"matched": true
+},
+{
+"line": 0,
+"t": "peu",
+"s": 1.51,
+"e": 1.685,
+"matched": true
+},
+{
+"line": 0,
+"t": "de",
+"s": 1.685,
+"e": 1.88,
+"matched": true
+},
+{
+"line": 0,
+"t": "joueurs",
+"s": 1.88,
+"e": 2.244,
+"matched": true
+},
+{
+"line": 0,
+"t": "paient",
+"s": 2.244,
+"e": 2.445,
+"matched": true
+},
+{
+"line": 0,
+"t": "pour",
+"s": 2.445,
+"e": 2.69,
+"matched": true
+},
+{
+"line": 0,
+"t": "tous",
+"s": 2.69,
+"e": 2.92,
+"matched": true
+},
+{
+"line": 0,
+"t": "les",
+"s": 2.92,
+"e": 3.04,
+"matched": true
+},
+{
+"line": 0,
+"t": "autres.",
+"s": 3.04,
+"e": 3.45,
+"matched": true
+},
+{
+"line": 1,
+"t": "Un",
+"s": 3.925,
+"e": 4.045,
+"matched": true
+},
+{
+"line": 1,
+"t": "jeu",
+"s": 4.045,
+"e": 4.165,
+"matched": true
+},
+{
+"line": 1,
+"t": "gratuit,",
+"s": 4.165,
+"e": 4.723,
+"matched": true
+},
+{
+"line": 1,
+"t": "dit",
+"s": 4.723,
+"e": 4.843,
+"matched": true
+},
+{
+"line": 1,
+"t": "«",
+"s": 4.843,
+"e": 4.963,
+"matched": false
+},
+{
+"line": 1,
+"t": "free",
+"s": 4.963,
+"e": 5.105,
+"matched": true
+},
+{
+"line": 1,
+"t": "to",
+"s": 5.105,
+"e": 5.252,
+"matched": true
+},
+{
+"line": 1,
+"t": "play",
+"s": 5.252,
+"e": 5.52,
+"matched": true
+},
+{
+"line": 1,
+"t": "»,",
+"s": 5.52,
+"e": 5.64,
+"matched": false
+},
+{
+"line": 1,
+"t": "gagne",
+"s": 5.64,
+"e": 5.836,
+"matched": true
+},
+{
+"line": 1,
+"t": "son",
+"s": 5.836,
+"e": 5.96,
+"matched": true
+},
+{
+"line": 1,
+"t": "argent",
+"s": 5.96,
+"e": 6.301,
+"matched": true
+},
+{
+"line": 1,
+"t": "grâce",
+"s": 6.301,
+"e": 6.6,
+"matched": true
+},
+{
+"line": 1,
+"t": "aux",
+"s": 6.6,
+"e": 6.72,
+"matched": true
+},
+{
+"line": 1,
+"t": "achats",
+"s": 6.72,
+"e": 6.955,
+"matched": true
+},
+{
+"line": 1,
+"t": "à",
+"s": 6.955,
+"e": 7.075,
+"matched": true
+},
+{
+"line": 1,
+"t": "l'intérieur",
+"s": 7.075,
+"e": 7.575,
+"matched": true
+},
+{
+"line": 1,
+"t": "du",
+"s": 7.575,
+"e": 7.695,
+"matched": true
+},
+{
+"line": 1,
+"t": "jeu.",
+"s": 7.695,
+"e": 8.115,
+"matched": true
+},
+{
+"line": 2,
+"t": "Or,",
+"s": 8.575,
+"e": 8.695,
+"matched": true
+},
+{
+"line": 2,
+"t": "selon",
+"s": 8.695,
+"e": 8.97,
+"matched": true
+},
+{
+"line": 2,
+"t": "un",
+"s": 8.97,
+"e": 9.09,
+"matched": true
+},
+{
+"line": 2,
+"t": "rapport",
+"s": 9.09,
+"e": 9.41,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 9.41,
+"e": 9.57,
+"matched": true
+},
+{
+"line": 2,
+"t": "la",
+"s": 9.57,
+"e": 9.69,
+"matched": true
+},
+{
+"line": 2,
+"t": "société",
+"s": 9.69,
+"e": 10.015,
+"matched": true
+},
+{
+"line": 2,
+"t": "Swrve",
+"s": 10.015,
+"e": 10.64,
+"matched": false
+},
+{
+"line": 2,
+"t": "publié",
+"s": 10.64,
+"e": 10.917,
+"matched": true
+},
+{
+"line": 2,
+"t": "en",
+"s": 10.917,
+"e": 11.235,
+"matched": true
+},
+{
+"line": 2,
+"t": "deux",
+"s": 11.235,
+"e": 11.39,
+"matched": false
+},
+{
+"line": 2,
+"t": "mille",
+"s": 11.39,
+"e": 11.771,
+"matched": false
+},
+{
+"line": 2,
+"t": "quatorze,",
+"s": 11.771,
+"e": 12.095,
+"matched": false
+},
+{
+"line": 2,
+"t": "seulement",
+"s": 12.095,
+"e": 12.215,
+"matched": true
+},
+{
+"line": 2,
+"t": "un",
+"s": 12.215,
+"e": 12.358,
+"matched": false
+},
+{
+"line": 2,
+"t": "virgule",
+"s": 12.358,
+"e": 12.485,
+"matched": false
+},
+{
+"line": 2,
+"t": "cinq",
+"s": 12.485,
+"e": 12.66,
+"matched": false
+},
+{
+"line": 2,
+"t": "pour",
+"s": 12.66,
+"e": 12.838,
+"matched": true
+},
+{
+"line": 2,
+"t": "cent",
+"s": 12.838,
+"e": 13.0,
+"matched": true
+},
+{
+"line": 2,
+"t": "des",
+"s": 13.0,
+"e": 13.155,
+"matched": true
+},
+{
+"line": 2,
+"t": "joueurs",
+"s": 13.155,
+"e": 13.61,
+"matched": true
+},
+{
+"line": 2,
+"t": "avaient",
+"s": 13.61,
+"e": 14.036,
+"matched": true
+},
+{
+"line": 2,
+"t": "dépensé",
+"s": 14.036,
+"e": 14.41,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 14.41,
+"e": 14.61,
+"matched": true
+},
+{
+"line": 2,
+"t": "l'argent.",
+"s": 14.61,
+"e": 15.145,
+"matched": true
+},
+{
+"line": 3,
+"t": "Et",
+"s": 15.325,
+"e": 15.445,
+"matched": true
+},
+{
+"line": 3,
+"t": "d'après",
+"s": 15.445,
+"e": 15.68,
+"matched": true
+},
+{
+"line": 3,
+"t": "ce",
+"s": 15.68,
+"e": 15.8,
+"matched": true
+},
+{
+"line": 3,
+"t": "même",
+"s": 15.8,
+"e": 16.108,
+"matched": true
+},
+{
+"line": 3,
+"t": "rapport,",
+"s": 16.108,
+"e": 16.315,
+"matched": true
+},
+{
+"line": 3,
+"t": "zéro",
+"s": 16.315,
+"e": 16.52,
+"matched": false
+},
+{
+"line": 3,
+"t": "virgule",
+"s": 16.52,
+"e": 16.775,
+"matched": false
+},
+{
+"line": 3,
+"t": "quinze",
+"s": 16.775,
+"e": 16.997,
+"matched": false
+},
+{
+"line": 3,
+"t": "pour",
+"s": 16.997,
+"e": 17.275,
+"matched": true
+},
+{
+"line": 3,
+"t": "cent",
+"s": 17.275,
+"e": 17.64,
+"matched": true
+},
+{
+"line": 3,
+"t": "des",
+"s": 17.64,
+"e": 17.76,
+"matched": true
+},
+{
+"line": 3,
+"t": "joueurs",
+"s": 17.76,
+"e": 18.345,
+"matched": true
+},
+{
+"line": 3,
+"t": "généraient",
+"s": 18.345,
+"e": 18.815,
+"matched": true
+},
+{
+"line": 3,
+"t": "la",
+"s": 18.815,
+"e": 19.043,
+"matched": true
+},
+{
+"line": 3,
+"t": "moitié",
+"s": 19.043,
+"e": 19.4,
+"matched": true
+},
+{
+"line": 3,
+"t": "des",
+"s": 19.4,
+"e": 19.559,
+"matched": true
+},
+{
+"line": 3,
+"t": "achats",
+"s": 19.559,
+"e": 19.845,
+"matched": true
+},
+{
+"line": 3,
+"t": "intégrés.",
+"s": 19.845,
+"e": 20.65,
+"matched": true
+},
+{
+"line": 4,
+"t": "On",
+"s": 20.75,
+"e": 20.905,
+"matched": true
+},
+{
+"line": 4,
+"t": "les",
+"s": 20.905,
+"e": 21.025,
+"matched": true
+},
+{
+"line": 4,
+"t": "appelle",
+"s": 21.025,
+"e": 21.392,
+"matched": true
+},
+{
+"line": 4,
+"t": "les",
+"s": 21.392,
+"e": 21.55,
+"matched": true
+},
+{
+"line": 4,
+"t": "baleines",
+"s": 21.55,
+"e": 21.831,
+"matched": true
+},
+{
+"line": 4,
+"t": ":",
+"s": 21.831,
+"e": 22.175,
+"matched": false
+},
+{
+"line": 4,
+"t": "ce",
+"s": 22.175,
+"e": 22.418,
+"matched": true
+},
+{
+"line": 4,
+"t": "sont",
+"s": 22.418,
+"e": 22.538,
+"matched": true
+},
+{
+"line": 4,
+"t": "les",
+"s": 22.538,
+"e": 22.658,
+"matched": true
+},
+{
+"line": 4,
+"t": "plus",
+"s": 22.658,
+"e": 22.843,
+"matched": true
+},
+{
+"line": 4,
+"t": "gros",
+"s": 22.843,
+"e": 23.215,
+"matched": true
+},
+{
+"line": 4,
+"t": "dépensiers.",
+"s": 23.215,
+"e": 23.85,
+"matched": true
+},
+{
+"line": 5,
+"t": "Une",
+"s": 24.045,
+"e": 24.165,
+"matched": true
+},
+{
+"line": 5,
+"t": "autre",
+"s": 24.165,
+"e": 24.395,
+"matched": true
+},
+{
+"line": 5,
+"t": "étude,",
+"s": 24.395,
+"e": 24.565,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 24.565,
+"e": 24.925,
+"matched": true
+},
+{
+"line": 5,
+"t": "Playnomics",
+"s": 24.925,
+"e": 25.35,
+"matched": false
+},
+{
+"line": 5,
+"t": "en",
+"s": 25.35,
+"e": 25.587,
+"matched": true
+},
+{
+"line": 5,
+"t": "deux",
+"s": 25.587,
+"e": 25.85,
+"matched": false
+},
+{
+"line": 5,
+"t": "mille",
+"s": 25.85,
+"e": 26.114,
+"matched": false
+},
+{
+"line": 5,
+"t": "treize,",
+"s": 26.114,
+"e": 26.41,
+"matched": false
+},
+{
+"line": 5,
+"t": "trouve",
+"s": 26.41,
+"e": 26.533,
+"matched": true
+},
+{
+"line": 5,
+"t": "qu'un",
+"s": 26.533,
+"e": 26.735,
+"matched": false
+},
+{
+"line": 5,
+"t": "pour",
+"s": 26.735,
+"e": 26.855,
+"matched": true
+},
+{
+"line": 5,
+"t": "cent",
+"s": 26.855,
+"e": 26.975,
+"matched": true
+},
+{
+"line": 5,
+"t": "des",
+"s": 26.975,
+"e": 27.11,
+"matched": true
+},
+{
+"line": 5,
+"t": "joueurs",
+"s": 27.11,
+"e": 27.585,
+"matched": true
+},
+{
+"line": 5,
+"t": "payants",
+"s": 27.585,
+"e": 28.03,
+"matched": true
+},
+{
+"line": 5,
+"t": "rapportaient",
+"s": 28.03,
+"e": 28.494,
+"matched": true
+},
+{
+"line": 5,
+"t": "environ",
+"s": 28.494,
+"e": 28.79,
+"matched": true
+},
+{
+"line": 5,
+"t": "un",
+"s": 28.79,
+"e": 29.11,
+"matched": false
+},
+{
+"line": 5,
+"t": "tiers",
+"s": 29.11,
+"e": 29.296,
+"matched": false
+},
+{
+"line": 5,
+"t": "du",
+"s": 29.296,
+"e": 29.416,
+"matched": true
+},
+{
+"line": 5,
+"t": "chiffre",
+"s": 29.416,
+"e": 29.855,
+"matched": true
+},
+{
+"line": 5,
+"t": "d'affaires.",
+"s": 29.855,
+"e": 30.57,
+"matched": true
+},
+{
+"line": 6,
+"t": "Attention",
+"s": 30.745,
+"e": 30.87,
+"matched": true
+},
+{
+"line": 6,
+"t": ":",
+"s": 30.87,
+"e": 31.065,
+"matched": false
+},
+{
+"line": 6,
+"t": "ces",
+"s": 31.065,
+"e": 31.19,
+"matched": true
+},
+{
+"line": 6,
+"t": "études",
+"s": 31.19,
+"e": 31.6,
+"matched": true
+},
+{
+"line": 6,
+"t": "ne",
+"s": 31.6,
+"e": 31.72,
+"matched": true
+},
+{
+"line": 6,
+"t": "mesurent",
+"s": 31.72,
+"e": 32.07,
+"matched": true
+},
+{
+"line": 6,
+"t": "pas",
+"s": 32.07,
+"e": 32.19,
+"matched": true
+},
+{
+"line": 6,
+"t": "la",
+"s": 32.19,
+"e": 32.31,
+"matched": true
+},
+{
+"line": 6,
+"t": "même",
+"s": 32.31,
+"e": 32.54,
+"matched": true
+},
+{
+"line": 6,
+"t": "chose,",
+"s": 32.54,
+"e": 32.895,
+"matched": true
+},
+{
+"line": 6,
+"t": "leurs",
+"s": 32.895,
+"e": 33.13,
+"matched": true
+},
+{
+"line": 6,
+"t": "chiffres",
+"s": 33.13,
+"e": 33.455,
+"matched": true
+},
+{
+"line": 6,
+"t": "ne",
+"s": 33.455,
+"e": 33.592,
+"matched": true
+},
+{
+"line": 6,
+"t": "sont",
+"s": 33.592,
+"e": 33.87,
+"matched": true
+},
+{
+"line": 6,
+"t": "donc",
+"s": 33.87,
+"e": 34.015,
+"matched": true
+},
+{
+"line": 6,
+"t": "pas",
+"s": 34.015,
+"e": 34.415,
+"matched": true
+},
+{
+"line": 6,
+"t": "comparables",
+"s": 34.415,
+"e": 34.737,
+"matched": true
+},
+{
+"line": 6,
+"t": "entre",
+"s": 34.737,
+"e": 34.97,
+"matched": true
+},
+{
+"line": 6,
+"t": "eux.",
+"s": 34.97,
+"e": 35.37,
+"matched": true
+},
+{
+"line": 7,
+"t": "Plus",
+"s": 35.52,
+"e": 35.64,
+"matched": true
+},
+{
+"line": 7,
+"t": "récemment,",
+"s": 35.64,
+"e": 36.147,
+"matched": true
+},
+{
+"line": 7,
+"t": "DeltaDNA,",
+"s": 36.147,
+"e": 36.665,
+"matched": true
+},
+{
+"line": 7,
+"t": "sur",
+"s": 36.665,
+"e": 37.11,
+"matched": true
+},
+{
+"line": 7,
+"t": "plus",
+"s": 37.11,
+"e": 37.23,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 37.23,
+"e": 37.35,
+"matched": true
+},
+{
+"line": 7,
+"t": "huit",
+"s": 37.35,
+"e": 37.47,
+"matched": false
+},
+{
+"line": 7,
+"t": "cents",
+"s": 37.47,
+"e": 37.735,
+"matched": false
+},
+{
+"line": 7,
+"t": "millions",
+"s": 37.735,
+"e": 38.068,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 38.068,
+"e": 38.257,
+"matched": true
+},
+{
+"line": 7,
+"t": "joueurs,",
+"s": 38.257,
+"e": 38.84,
+"matched": true
+},
+{
+"line": 7,
+"t": "compte",
+"s": 38.84,
+"e": 38.995,
+"matched": true
+},
+{
+"line": 7,
+"t": "quatre",
+"s": 38.995,
+"e": 39.115,
+"matched": false
+},
+{
+"line": 7,
+"t": "virgule",
+"s": 39.115,
+"e": 39.235,
+"matched": false
+},
+{
+"line": 7,
+"t": "zéro",
+"s": 39.235,
+"e": 39.38,
+"matched": false
+},
+{
+"line": 7,
+"t": "deux",
+"s": 39.38,
+"e": 39.5,
+"matched": false
+},
+{
+"line": 7,
+"t": "pour",
+"s": 39.5,
+"e": 39.727,
+"matched": true
+},
+{
+"line": 7,
+"t": "cent",
+"s": 39.727,
+"e": 40.009,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 40.009,
+"e": 40.235,
+"matched": true
+},
+{
+"line": 7,
+"t": "payants",
+"s": 40.235,
+"e": 40.69,
+"matched": true
+},
+{
+"line": 7,
+"t": "en",
+"s": 40.69,
+"e": 40.81,
+"matched": true
+},
+{
+"line": 7,
+"t": "Amérique",
+"s": 40.81,
+"e": 41.433,
+"matched": true
+},
+{
+"line": 7,
+"t": "du",
+"s": 41.433,
+"e": 41.553,
+"matched": true
+},
+{
+"line": 7,
+"t": "Nord",
+"s": 41.553,
+"e": 41.83,
+"matched": true
+},
+{
+"line": 7,
+"t": "et",
+"s": 41.83,
+"e": 41.96,
+"matched": true
+},
+{
+"line": 7,
+"t": "deux",
+"s": 41.96,
+"e": 42.085,
+"matched": false
+},
+{
+"line": 7,
+"t": "virgule",
+"s": 42.085,
+"e": 42.217,
+"matched": false
+},
+{
+"line": 7,
+"t": "quarante-trois",
+"s": 42.217,
+"e": 42.348,
+"matched": false
+},
+{
+"line": 7,
+"t": "pour",
+"s": 42.348,
+"e": 42.605,
+"matched": true
+},
+{
+"line": 7,
+"t": "cent",
+"s": 42.605,
+"e": 43.19,
+"matched": true
+},
+{
+"line": 7,
+"t": "en",
+"s": 43.19,
+"e": 43.314,
+"matched": true
+},
+{
+"line": 7,
+"t": "Europe.",
+"s": 43.314,
+"e": 44.19,
+"matched": true
+},
+{
+"line": 8,
+"t": "La",
+"s": 44.36,
+"e": 44.48,
+"matched": true
+},
+{
+"line": 8,
+"t": "société",
+"s": 44.48,
+"e": 44.81,
+"matched": true
+},
+{
+"line": 8,
+"t": "ajoute",
+"s": 44.81,
+"e": 45.155,
+"matched": true
+},
+{
+"line": 8,
+"t": "que",
+"s": 45.155,
+"e": 45.291,
+"matched": true
+},
+{
+"line": 8,
+"t": "les",
+"s": 45.291,
+"e": 45.411,
+"matched": true
+},
+{
+"line": 8,
+"t": "jeux",
+"s": 45.411,
+"e": 45.531,
+"matched": true
+},
+{
+"line": 8,
+"t": "comptent",
+"s": 45.531,
+"e": 46.002,
+"matched": true
+},
+{
+"line": 8,
+"t": "aujourd'hui",
+"s": 46.002,
+"e": 46.555,
+"matched": true
+},
+{
+"line": 8,
+"t": "davantage",
+"s": 46.555,
+"e": 46.97,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 46.97,
+"e": 47.17,
+"matched": true
+},
+{
+"line": 8,
+"t": "petits",
+"s": 47.17,
+"e": 47.29,
+"matched": true
+},
+{
+"line": 8,
+"t": "payeurs,",
+"s": 47.29,
+"e": 47.885,
+"matched": true
+},
+{
+"line": 8,
+"t": "à",
+"s": 47.885,
+"e": 48.005,
+"matched": true
+},
+{
+"line": 8,
+"t": "côté",
+"s": 48.005,
+"e": 48.335,
+"matched": true
+},
+{
+"line": 8,
+"t": "des",
+"s": 48.335,
+"e": 48.455,
+"matched": true
+},
+{
+"line": 8,
+"t": "baleines.",
+"s": 48.455,
+"e": 49.125,
+"matched": true
+},
+{
+"line": 9,
+"t": "Ces",
+"s": 49.305,
+"e": 49.425,
+"matched": true
+},
+{
+"line": 9,
+"t": "études",
+"s": 49.425,
+"e": 49.6,
+"matched": true
+},
+{
+"line": 9,
+"t": "datent",
+"s": 49.6,
+"e": 49.755,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 49.755,
+"e": 50.01,
+"matched": true
+},
+{
+"line": 9,
+"t": "deux",
+"s": 50.01,
+"e": 50.177,
+"matched": false
+},
+{
+"line": 9,
+"t": "mille",
+"s": 50.177,
+"e": 50.345,
+"matched": false
+},
+{
+"line": 9,
+"t": "treize",
+"s": 50.345,
+"e": 50.51,
+"matched": false
+},
+{
+"line": 9,
+"t": "à",
+"s": 50.51,
+"e": 50.665,
+"matched": true
+},
+{
+"line": 9,
+"t": "deux",
+"s": 50.665,
+"e": 50.82,
+"matched": false
+},
+{
+"line": 9,
+"t": "mille",
+"s": 50.82,
+"e": 50.975,
+"matched": false
+},
+{
+"line": 9,
+"t": "dix-huit",
+"s": 50.975,
+"e": 51.125,
+"matched": false
+},
+{
+"line": 9,
+"t": ":",
+"s": 51.125,
+"e": 51.28,
+"matched": false
+},
+{
+"line": 9,
+"t": "je",
+"s": 51.28,
+"e": 51.46,
+"matched": true
+},
+{
+"line": 9,
+"t": "n'ai",
+"s": 51.46,
+"e": 51.645,
+"matched": true
+},
+{
+"line": 9,
+"t": "pas",
+"s": 51.645,
+"e": 51.766,
+"matched": true
+},
+{
+"line": 9,
+"t": "trouvé",
+"s": 51.766,
+"e": 52.021,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 52.021,
+"e": 52.141,
+"matched": true
+},
+{
+"line": 9,
+"t": "données",
+"s": 52.141,
+"e": 52.51,
+"matched": true
+},
+{
+"line": 9,
+"t": "récentes",
+"s": 52.51,
+"e": 52.935,
+"matched": true
+},
+{
+"line": 9,
+"t": "et",
+"s": 52.935,
+"e": 53.055,
+"matched": true
+},
+{
+"line": 9,
+"t": "fiables.",
+"s": 53.055,
+"e": 54.13,
+"matched": true
+},
+{
+"line": 10,
+"t": "Retenez",
+"s": 54.395,
+"e": 54.515,
+"matched": false
+},
+{
+"line": 10,
+"t": ":",
+"s": 54.515,
+"e": 54.635,
+"matched": false
+},
+{
+"line": 10,
+"t": "un",
+"s": 54.635,
+"e": 54.755,
+"matched": true
+},
+{
+"line": 10,
+"t": "jeu",
+"s": 54.755,
+"e": 54.875,
+"matched": true
+},
+{
+"line": 10,
+"t": "gratuit",
+"s": 54.875,
+"e": 54.995,
+"matched": true
+},
+{
+"line": 10,
+"t": "repose",
+"s": 54.995,
+"e": 55.44,
+"matched": true
+},
+{
+"line": 10,
+"t": "sur",
+"s": 55.44,
+"e": 55.56,
+"matched": true
+},
+{
+"line": 10,
+"t": "une",
+"s": 55.56,
+"e": 55.692,
+"matched": true
+},
+{
+"line": 10,
+"t": "minorité",
+"s": 55.692,
+"e": 56.044,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 56.044,
+"e": 56.192,
+"matched": true
+},
+{
+"line": 10,
+"t": "joueurs",
+"s": 56.192,
+"e": 56.55,
+"matched": true
+},
+{
+"line": 10,
+"t": "qui",
+"s": 56.55,
+"e": 56.735,
+"matched": true
+},
+{
+"line": 10,
+"t": "paient,",
+"s": 56.735,
+"e": 57.265,
+"matched": true
+},
+{
+"line": 10,
+"t": "mais",
+"s": 57.265,
+"e": 57.505,
+"matched": true
+},
+{
+"line": 10,
+"t": "la",
+"s": 57.505,
+"e": 57.625,
+"matched": true
+},
+{
+"line": 10,
+"t": "part",
+"s": 57.625,
+"e": 57.925,
+"matched": true
+},
+{
+"line": 10,
+"t": "exacte",
+"s": 57.925,
+"e": 58.304,
+"matched": true
+},
+{
+"line": 10,
+"t": "varie",
+"s": 58.304,
+"e": 58.73,
+"matched": true
+},
+{
+"line": 10,
+"t": "selon",
+"s": 58.73,
+"e": 59.015,
+"matched": true
+},
+{
+"line": 10,
+"t": "les",
+"s": 59.015,
+"e": 59.135,
+"matched": true
+},
+{
+"line": 10,
+"t": "études.",
+"s": 59.135,
+"e": 60.925,
+"matched": true
+},
+{
+"line": 11,
+"t": "Dites-moi",
+"s": 61.28,
+"e": 61.4,
+"matched": false
+},
+{
+"line": 11,
+"t": "en",
+"s": 61.4,
+"e": 61.52,
+"matched": false
+},
+{
+"line": 11,
+"t": "commentaire",
+"s": 61.52,
+"e": 61.64,
+"matched": false
+},
+{
+"line": 11,
+"t": ":",
+"s": 61.64,
+"e": 61.76,
+"matched": false
+},
+{
+"line": 11,
+"t": "avez-vous",
+"s": 61.76,
+"e": 61.91,
+"matched": true
+},
+{
+"line": 11,
+"t": "déjà",
+"s": 61.91,
+"e": 62.03,
+"matched": true
+},
+{
+"line": 11,
+"t": "payé",
+"s": 62.03,
+"e": 62.284,
+"matched": true
+},
+{
+"line": 11,
+"t": "dans",
+"s": 62.284,
+"e": 62.52,
+"matched": true
+},
+{
+"line": 11,
+"t": "un",
+"s": 62.52,
+"e": 62.697,
+"matched": true
+},
+{
+"line": 11,
+"t": "jeu",
+"s": 62.697,
+"e": 62.875,
+"matched": true
+},
+{
+"line": 11,
+"t": "gratuit",
+"s": 62.875,
+"e": 63.23,
+"matched": true
+},
+{
+"line": 11,
+"t": "?",
+"s": 63.23,
+"e": 63.425,
+"matched": false
+},
+{
+"line": 12,
+"t": "Abonnez-vous",
+"s": 63.59,
+"e": 63.982,
+"matched": true
+},
+{
+"line": 12,
+"t": "à",
+"s": 63.982,
+"e": 64.275,
+"matched": true
+},
+{
+"line": 12,
+"t": "Decrypt",
+"s": 64.275,
+"e": 64.45,
+"matched": false
+},
+{
+"line": 12,
+"t": "Business",
+"s": 64.45,
+"e": 64.835,
+"matched": true
+},
+{
+"line": 12,
+"t": "pour",
+"s": 64.835,
+"e": 65.15,
+"matched": true
+},
+{
+"line": 12,
+"t": "comprendre",
+"s": 65.15,
+"e": 65.465,
+"matched": true
+},
+{
+"line": 12,
+"t": "l'économie",
+"s": 65.465,
+"e": 66.04,
+"matched": true
+},
+{
+"line": 12,
+"t": "en",
+"s": 66.04,
+"e": 66.16,
+"matched": true
+},
+{
+"line": 12,
+"t": "quelques",
+"s": 66.16,
+"e": 66.505,
+"matched": true
+},
+{
+"line": 12,
+"t": "minutes.",
+"s": 66.505,
+"e": 66.84,
+"matched": true
+}
+]
