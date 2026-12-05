@@ -1,0 +1,1214 @@
+[
+  {
+    "text": "Le",
+    "start": 0.02,
+    "end": 0.12,
+    "id": "w0"
+  },
+  {
+    "text": "pouvoir",
+    "start": 0.12,
+    "end": 0.55,
+    "id": "w1"
+  },
+  {
+    "text": "d'achat",
+    "start": 0.55,
+    "end": 0.97,
+    "id": "w2"
+  },
+  {
+    "text": "des",
+    "start": 0.97,
+    "end": 1.15,
+    "id": "w3"
+  },
+  {
+    "text": "Français",
+    "start": 1.15,
+    "end": 1.64,
+    "id": "w4"
+  },
+  {
+    "text": "devrait",
+    "start": 1.64,
+    "end": 2.02,
+    "id": "w5"
+  },
+  {
+    "text": "reculer",
+    "start": 2.13,
+    "end": 2.46,
+    "id": "w6"
+  },
+  {
+    "text": "cette",
+    "start": 2.5,
+    "end": 2.79,
+    "id": "w7"
+  },
+  {
+    "text": "année,",
+    "start": 2.79,
+    "end": 3.2,
+    "id": "w8"
+  },
+  {
+    "text": "voici",
+    "start": 3.24,
+    "end": 3.45,
+    "id": "w9"
+  },
+  {
+    "text": "ce",
+    "start": 3.45,
+    "end": 3.55,
+    "id": "w10"
+  },
+  {
+    "text": "que",
+    "start": 3.55,
+    "end": 3.7,
+    "id": "w11"
+  },
+  {
+    "text": "prévoit",
+    "start": 3.7,
+    "end": 4.08,
+    "id": "w12"
+  },
+  {
+    "text": "l'INSEE.",
+    "start": 4.1,
+    "end": 5.08,
+    "id": "w13"
+  },
+  {
+    "text": "Dans",
+    "start": 5.1,
+    "end": 5.23,
+    "id": "w14"
+  },
+  {
+    "text": "sa",
+    "start": 5.34,
+    "end": 5.44,
+    "id": "w15"
+  },
+  {
+    "text": "note",
+    "start": 5.44,
+    "end": 5.68,
+    "id": "w16"
+  },
+  {
+    "text": "de",
+    "start": 5.68,
+    "end": 5.8,
+    "id": "w17"
+  },
+  {
+    "text": "conjoncture",
+    "start": 5.8,
+    "end": 6.46,
+    "id": "w18"
+  },
+  {
+    "text": "du",
+    "start": 6.46,
+    "end": 6.58,
+    "id": "w19"
+  },
+  {
+    "text": "17",
+    "start": 6.58,
+    "end": 6.93,
+    "id": "w20"
+  },
+  {
+    "text": "septembre",
+    "start": 6.93,
+    "end": 7.48,
+    "id": "w21"
+  },
+  {
+    "text": "2026,",
+    "start": 7.48,
+    "end": 8.4,
+    "id": "w22"
+  },
+  {
+    "text": "l'INSEE",
+    "start": 8.4,
+    "end": 8.82,
+    "id": "w23"
+  },
+  {
+    "text": "prévoit",
+    "start": 8.82,
+    "end": 9.28,
+    "id": "w24"
+  },
+  {
+    "text": "un",
+    "start": 9.28,
+    "end": 9.36,
+    "id": "w25"
+  },
+  {
+    "text": "pouvoir",
+    "start": 9.36,
+    "end": 9.63,
+    "id": "w26"
+  },
+  {
+    "text": "d'achat",
+    "start": 9.63,
+    "end": 9.92,
+    "id": "w27"
+  },
+  {
+    "text": "des",
+    "start": 9.94,
+    "end": 10.07,
+    "id": "w28"
+  },
+  {
+    "text": "ménages",
+    "start": 10.18,
+    "end": 10.58,
+    "id": "w29"
+  },
+  {
+    "text": "en",
+    "start": 10.58,
+    "end": 10.7,
+    "id": "w30"
+  },
+  {
+    "text": "base",
+    "start": 10.7,
+    "end": 10.95,
+    "id": "w31"
+  },
+  {
+    "text": "de",
+    "start": 11.03,
+    "end": 11.11,
+    "id": "w32"
+  },
+  {
+    "text": "0,4%",
+    "start": 11.11,
+    "end": 11.7,
+    "id": "w33"
+  },
+  {
+    "text": "en",
+    "start": 11.7,
+    "end": 11.83,
+    "id": "w34"
+  },
+  {
+    "text": "2026.",
+    "start": 11.83,
+    "end": 12.8,
+    "id": "w35"
+  },
+  {
+    "text": "C'est",
+    "start": 12.94,
+    "end": 13.2,
+    "id": "w36"
+  },
+  {
+    "text": "la",
+    "start": 13.23,
+    "end": 13.36,
+    "id": "w37"
+  },
+  {
+    "text": "deuxième",
+    "start": 13.36,
+    "end": 13.87,
+    "id": "w38"
+  },
+  {
+    "text": "année",
+    "start": 13.87,
+    "end": 14.14,
+    "id": "w39"
+  },
+  {
+    "text": "de",
+    "start": 14.23,
+    "end": 14.32,
+    "id": "w40"
+  },
+  {
+    "text": "suite,",
+    "start": 14.32,
+    "end": 14.76,
+    "id": "w41"
+  },
+  {
+    "text": "il",
+    "start": 14.76,
+    "end": 14.89,
+    "id": "w42"
+  },
+  {
+    "text": "avait",
+    "start": 14.89,
+    "end": 15.21,
+    "id": "w43"
+  },
+  {
+    "text": "déjà",
+    "start": 15.21,
+    "end": 15.46,
+    "id": "w44"
+  },
+  {
+    "text": "reculé",
+    "start": 15.46,
+    "end": 15.8,
+    "id": "w45"
+  },
+  {
+    "text": "de",
+    "start": 15.8,
+    "end": 16.15,
+    "id": "w46"
+  },
+  {
+    "text": "0,4%",
+    "start": 16.15,
+    "end": 16.52,
+    "id": "w47"
+  },
+  {
+    "text": "en",
+    "start": 16.52,
+    "end": 16.65,
+    "id": "w48"
+  },
+  {
+    "text": "2025.",
+    "start": 16.65,
+    "end": 17.49,
+    "id": "w49"
+  },
+  {
+    "text": "Le",
+    "start": 17.74,
+    "end": 17.84,
+    "id": "w50"
+  },
+  {
+    "text": "pouvoir",
+    "start": 17.84,
+    "end": 18.27,
+    "id": "w51"
+  },
+  {
+    "text": "d'achat,",
+    "start": 18.27,
+    "end": 18.75,
+    "id": "w52"
+  },
+  {
+    "text": "c'est",
+    "start": 18.83,
+    "end": 19.11,
+    "id": "w53"
+  },
+  {
+    "text": "ce",
+    "start": 19.11,
+    "end": 19.23,
+    "id": "w54"
+  },
+  {
+    "text": "que",
+    "start": 19.23,
+    "end": 19.41,
+    "id": "w55"
+  },
+  {
+    "text": "les",
+    "start": 19.41,
+    "end": 19.59,
+    "id": "w56"
+  },
+  {
+    "text": "revenus",
+    "start": 19.59,
+    "end": 20.02,
+    "id": "w57"
+  },
+  {
+    "text": "permettent",
+    "start": 20.02,
+    "end": 20.6,
+    "id": "w58"
+  },
+  {
+    "text": "réellement",
+    "start": 20.75,
+    "end": 21.22,
+    "id": "w59"
+  },
+  {
+    "text": "d'acheter,",
+    "start": 21.24,
+    "end": 22,
+    "id": "w60"
+  },
+  {
+    "text": "une",
+    "start": 22,
+    "end": 22.06,
+    "id": "w61"
+  },
+  {
+    "text": "fois",
+    "start": 22.06,
+    "end": 22.12,
+    "id": "w62"
+  },
+  {
+    "text": "les",
+    "start": 22.18,
+    "end": 22.31,
+    "id": "w63"
+  },
+  {
+    "text": "prix",
+    "start": 22.42,
+    "end": 22.6,
+    "id": "w64"
+  },
+  {
+    "text": "pris",
+    "start": 22.6,
+    "end": 22.85,
+    "id": "w65"
+  },
+  {
+    "text": "en",
+    "start": 22.85,
+    "end": 22.94,
+    "id": "w66"
+  },
+  {
+    "text": "compte.",
+    "start": 22.96,
+    "end": 23.56,
+    "id": "w67"
+  },
+  {
+    "text": "Selon",
+    "start": 23.58,
+    "end": 23.84,
+    "id": "w68"
+  },
+  {
+    "text": "l'INSEE,",
+    "start": 23.87,
+    "end": 24.41,
+    "id": "w69"
+  },
+  {
+    "text": "le",
+    "start": 24.41,
+    "end": 24.54,
+    "id": "w70"
+  },
+  {
+    "text": "revenu",
+    "start": 24.54,
+    "end": 24.92,
+    "id": "w71"
+  },
+  {
+    "text": "disponible",
+    "start": 24.92,
+    "end": 25.56,
+    "id": "w72"
+  },
+  {
+    "text": "des",
+    "start": 25.56,
+    "end": 25.74,
+    "id": "w73"
+  },
+  {
+    "text": "ménages",
+    "start": 25.75,
+    "end": 26.12,
+    "id": "w74"
+  },
+  {
+    "text": "progresserait",
+    "start": 26.18,
+    "end": 27.01,
+    "id": "w75"
+  },
+  {
+    "text": "de",
+    "start": 27.01,
+    "end": 27.14,
+    "id": "w76"
+  },
+  {
+    "text": "1,5%",
+    "start": 27.14,
+    "end": 27.7,
+    "id": "w77"
+  },
+  {
+    "text": "en",
+    "start": 27.7,
+    "end": 27.83,
+    "id": "w78"
+  },
+  {
+    "text": "2026.",
+    "start": 27.83,
+    "end": 28.96,
+    "id": "w79"
+  },
+  {
+    "text": "Mais",
+    "start": 28.98,
+    "end": 29.11,
+    "id": "w80"
+  },
+  {
+    "text": "les",
+    "start": 29.22,
+    "end": 29.38,
+    "id": "w81"
+  },
+  {
+    "text": "prix",
+    "start": 29.38,
+    "end": 29.62,
+    "id": "w82"
+  },
+  {
+    "text": "de",
+    "start": 29.62,
+    "end": 29.73,
+    "id": "w83"
+  },
+  {
+    "text": "la",
+    "start": 29.74,
+    "end": 29.86,
+    "id": "w84"
+  },
+  {
+    "text": "consommation",
+    "start": 29.86,
+    "end": 30.58,
+    "id": "w85"
+  },
+  {
+    "text": "augmenteraient",
+    "start": 30.58,
+    "end": 31.42,
+    "id": "w86"
+  },
+  {
+    "text": "plus",
+    "start": 31.46,
+    "end": 31.66,
+    "id": "w87"
+  },
+  {
+    "text": "vite,",
+    "start": 31.66,
+    "end": 32.02,
+    "id": "w88"
+  },
+  {
+    "text": "de",
+    "start": 32.02,
+    "end": 32.06,
+    "id": "w89"
+  },
+  {
+    "text": "2%.",
+    "start": 32.2,
+    "end": 32.57,
+    "id": "w90"
+  },
+  {
+    "text": "L'INSEE",
+    "start": 32.62,
+    "end": 33.04,
+    "id": "w91"
+  },
+  {
+    "text": "avance",
+    "start": 33.04,
+    "end": 33.38,
+    "id": "w92"
+  },
+  {
+    "text": "deux",
+    "start": 33.44,
+    "end": 33.63,
+    "id": "w93"
+  },
+  {
+    "text": "causes,",
+    "start": 33.71,
+    "end": 34.21,
+    "id": "w94"
+  },
+  {
+    "text": "la",
+    "start": 34.21,
+    "end": 34.34,
+    "id": "w95"
+  },
+  {
+    "text": "hausse",
+    "start": 34.34,
+    "end": 34.62,
+    "id": "w96"
+  },
+  {
+    "text": "des",
+    "start": 34.73,
+    "end": 34.92,
+    "id": "w97"
+  },
+  {
+    "text": "prix,",
+    "start": 34.92,
+    "end": 35.31,
+    "id": "w98"
+  },
+  {
+    "text": "notamment",
+    "start": 35.31,
+    "end": 35.48,
+    "id": "w99"
+  },
+  {
+    "text": "du",
+    "start": 35.91,
+    "end": 36.02,
+    "id": "w100"
+  },
+  {
+    "text": "carburant,",
+    "start": 36.02,
+    "end": 36.73,
+    "id": "w101"
+  },
+  {
+    "text": "et",
+    "start": 36.73,
+    "end": 36.86,
+    "id": "w102"
+  },
+  {
+    "text": "la",
+    "start": 36.86,
+    "end": 36.99,
+    "id": "w103"
+  },
+  {
+    "text": "baisse",
+    "start": 36.99,
+    "end": 37.17,
+    "id": "w104"
+  },
+  {
+    "text": "de",
+    "start": 37.46,
+    "end": 37.54,
+    "id": "w105"
+  },
+  {
+    "text": "l'emploi",
+    "start": 37.54,
+    "end": 37.91,
+    "id": "w106"
+  },
+  {
+    "text": "salarié.",
+    "start": 37.91,
+    "end": 38.44,
+    "id": "w107"
+  },
+  {
+    "text": "Les",
+    "start": 38.46,
+    "end": 38.59,
+    "id": "w108"
+  },
+  {
+    "text": "revenus",
+    "start": 38.7,
+    "end": 39.01,
+    "id": "w109"
+  },
+  {
+    "text": "d'activité",
+    "start": 39.01,
+    "end": 39.55,
+    "id": "w110"
+  },
+  {
+    "text": "reculeraient",
+    "start": 39.56,
+    "end": 40.26,
+    "id": "w111"
+  },
+  {
+    "text": "en",
+    "start": 40.26,
+    "end": 40.37,
+    "id": "w112"
+  },
+  {
+    "text": "termes",
+    "start": 40.37,
+    "end": 40.71,
+    "id": "w113"
+  },
+  {
+    "text": "réels",
+    "start": 40.71,
+    "end": 40.99,
+    "id": "w114"
+  },
+  {
+    "text": "pour",
+    "start": 40.99,
+    "end": 41.22,
+    "id": "w115"
+  },
+  {
+    "text": "la",
+    "start": 41.22,
+    "end": 41.32,
+    "id": "w116"
+  },
+  {
+    "text": "première",
+    "start": 41.69,
+    "end": 41.79,
+    "id": "w117"
+  },
+  {
+    "text": "fois",
+    "start": 41.79,
+    "end": 42.02,
+    "id": "w118"
+  },
+  {
+    "text": "depuis",
+    "start": 42.02,
+    "end": 42.48,
+    "id": "w119"
+  },
+  {
+    "text": "1993,",
+    "start": 42.48,
+    "end": 43.88,
+    "id": "w120"
+  },
+  {
+    "text": "hors",
+    "start": 43.9,
+    "end": 44.03,
+    "id": "w121"
+  },
+  {
+    "text": "crise",
+    "start": 44.14,
+    "end": 44.3,
+    "id": "w122"
+  },
+  {
+    "text": "sanitaire.",
+    "start": 44.3,
+    "end": 44.88,
+    "id": "w123"
+  },
+  {
+    "text": "Pour",
+    "start": 44.9,
+    "end": 45.03,
+    "id": "w124"
+  },
+  {
+    "text": "continuer",
+    "start": 45.14,
+    "end": 45.61,
+    "id": "w125"
+  },
+  {
+    "text": "à",
+    "start": 45.61,
+    "end": 45.65,
+    "id": "w126"
+  },
+  {
+    "text": "consommer,",
+    "start": 45.66,
+    "end": 46.27,
+    "id": "w127"
+  },
+  {
+    "text": "les",
+    "start": 46.27,
+    "end": 46.42,
+    "id": "w128"
+  },
+  {
+    "text": "ménages",
+    "start": 46.45,
+    "end": 46.82,
+    "id": "w129"
+  },
+  {
+    "text": "puiseraient",
+    "start": 46.82,
+    "end": 47.43,
+    "id": "w130"
+  },
+  {
+    "text": "dans",
+    "start": 47.43,
+    "end": 47.65,
+    "id": "w131"
+  },
+  {
+    "text": "leur",
+    "start": 47.65,
+    "end": 47.76,
+    "id": "w132"
+  },
+  {
+    "text": "épargne.",
+    "start": 47.92,
+    "end": 48.49,
+    "id": "w133"
+  },
+  {
+    "text": "Le",
+    "start": 48.54,
+    "end": 48.65,
+    "id": "w134"
+  },
+  {
+    "text": "taux",
+    "start": 48.65,
+    "end": 48.91,
+    "id": "w135"
+  },
+  {
+    "text": "d'épargne",
+    "start": 48.91,
+    "end": 49.48,
+    "id": "w136"
+  },
+  {
+    "text": "passerait",
+    "start": 49.48,
+    "end": 50.07,
+    "id": "w137"
+  },
+  {
+    "text": "de",
+    "start": 50.08,
+    "end": 50.21,
+    "id": "w138"
+  },
+  {
+    "text": "17,8",
+    "start": 50.21,
+    "end": 50.92,
+    "id": "w139"
+  },
+  {
+    "text": "à",
+    "start": 50.94,
+    "end": 50.98,
+    "id": "w140"
+  },
+  {
+    "text": "17,3%.",
+    "start": 51.02,
+    "end": 52.12,
+    "id": "w141"
+  },
+  {
+    "text": "Attention,",
+    "start": 52.14,
+    "end": 52.73,
+    "id": "w142"
+  },
+  {
+    "text": "ce",
+    "start": 52.75,
+    "end": 52.86,
+    "id": "w143"
+  },
+  {
+    "text": "sont",
+    "start": 52.86,
+    "end": 53.09,
+    "id": "w144"
+  },
+  {
+    "text": "des",
+    "start": 53.09,
+    "end": 53.26,
+    "id": "w145"
+  },
+  {
+    "text": "prévisions",
+    "start": 53.26,
+    "end": 53.83,
+    "id": "w146"
+  },
+  {
+    "text": "de",
+    "start": 53.83,
+    "end": 53.94,
+    "id": "w147"
+  },
+  {
+    "text": "septembre,",
+    "start": 53.94,
+    "end": 54.56,
+    "id": "w148"
+  },
+  {
+    "text": "pas",
+    "start": 54.56,
+    "end": 54.68,
+    "id": "w149"
+  },
+  {
+    "text": "à",
+    "start": 54.74,
+    "end": 54.78,
+    "id": "w150"
+  },
+  {
+    "text": "des",
+    "start": 54.78,
+    "end": 54.95,
+    "id": "w151"
+  },
+  {
+    "text": "mesures",
+    "start": 54.95,
+    "end": 55,
+    "id": "w152"
+  },
+  {
+    "text": "définitives,",
+    "start": 55.37,
+    "end": 56.1,
+    "id": "w153"
+  },
+  {
+    "text": "et",
+    "start": 56.1,
+    "end": 56.21,
+    "id": "w154"
+  },
+  {
+    "text": "une",
+    "start": 56.21,
+    "end": 56.38,
+    "id": "w155"
+  },
+  {
+    "text": "moyenne",
+    "start": 56.38,
+    "end": 56.69,
+    "id": "w156"
+  },
+  {
+    "text": "ne",
+    "start": 56.94,
+    "end": 57.01,
+    "id": "w157"
+  },
+  {
+    "text": "dit",
+    "start": 57.01,
+    "end": 57.07,
+    "id": "w158"
+  },
+  {
+    "text": "pas",
+    "start": 57.18,
+    "end": 57.27,
+    "id": "w159"
+  },
+  {
+    "text": "ce",
+    "start": 57.27,
+    "end": 57.36,
+    "id": "w160"
+  },
+  {
+    "text": "que",
+    "start": 57.36,
+    "end": 57.49,
+    "id": "w161"
+  },
+  {
+    "text": "vit",
+    "start": 57.49,
+    "end": 57.62,
+    "id": "w162"
+  },
+  {
+    "text": "chaque",
+    "start": 57.62,
+    "end": 57.89,
+    "id": "w163"
+  },
+  {
+    "text": "foyer.",
+    "start": 57.89,
+    "end": 58.28,
+    "id": "w164"
+  },
+  {
+    "text": "Retenez,",
+    "start": 58.3,
+    "end": 58.86,
+    "id": "w165"
+  },
+  {
+    "text": "selon",
+    "start": 58.86,
+    "end": 59.19,
+    "id": "w166"
+  },
+  {
+    "text": "l'INSEE,",
+    "start": 59.19,
+    "end": 59.76,
+    "id": "w167"
+  },
+  {
+    "text": "les",
+    "start": 59.76,
+    "end": 59.95,
+    "id": "w168"
+  },
+  {
+    "text": "prix",
+    "start": 59.95,
+    "end": 60.21,
+    "id": "w169"
+  },
+  {
+    "text": "augmenteraient",
+    "start": 60.21,
+    "end": 61.12,
+    "id": "w170"
+  },
+  {
+    "text": "plus",
+    "start": 61.12,
+    "end": 61.16,
+    "id": "w171"
+  },
+  {
+    "text": "vite",
+    "start": 61.52,
+    "end": 61.64,
+    "id": "w172"
+  },
+  {
+    "text": "que",
+    "start": 61.64,
+    "end": 61.83,
+    "id": "w173"
+  },
+  {
+    "text": "les",
+    "start": 61.83,
+    "end": 62.02,
+    "id": "w174"
+  },
+  {
+    "text": "revenus",
+    "start": 62.02,
+    "end": 62.48,
+    "id": "w175"
+  },
+  {
+    "text": "des",
+    "start": 62.48,
+    "end": 62.67,
+    "id": "w176"
+  },
+  {
+    "text": "ménages",
+    "start": 62.67,
+    "end": 62.87,
+    "id": "w177"
+  },
+  {
+    "text": "deux",
+    "start": 63.06,
+    "end": 63.51,
+    "id": "w178"
+  },
+  {
+    "text": "ans",
+    "start": 63.54,
+    "end": 63.67,
+    "id": "w179"
+  },
+  {
+    "text": "de",
+    "start": 63.78,
+    "end": 63.9,
+    "id": "w180"
+  },
+  {
+    "text": "suite.",
+    "start": 63.9,
+    "end": 64.52,
+    "id": "w181"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 64.54,
+    "end": 64.85,
+    "id": "w182"
+  },
+  {
+    "text": "en",
+    "start": 64.85,
+    "end": 64.93,
+    "id": "w183"
+  },
+  {
+    "text": "commentaire.",
+    "start": 64.93,
+    "end": 65.52,
+    "id": "w184"
+  },
+  {
+    "text": "Avez-vous",
+    "start": 65.54,
+    "end": 66,
+    "id": "w185"
+  },
+  {
+    "text": "réduit",
+    "start": 66,
+    "end": 66.3,
+    "id": "w186"
+  },
+  {
+    "text": "vos",
+    "start": 66.32,
+    "end": 66.49,
+    "id": "w187"
+  },
+  {
+    "text": "dépenses",
+    "start": 66.49,
+    "end": 66.92,
+    "id": "w188"
+  },
+  {
+    "text": "de",
+    "start": 66.92,
+    "end": 67.03,
+    "id": "w189"
+  },
+  {
+    "text": "Noël",
+    "start": 67.03,
+    "end": 67.25,
+    "id": "w190"
+  },
+  {
+    "text": "cette",
+    "start": 67.25,
+    "end": 67.53,
+    "id": "w191"
+  },
+  {
+    "text": "année?",
+    "start": 67.53,
+    "end": 68.04,
+    "id": "w192"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 68.04,
+    "end": 68.4,
+    "id": "w193"
+  },
+  {
+    "text": "à",
+    "start": 68.4,
+    "end": 68.58,
+    "id": "w194"
+  },
+  {
+    "text": "Descript-Puisenas",
+    "start": 68.58,
+    "end": 69.68,
+    "id": "w195"
+  },
+  {
+    "text": "pour",
+    "start": 69.7,
+    "end": 69.83,
+    "id": "w196"
+  },
+  {
+    "text": "comprendre",
+    "start": 69.94,
+    "end": 70.33,
+    "id": "w197"
+  },
+  {
+    "text": "l'économie",
+    "start": 70.33,
+    "end": 70.71,
+    "id": "w198"
+  },
+  {
+    "text": "en",
+    "start": 70.79,
+    "end": 70.86,
+    "id": "w199"
+  },
+  {
+    "text": "quelques",
+    "start": 70.86,
+    "end": 71.22,
+    "id": "w200"
+  },
+  {
+    "text": "minutes.",
+    "start": 71.25,
+    "end": 71.7,
+    "id": "w201"
+  }
+]
