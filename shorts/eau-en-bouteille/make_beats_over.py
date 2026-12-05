@@ -31,7 +31,7 @@ note(T["po_a"], e(8, 0.2), "EMBALLAGE", "gold", "po_a", 0, -60); note(T["po_b"],
 T["pl_on"] = s(9, 0.1); T["pl_p"] = w(9, "cinquantehuit")
 stamp(w(9, "ademe"), w(9, "trois"), "ADEME", "blue", 540, 1180)
 kw(w(9, "plastique"), w(9, "trois"), "CÔTÉ PLASTIQUE", "white"); kw(w(9, "trois"), w(9, "dont"), "350 000 TONNES PAR AN", "gold"); kw(w(9, "dont"), e(9, 0.4), "58 % COLLECTÉES EN 2024", "green")
-note(T["pl_p"], e(9, 0.2), "58 % COLLECTÉES", "green", "pl_p", 0, -60); note(T["pl_on"] + 0.4, e(9, 0.2), "BOUTEILLES PLASTIQUE (TOUTES BOISSONS)", "white", "pl_b", 0, -60)
+note(T["pl_p"], e(9, 0.2), "58 % COLLECTÉES", "green", "pl_p", 0, -60); note(T["pl_on"] + 0.4, e(9, 0.2), "TOUTES BOISSONS", "white", "pl_b", 0, -60)
 # 10 limites
 T["li_a"] = w(10, "robinet"); T["li_b"] = w(10, "bouteille")
 kw(w(10, "attention"), w(10, "robinet"), "ORDRES DE GRANDEUR", "red"); kw(w(10, "robinet"), w(10, "bouteille"), "ROBINET : SELON LES COMMUNES", "white"); kw(w(10, "bouteille"), e(10, 0.4), "BOUTEILLE : SELON LA MARQUE", "gold")

@@ -61,8 +61,8 @@
       upd((t) => { showHero("pourquoi", hPo, t); btPo.scale.setScalar(Math.max(0.001, pop(t, TT.po_a, 0.5))); trPo.scale.setScalar(Math.max(0.001, 0.9 * pop(t, TT.po_b, 0.5))); sgPo.scale.setScalar(Math.max(0.001, 0.9 * pop(t, TT.po_c, 0.5))); qmPo.scale.setScalar(Math.max(0.001, 0.9 * pop(t, TT.po_q, 0.5))); spin(qmPo, t); });
 
       /* 7 · plastique : 58 % collected */
-      const hPl = grp(PL.plastique); const btPl = [bottleMk(hPl, -6.0, 0, 1.2), bottleMk(hPl, -4.2, 1.6, 1.2), bottleMk(hPl, -6.0, 3.2, 1.2)]; btPl.forEach((b) => { b.scale.setScalar(0.001); }); const pyPl = pieMake(hPl, [[0.58, P.green, { roughness: 0.25 }], [0.42, P.red, { roughness: 0.4 }]], 3.2, 0.3); pyPl.g.position.set(3.2, 0, 0); pyPl.g.scale.setScalar(0.001);
-      ANCH.pl_b = () => V(-4.8, 6.4, 1.6); ANCH.pl_p = () => V(3.2, 3.8, 0); wrapAnch(["pl_b", "pl_p"], PL.plastique); lampAt(hPl, 0, 13, 4, 42, "#c8ffe6");
+      const hPl = grp(PL.plastique); const btPl = [bottleMk(hPl, -4.4, 0, 1.2), bottleMk(hPl, -2.6, 1.6, 1.2), bottleMk(hPl, -4.4, 3.2, 1.2)]; btPl.forEach((b) => { b.scale.setScalar(0.001); }); const pyPl = pieMake(hPl, [[0.58, P.green, { roughness: 0.25 }], [0.42, P.red, { roughness: 0.4 }]], 3.2, 0.3); pyPl.g.position.set(3.2, 0, 0); pyPl.g.scale.setScalar(0.001);
+      ANCH.pl_b = () => V(-3.4, 6.4, 1.6); ANCH.pl_p = () => V(3.2, 3.8, 0); wrapAnch(["pl_b", "pl_p"], PL.plastique); lampAt(hPl, 0, 13, 4, 42, "#c8ffe6");
       upd((t) => { showHero("plastique", hPl, t); btPl.forEach((b, i) => { b.scale.setScalar(Math.max(0.001, 1.2 * pop(t, TT.pl_on + i * 0.15, 0.5))); }); pyPl.g.visible = t >= TT.pl_p - 0.05; pyPl.g.scale.setScalar(pop(t, TT.pl_p, 0.7)); });
 
       /* 8 · limites : orders of magnitude, tap price varies by town, bottle by brand */
