@@ -5,7 +5,7 @@ kw(w(0, "pouvoir"), w(0, "reculer"), "LE POUVOIR D'ACHAT", "gold"); kw(w(0, "rec
 note(T["ho_a"], e(0, 0.2), "EN BAISSE", "red", "ho_a", 0, -60)
 # 1 insee
 T["in_d"] = s(1, 0.1); T["in_a"] = w(1, "baisse")
-kw(w(1, "note"), w(1, "dix"), "NOTE DE CONJONCTURE", "white"); kw(w(1, "dix"), w(1, "insee"), "10 SEPTEMBRE 2026", "gold"); kw(w(1, "insee"), w(1, "zéro"), "POUVOIR D'ACHAT DES MÉNAGES", "white"); kw(w(1, "zéro"), e(1, 0.4), "−0,4 % EN 2026", "red", cnt=dict(t0=w(1, "zéro"), d=1.0, to=0.4, dec=1, pre="−", suf=" % EN 2026"))
+kw(w(1, "note"), w(1, "septembre"), "NOTE DE CONJONCTURE", "white"); kw(w(1, "septembre"), w(1, "insee"), "SEPTEMBRE 2026", "gold"); kw(w(1, "insee"), w(1, "zéro"), "POUVOIR D'ACHAT DES MÉNAGES", "white"); kw(w(1, "zéro"), e(1, 0.4), "−0,4 % EN 2026", "red", cnt=dict(t0=w(1, "zéro"), d=1.0, to=0.4, dec=1, pre="−", suf=" % EN 2026"))
 stamp(w(1, "insee"), w(1, "zéro"), "PRÉVISION", "gold", 540, 1180)
 note(T["in_d"], e(1, 0.2), "INSEE", "white", "in_d", 0, -60); note(T["in_a"], e(1, 0.2), "−0,4 %", "red", "in_a", 0, -60)
 # 2 deux
