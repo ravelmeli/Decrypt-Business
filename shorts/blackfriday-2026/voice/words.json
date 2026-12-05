@@ -1,0 +1,1871 @@
+[
+{
+"line": 0,
+"t": "Le",
+"s": 0.005,
+"e": 0.148,
+"matched": true
+},
+{
+"line": 0,
+"t": "Black",
+"s": 0.148,
+"e": 0.505,
+"matched": true
+},
+{
+"line": 0,
+"t": "Friday",
+"s": 0.505,
+"e": 1.015,
+"matched": true
+},
+{
+"line": 0,
+"t": "a",
+"s": 1.015,
+"e": 1.135,
+"matched": true
+},
+{
+"line": 0,
+"t": "battu",
+"s": 1.135,
+"e": 1.575,
+"matched": true
+},
+{
+"line": 0,
+"t": "un",
+"s": 1.575,
+"e": 1.695,
+"matched": true
+},
+{
+"line": 0,
+"t": "record",
+"s": 1.695,
+"e": 2.14,
+"matched": true
+},
+{
+"line": 0,
+"t": "de",
+"s": 2.14,
+"e": 2.345,
+"matched": true
+},
+{
+"line": 0,
+"t": "ventes",
+"s": 2.345,
+"e": 2.547,
+"matched": false
+},
+{
+"line": 0,
+"t": "en",
+"s": 2.547,
+"e": 2.7,
+"matched": true
+},
+{
+"line": 0,
+"t": "ligne",
+"s": 2.7,
+"e": 3.14,
+"matched": true
+},
+{
+"line": 0,
+"t": "aux",
+"s": 3.14,
+"e": 3.26,
+"matched": true
+},
+{
+"line": 0,
+"t": "États-Unis",
+"s": 3.26,
+"e": 3.529,
+"matched": true
+},
+{
+"line": 0,
+"t": ":",
+"s": 3.529,
+"e": 3.84,
+"matched": false
+},
+{
+"line": 0,
+"t": "qu'est-ce",
+"s": 3.84,
+"e": 4.155,
+"matched": true
+},
+{
+"line": 0,
+"t": "que",
+"s": 4.155,
+"e": 4.294,
+"matched": true
+},
+{
+"line": 0,
+"t": "ça",
+"s": 4.294,
+"e": 4.43,
+"matched": true
+},
+{
+"line": 0,
+"t": "nous",
+"s": 4.43,
+"e": 4.565,
+"matched": true
+},
+{
+"line": 0,
+"t": "apprend",
+"s": 4.565,
+"e": 4.793,
+"matched": true
+},
+{
+"line": 0,
+"t": "?",
+"s": 4.793,
+"e": 5.025,
+"matched": false
+},
+{
+"line": 1,
+"t": "Selon",
+"s": 6.115,
+"e": 6.235,
+"matched": false
+},
+{
+"line": 1,
+"t": "les",
+"s": 6.235,
+"e": 6.355,
+"matched": false
+},
+{
+"line": 1,
+"t": "premières",
+"s": 6.355,
+"e": 6.475,
+"matched": false
+},
+{
+"line": 1,
+"t": "données",
+"s": 6.475,
+"e": 6.615,
+"matched": true
+},
+{
+"line": 1,
+"t": "publiées,",
+"s": 6.615,
+"e": 7.515,
+"matched": true
+},
+{
+"line": 1,
+"t": "les",
+"s": 7.515,
+"e": 7.755,
+"matched": true
+},
+{
+"line": 1,
+"t": "Américains",
+"s": 7.755,
+"e": 8.32,
+"matched": true
+},
+{
+"line": 1,
+"t": "ont",
+"s": 8.32,
+"e": 8.44,
+"matched": true
+},
+{
+"line": 1,
+"t": "dépensé",
+"s": 8.44,
+"e": 9.055,
+"matched": true
+},
+{
+"line": 1,
+"t": "environ",
+"s": 9.055,
+"e": 9.48,
+"matched": true
+},
+{
+"line": 1,
+"t": "treize",
+"s": 9.48,
+"e": 9.777,
+"matched": false
+},
+{
+"line": 1,
+"t": "virgule",
+"s": 9.777,
+"e": 10.163,
+"matched": false
+},
+{
+"line": 1,
+"t": "un",
+"s": 10.163,
+"e": 10.549,
+"matched": false
+},
+{
+"line": 1,
+"t": "milliards",
+"s": 10.549,
+"e": 10.876,
+"matched": true
+},
+{
+"line": 1,
+"t": "de",
+"s": 10.876,
+"e": 10.996,
+"matched": true
+},
+{
+"line": 1,
+"t": "dollars",
+"s": 10.996,
+"e": 11.335,
+"matched": true
+},
+{
+"line": 1,
+"t": "en",
+"s": 11.335,
+"e": 11.489,
+"matched": true
+},
+{
+"line": 1,
+"t": "ligne",
+"s": 11.489,
+"e": 11.775,
+"matched": true
+},
+{
+"line": 1,
+"t": "le",
+"s": 11.775,
+"e": 11.96,
+"matched": true
+},
+{
+"line": 1,
+"t": "vingt-sept",
+"s": 11.96,
+"e": 12.224,
+"matched": false
+},
+{
+"line": 1,
+"t": "novembre",
+"s": 12.224,
+"e": 12.575,
+"matched": true
+},
+{
+"line": 1,
+"t": "deux",
+"s": 12.575,
+"e": 13.015,
+"matched": false
+},
+{
+"line": 1,
+"t": "mille",
+"s": 13.015,
+"e": 13.32,
+"matched": false
+},
+{
+"line": 1,
+"t": "vingt-six.",
+"s": 13.32,
+"e": 13.685,
+"matched": false
+},
+{
+"line": 2,
+"t": "C'est",
+"s": 14.06,
+"e": 14.215,
+"matched": true
+},
+{
+"line": 2,
+"t": "onze",
+"s": 14.215,
+"e": 14.335,
+"matched": false
+},
+{
+"line": 2,
+"t": "virgule",
+"s": 14.335,
+"e": 14.5,
+"matched": false
+},
+{
+"line": 2,
+"t": "un",
+"s": 14.5,
+"e": 14.62,
+"matched": false
+},
+{
+"line": 2,
+"t": "pour",
+"s": 14.62,
+"e": 14.785,
+"matched": true
+},
+{
+"line": 2,
+"t": "cent",
+"s": 14.785,
+"e": 15.037,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 15.037,
+"e": 15.157,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 15.157,
+"e": 15.28,
+"matched": true
+},
+{
+"line": 2,
+"t": "qu'un",
+"s": 15.28,
+"e": 15.7,
+"matched": true
+},
+{
+"line": 2,
+"t": "an",
+"s": 15.7,
+"e": 15.827,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 15.827,
+"e": 16.01,
+"matched": true
+},
+{
+"line": 2,
+"t": "tôt,",
+"s": 16.01,
+"e": 16.235,
+"matched": true
+},
+{
+"line": 2,
+"t": "et",
+"s": 16.235,
+"e": 16.525,
+"matched": true
+},
+{
+"line": 2,
+"t": "environ",
+"s": 16.525,
+"e": 16.685,
+"matched": true
+},
+{
+"line": 2,
+"t": "deux",
+"s": 16.685,
+"e": 17.04,
+"matched": false
+},
+{
+"line": 2,
+"t": "cents",
+"s": 17.04,
+"e": 17.37,
+"matched": false
+},
+{
+"line": 2,
+"t": "millions",
+"s": 17.37,
+"e": 17.81,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 17.81,
+"e": 18.018,
+"matched": true
+},
+{
+"line": 2,
+"t": "dollars",
+"s": 18.018,
+"e": 18.37,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 18.37,
+"e": 18.49,
+"matched": true
+},
+{
+"line": 2,
+"t": "plus",
+"s": 18.49,
+"e": 18.828,
+"matched": true
+},
+{
+"line": 2,
+"t": "que",
+"s": 18.828,
+"e": 18.955,
+"matched": true
+},
+{
+"line": 2,
+"t": "ce",
+"s": 18.955,
+"e": 19.095,
+"matched": true
+},
+{
+"line": 2,
+"t": "qu'Adobe",
+"s": 19.095,
+"e": 19.49,
+"matched": true
+},
+{
+"line": 2,
+"t": "avait",
+"s": 19.49,
+"e": 19.61,
+"matched": true
+},
+{
+"line": 2,
+"t": "prévu.",
+"s": 19.61,
+"e": 19.885,
+"matched": true
+},
+{
+"line": 3,
+"t": "Dans",
+"s": 20.93,
+"e": 21.05,
+"matched": false
+},
+{
+"line": 3,
+"t": "le",
+"s": 21.05,
+"e": 21.17,
+"matched": false
+},
+{
+"line": 3,
+"t": "monde,",
+"s": 21.17,
+"e": 21.29,
+"matched": false
+},
+{
+"line": 3,
+"t": "Salesforce",
+"s": 21.29,
+"e": 21.6,
+"matched": true
+},
+{
+"line": 3,
+"t": "parle",
+"s": 21.6,
+"e": 21.98,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 21.98,
+"e": 22.275,
+"matched": true
+},
+{
+"line": 3,
+"t": "quatre-vingt-deux",
+"s": 22.275,
+"e": 22.575,
+"matched": false
+},
+{
+"line": 3,
+"t": "virgule",
+"s": 22.575,
+"e": 22.77,
+"matched": false
+},
+{
+"line": 3,
+"t": "sept",
+"s": 22.77,
+"e": 22.985,
+"matched": false
+},
+{
+"line": 3,
+"t": "milliards",
+"s": 22.985,
+"e": 23.691,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 23.691,
+"e": 24.025,
+"matched": true
+},
+{
+"line": 3,
+"t": "dollars",
+"s": 24.025,
+"e": 24.393,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 24.393,
+"e": 24.615,
+"matched": true
+},
+{
+"line": 3,
+"t": "ventes",
+"s": 24.615,
+"e": 24.868,
+"matched": false
+},
+{
+"line": 3,
+"t": "en",
+"s": 24.868,
+"e": 25.09,
+"matched": true
+},
+{
+"line": 3,
+"t": "ligne,",
+"s": 25.09,
+"e": 25.955,
+"matched": true
+},
+{
+"line": 3,
+"t": "soit",
+"s": 25.955,
+"e": 26.081,
+"matched": true
+},
+{
+"line": 3,
+"t": "quatre",
+"s": 26.081,
+"e": 26.23,
+"matched": false
+},
+{
+"line": 3,
+"t": "virgule",
+"s": 26.23,
+"e": 26.365,
+"matched": false
+},
+{
+"line": 3,
+"t": "neuf",
+"s": 26.365,
+"e": 26.485,
+"matched": false
+},
+{
+"line": 3,
+"t": "pour",
+"s": 26.485,
+"e": 26.864,
+"matched": true
+},
+{
+"line": 3,
+"t": "cent",
+"s": 26.864,
+"e": 27.325,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 27.325,
+"e": 27.445,
+"matched": true
+},
+{
+"line": 3,
+"t": "plus.",
+"s": 27.445,
+"e": 28.45,
+"matched": true
+},
+{
+"line": 4,
+"t": "Ces",
+"s": 28.615,
+"e": 28.735,
+"matched": false
+},
+{
+"line": 4,
+"t": "montants",
+"s": 28.735,
+"e": 28.897,
+"matched": true
+},
+{
+"line": 4,
+"t": "viennent",
+"s": 28.897,
+"e": 29.245,
+"matched": true
+},
+{
+"line": 4,
+"t": "de",
+"s": 29.245,
+"e": 29.365,
+"matched": true
+},
+{
+"line": 4,
+"t": "sources",
+"s": 29.365,
+"e": 29.485,
+"matched": true
+},
+{
+"line": 4,
+"t": "différentes",
+"s": 29.485,
+"e": 29.77,
+"matched": true
+},
+{
+"line": 4,
+"t": ":",
+"s": 29.77,
+"e": 29.925,
+"matched": false
+},
+{
+"line": 4,
+"t": "il",
+"s": 29.925,
+"e": 30.045,
+"matched": true
+},
+{
+"line": 4,
+"t": "ne",
+"s": 30.045,
+"e": 30.165,
+"matched": true
+},
+{
+"line": 4,
+"t": "faut",
+"s": 30.165,
+"e": 30.285,
+"matched": true
+},
+{
+"line": 4,
+"t": "donc",
+"s": 30.285,
+"e": 30.405,
+"matched": true
+},
+{
+"line": 4,
+"t": "pas",
+"s": 30.405,
+"e": 30.525,
+"matched": true
+},
+{
+"line": 4,
+"t": "les",
+"s": 30.525,
+"e": 30.645,
+"matched": true
+},
+{
+"line": 4,
+"t": "additionner.",
+"s": 30.645,
+"e": 31.255,
+"matched": true
+},
+{
+"line": 5,
+"t": "Autre",
+"s": 32.03,
+"e": 32.15,
+"matched": false
+},
+{
+"line": 5,
+"t": "nuance",
+"s": 32.15,
+"e": 32.27,
+"matched": false
+},
+{
+"line": 5,
+"t": ":",
+"s": 32.27,
+"e": 32.39,
+"matched": false
+},
+{
+"line": 5,
+"t": "selon",
+"s": 32.39,
+"e": 32.51,
+"matched": true
+},
+{
+"line": 5,
+"t": "Mastercard,",
+"s": 32.51,
+"e": 33.16,
+"matched": true
+},
+{
+"line": 5,
+"t": "les",
+"s": 33.16,
+"e": 33.385,
+"matched": true
+},
+{
+"line": 5,
+"t": "ventes",
+"s": 33.385,
+"e": 33.82,
+"matched": true
+},
+{
+"line": 5,
+"t": "en",
+"s": 33.82,
+"e": 33.94,
+"matched": true
+},
+{
+"line": 5,
+"t": "ligne",
+"s": 33.94,
+"e": 34.2,
+"matched": true
+},
+{
+"line": 5,
+"t": "américaines",
+"s": 34.2,
+"e": 35.33,
+"matched": true
+},
+{
+"line": 5,
+"t": "progressent",
+"s": 35.33,
+"e": 35.685,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 35.685,
+"e": 35.825,
+"matched": true
+},
+{
+"line": 5,
+"t": "treize",
+"s": 35.825,
+"e": 36.05,
+"matched": false
+},
+{
+"line": 5,
+"t": "virgule",
+"s": 36.05,
+"e": 36.22,
+"matched": false
+},
+{
+"line": 5,
+"t": "quatre",
+"s": 36.22,
+"e": 36.48,
+"matched": false
+},
+{
+"line": 5,
+"t": "pour",
+"s": 36.48,
+"e": 36.955,
+"matched": true
+},
+{
+"line": 5,
+"t": "cent,",
+"s": 36.955,
+"e": 37.56,
+"matched": true
+},
+{
+"line": 5,
+"t": "contre",
+"s": 37.56,
+"e": 37.68,
+"matched": true
+},
+{
+"line": 5,
+"t": "trois",
+"s": 37.68,
+"e": 37.81,
+"matched": false
+},
+{
+"line": 5,
+"t": "virgule",
+"s": 37.81,
+"e": 37.93,
+"matched": false
+},
+{
+"line": 5,
+"t": "huit",
+"s": 37.93,
+"e": 38.12,
+"matched": false
+},
+{
+"line": 5,
+"t": "pour",
+"s": 38.12,
+"e": 38.33,
+"matched": true
+},
+{
+"line": 5,
+"t": "cent",
+"s": 38.33,
+"e": 38.555,
+"matched": true
+},
+{
+"line": 5,
+"t": "en",
+"s": 38.555,
+"e": 38.77,
+"matched": true
+},
+{
+"line": 5,
+"t": "magasin.",
+"s": 38.77,
+"e": 39.41,
+"matched": true
+},
+{
+"line": 6,
+"t": "Le",
+"s": 39.85,
+"e": 39.97,
+"matched": true
+},
+{
+"line": 6,
+"t": "Black",
+"s": 39.97,
+"e": 40.15,
+"matched": true
+},
+{
+"line": 6,
+"t": "Friday",
+"s": 40.15,
+"e": 40.47,
+"matched": true
+},
+{
+"line": 6,
+"t": "se",
+"s": 40.47,
+"e": 40.595,
+"matched": true
+},
+{
+"line": 6,
+"t": "joue",
+"s": 40.595,
+"e": 40.758,
+"matched": true
+},
+{
+"line": 6,
+"t": "donc",
+"s": 40.758,
+"e": 40.955,
+"matched": true
+},
+{
+"line": 6,
+"t": "surtout",
+"s": 40.955,
+"e": 41.31,
+"matched": true
+},
+{
+"line": 6,
+"t": "sur",
+"s": 41.31,
+"e": 41.535,
+"matched": true
+},
+{
+"line": 6,
+"t": "internet.",
+"s": 41.535,
+"e": 42.015,
+"matched": true
+},
+{
+"line": 7,
+"t": "Et",
+"s": 42.91,
+"e": 43.03,
+"matched": false
+},
+{
+"line": 7,
+"t": "en",
+"s": 43.03,
+"e": 43.15,
+"matched": false
+},
+{
+"line": 7,
+"t": "France",
+"s": 43.15,
+"e": 43.27,
+"matched": false
+},
+{
+"line": 7,
+"t": "?",
+"s": 43.27,
+"e": 43.39,
+"matched": false
+},
+{
+"line": 7,
+"t": "Je",
+"s": 43.39,
+"e": 43.51,
+"matched": true
+},
+{
+"line": 7,
+"t": "n'ai",
+"s": 43.51,
+"e": 43.63,
+"matched": true
+},
+{
+"line": 7,
+"t": "pas",
+"s": 43.63,
+"e": 43.75,
+"matched": true
+},
+{
+"line": 7,
+"t": "trouvé",
+"s": 43.75,
+"e": 43.873,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 43.873,
+"e": 44.03,
+"matched": true
+},
+{
+"line": 7,
+"t": "bilan",
+"s": 44.03,
+"e": 44.255,
+"matched": true
+},
+{
+"line": 7,
+"t": "complet",
+"s": 44.255,
+"e": 44.745,
+"matched": true
+},
+{
+"line": 7,
+"t": "des",
+"s": 44.745,
+"e": 44.96,
+"matched": true
+},
+{
+"line": 7,
+"t": "ventes",
+"s": 44.96,
+"e": 45.215,
+"matched": true
+},
+{
+"line": 7,
+"t": "pour",
+"s": 45.215,
+"e": 45.57,
+"matched": true
+},
+{
+"line": 7,
+"t": "deux",
+"s": 45.57,
+"e": 45.839,
+"matched": false
+},
+{
+"line": 7,
+"t": "mille",
+"s": 45.839,
+"e": 46.135,
+"matched": false
+},
+{
+"line": 7,
+"t": "vingt-six.",
+"s": 46.135,
+"e": 46.4,
+"matched": false
+},
+{
+"line": 8,
+"t": "On",
+"s": 46.82,
+"e": 47.114,
+"matched": true
+},
+{
+"line": 8,
+"t": "connaît",
+"s": 47.114,
+"e": 47.403,
+"matched": false
+},
+{
+"line": 8,
+"t": "seulement",
+"s": 47.403,
+"e": 47.682,
+"matched": true
+},
+{
+"line": 8,
+"t": "des",
+"s": 47.682,
+"e": 47.895,
+"matched": true
+},
+{
+"line": 8,
+"t": "intentions",
+"s": 47.895,
+"e": 48.265,
+"matched": true
+},
+{
+"line": 8,
+"t": ":",
+"s": 48.265,
+"e": 48.64,
+"matched": false
+},
+{
+"line": 8,
+"t": "selon",
+"s": 48.64,
+"e": 49.025,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 49.025,
+"e": 49.365,
+"matched": true
+},
+{
+"line": 8,
+"t": "Crédoc,",
+"s": 49.365,
+"e": 49.556,
+"matched": false
+},
+{
+"line": 8,
+"t": "cinquante-quatre",
+"s": 49.556,
+"e": 49.835,
+"matched": false
+},
+{
+"line": 8,
+"t": "pour",
+"s": 49.835,
+"e": 50.015,
+"matched": true
+},
+{
+"line": 8,
+"t": "cent",
+"s": 50.015,
+"e": 50.205,
+"matched": true
+},
+{
+"line": 8,
+"t": "des",
+"s": 50.205,
+"e": 50.385,
+"matched": true
+},
+{
+"line": 8,
+"t": "Français",
+"s": 50.385,
+"e": 50.815,
+"matched": true
+},
+{
+"line": 8,
+"t": "pensaient",
+"s": 50.815,
+"e": 51.54,
+"matched": true
+},
+{
+"line": 8,
+"t": "en",
+"s": 51.54,
+"e": 51.66,
+"matched": true
+},
+{
+"line": 8,
+"t": "profiter,",
+"s": 51.66,
+"e": 52.195,
+"matched": true
+},
+{
+"line": 8,
+"t": "contre",
+"s": 52.195,
+"e": 52.494,
+"matched": true
+},
+{
+"line": 8,
+"t": "quarante-quatre",
+"s": 52.494,
+"e": 52.815,
+"matched": false
+},
+{
+"line": 8,
+"t": "pour",
+"s": 52.815,
+"e": 53.005,
+"matched": true
+},
+{
+"line": 8,
+"t": "cent",
+"s": 53.005,
+"e": 53.125,
+"matched": true
+},
+{
+"line": 8,
+"t": "en",
+"s": 53.125,
+"e": 53.245,
+"matched": true
+},
+{
+"line": 8,
+"t": "deux",
+"s": 53.245,
+"e": 53.365,
+"matched": false
+},
+{
+"line": 8,
+"t": "mille",
+"s": 53.365,
+"e": 53.485,
+"matched": false
+},
+{
+"line": 8,
+"t": "vingt-trois.",
+"s": 53.485,
+"e": 53.105,
+"matched": false
+},
+{
+"line": 9,
+"t": "Selon",
+"s": 53.26,
+"e": 53.8,
+"matched": true
+},
+{
+"line": 9,
+"t": "Bonial,",
+"s": 53.8,
+"e": 54.4,
+"matched": false
+},
+{
+"line": 9,
+"t": "le",
+"s": 54.4,
+"e": 54.52,
+"matched": true
+},
+{
+"line": 9,
+"t": "budget",
+"s": 54.52,
+"e": 55.08,
+"matched": true
+},
+{
+"line": 9,
+"t": "moyen",
+"s": 55.08,
+"e": 55.34,
+"matched": true
+},
+{
+"line": 9,
+"t": "envisagé",
+"s": 55.34,
+"e": 56.067,
+"matched": true
+},
+{
+"line": 9,
+"t": "serait",
+"s": 56.067,
+"e": 56.569,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 56.569,
+"e": 56.845,
+"matched": true
+},
+{
+"line": 9,
+"t": "trois",
+"s": 56.845,
+"e": 56.977,
+"matched": false
+},
+{
+"line": 9,
+"t": "cent",
+"s": 56.977,
+"e": 57.181,
+"matched": false
+},
+{
+"line": 9,
+"t": "quarante",
+"s": 57.181,
+"e": 57.335,
+"matched": false
+},
+{
+"line": 9,
+"t": "et",
+"s": 57.335,
+"e": 57.495,
+"matched": false
+},
+{
+"line": 9,
+"t": "un",
+"s": 57.495,
+"e": 57.855,
+"matched": false
+},
+{
+"line": 9,
+"t": "euros,",
+"s": 57.855,
+"e": 58.13,
+"matched": true
+},
+{
+"line": 9,
+"t": "soit",
+"s": 58.13,
+"e": 58.497,
+"matched": true
+},
+{
+"line": 9,
+"t": "quarante-sept",
+"s": 58.497,
+"e": 59.0,
+"matched": false
+},
+{
+"line": 9,
+"t": "euros",
+"s": 59.0,
+"e": 59.442,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 59.442,
+"e": 59.933,
+"matched": true
+},
+{
+"line": 9,
+"t": "moins",
+"s": 59.933,
+"e": 60.075,
+"matched": true
+},
+{
+"line": 9,
+"t": "qu'en",
+"s": 60.075,
+"e": 60.23,
+"matched": true
+},
+{
+"line": 9,
+"t": "deux",
+"s": 60.23,
+"e": 60.578,
+"matched": false
+},
+{
+"line": 9,
+"t": "mille",
+"s": 60.578,
+"e": 60.835,
+"matched": false
+},
+{
+"line": 9,
+"t": "vingt-quatre.",
+"s": 60.835,
+"e": 61.08,
+"matched": false
+},
+{
+"line": 10,
+"t": "Attention",
+"s": 61.66,
+"e": 61.78,
+"matched": false
+},
+{
+"line": 10,
+"t": ":",
+"s": 61.78,
+"e": 61.9,
+"matched": false
+},
+{
+"line": 10,
+"t": "dépenser",
+"s": 61.9,
+"e": 62.134,
+"matched": true
+},
+{
+"line": 10,
+"t": "plus",
+"s": 62.134,
+"e": 62.275,
+"matched": true
+},
+{
+"line": 10,
+"t": "ne",
+"s": 62.275,
+"e": 62.565,
+"matched": true
+},
+{
+"line": 10,
+"t": "veut",
+"s": 62.565,
+"e": 62.755,
+"matched": true
+},
+{
+"line": 10,
+"t": "pas",
+"s": 62.755,
+"e": 62.895,
+"matched": true
+},
+{
+"line": 10,
+"t": "dire",
+"s": 62.895,
+"e": 63.085,
+"matched": true
+},
+{
+"line": 10,
+"t": "acheter",
+"s": 63.085,
+"e": 63.445,
+"matched": true
+},
+{
+"line": 10,
+"t": "plus",
+"s": 63.445,
+"e": 63.87,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 63.87,
+"e": 63.99,
+"matched": true
+},
+{
+"line": 10,
+"t": "produits,",
+"s": 63.99,
+"e": 64.39,
+"matched": true
+},
+{
+"line": 10,
+"t": "notamment",
+"s": 64.39,
+"e": 65.165,
+"matched": true
+},
+{
+"line": 10,
+"t": "quand",
+"s": 65.165,
+"e": 65.345,
+"matched": true
+},
+{
+"line": 10,
+"t": "les",
+"s": 65.345,
+"e": 65.59,
+"matched": true
+},
+{
+"line": 10,
+"t": "prix",
+"s": 65.59,
+"e": 65.825,
+"matched": true
+},
+{
+"line": 10,
+"t": "augmentent.",
+"s": 65.825,
+"e": 66.34,
+"matched": true
+},
+{
+"line": 11,
+"t": "Retenez",
+"s": 67.465,
+"e": 67.585,
+"matched": false
+},
+{
+"line": 11,
+"t": ":",
+"s": 67.585,
+"e": 67.705,
+"matched": false
+},
+{
+"line": 11,
+"t": "c'est",
+"s": 67.705,
+"e": 67.825,
+"matched": true
+},
+{
+"line": 11,
+"t": "un",
+"s": 67.825,
+"e": 67.945,
+"matched": true
+},
+{
+"line": 11,
+"t": "record",
+"s": 67.945,
+"e": 68.18,
+"matched": true
+},
+{
+"line": 11,
+"t": "en",
+"s": 68.18,
+"e": 68.3,
+"matched": true
+},
+{
+"line": 11,
+"t": "ligne",
+"s": 68.3,
+"e": 68.43,
+"matched": true
+},
+{
+"line": 11,
+"t": "aux",
+"s": 68.43,
+"e": 68.839,
+"matched": true
+},
+{
+"line": 11,
+"t": "États-Unis,",
+"s": 68.839,
+"e": 69.2,
+"matched": false
+},
+{
+"line": 11,
+"t": "mais",
+"s": 69.2,
+"e": 69.468,
+"matched": true
+},
+{
+"line": 11,
+"t": "les",
+"s": 69.468,
+"e": 69.589,
+"matched": true
+},
+{
+"line": 11,
+"t": "dépenses",
+"s": 69.589,
+"e": 70.008,
+"matched": true
+},
+{
+"line": 11,
+"t": "réelles",
+"s": 70.008,
+"e": 70.29,
+"matched": true
+},
+{
+"line": 11,
+"t": "des",
+"s": 70.29,
+"e": 70.875,
+"matched": true
+},
+{
+"line": 11,
+"t": "Français",
+"s": 70.875,
+"e": 71.04,
+"matched": true
+},
+{
+"line": 11,
+"t": "ne",
+"s": 71.04,
+"e": 71.173,
+"matched": true
+},
+{
+"line": 11,
+"t": "sont",
+"s": 71.173,
+"e": 71.355,
+"matched": true
+},
+{
+"line": 11,
+"t": "pas",
+"s": 71.355,
+"e": 71.535,
+"matched": true
+},
+{
+"line": 11,
+"t": "encore",
+"s": 71.535,
+"e": 71.713,
+"matched": true
+},
+{
+"line": 11,
+"t": "connues.",
+"s": 71.713,
+"e": 72.17,
+"matched": true
+},
+{
+"line": 12,
+"t": "Dites-moi",
+"s": 72.86,
+"e": 72.98,
+"matched": false
+},
+{
+"line": 12,
+"t": "en",
+"s": 72.98,
+"e": 73.1,
+"matched": true
+},
+{
+"line": 12,
+"t": "commentaire",
+"s": 73.1,
+"e": 73.25,
+"matched": true
+},
+{
+"line": 12,
+"t": ":",
+"s": 73.25,
+"e": 73.475,
+"matched": false
+},
+{
+"line": 12,
+"t": "avez-vous",
+"s": 73.475,
+"e": 73.91,
+"matched": true
+},
+{
+"line": 12,
+"t": "acheté",
+"s": 73.91,
+"e": 74.083,
+"matched": true
+},
+{
+"line": 12,
+"t": "pendant",
+"s": 74.083,
+"e": 74.345,
+"matched": true
+},
+{
+"line": 12,
+"t": "le",
+"s": 74.345,
+"e": 74.49,
+"matched": true
+},
+{
+"line": 12,
+"t": "Black",
+"s": 74.49,
+"e": 74.668,
+"matched": true
+},
+{
+"line": 12,
+"t": "Friday",
+"s": 74.668,
+"e": 74.96,
+"matched": true
+},
+{
+"line": 12,
+"t": "cette",
+"s": 74.96,
+"e": 75.124,
+"matched": true
+},
+{
+"line": 12,
+"t": "année",
+"s": 75.124,
+"e": 75.245,
+"matched": true
+},
+{
+"line": 12,
+"t": "?",
+"s": 75.245,
+"e": 75.535,
+"matched": false
+},
+{
+"line": 13,
+"t": "Abonnez-vous",
+"s": 76.315,
+"e": 76.435,
+"matched": false
+},
+{
+"line": 13,
+"t": "à",
+"s": 76.435,
+"e": 76.555,
+"matched": true
+},
+{
+"line": 13,
+"t": "Decrypt",
+"s": 76.555,
+"e": 76.791,
+"matched": false
+},
+{
+"line": 13,
+"t": "Business",
+"s": 76.791,
+"e": 77.28,
+"matched": true
+},
+{
+"line": 13,
+"t": "pour",
+"s": 77.28,
+"e": 77.499,
+"matched": true
+},
+{
+"line": 13,
+"t": "comprendre",
+"s": 77.499,
+"e": 78.005,
+"matched": true
+},
+{
+"line": 13,
+"t": "l'économie",
+"s": 78.005,
+"e": 78.44,
+"matched": true
+},
+{
+"line": 13,
+"t": "en",
+"s": 78.44,
+"e": 78.637,
+"matched": true
+},
+{
+"line": 13,
+"t": "quelques",
+"s": 78.637,
+"e": 79.075,
+"matched": true
+},
+{
+"line": 13,
+"t": "minutes.",
+"s": 79.075,
+"e": 79.74,
+"matched": true
+}
+]

@@ -1,0 +1,1328 @@
+[
+  {
+    "text": "Le",
+    "start": 0.01,
+    "end": 0.16,
+    "id": "w0"
+  },
+  {
+    "text": "Black",
+    "start": 0.16,
+    "end": 0.46,
+    "id": "w1"
+  },
+  {
+    "text": "Friday",
+    "start": 0.57,
+    "end": 0.93,
+    "id": "w2"
+  },
+  {
+    "text": "a",
+    "start": 1.03,
+    "end": 1.1,
+    "id": "w3"
+  },
+  {
+    "text": "battu",
+    "start": 1.1,
+    "end": 1.51,
+    "id": "w4"
+  },
+  {
+    "text": "un",
+    "start": 1.58,
+    "end": 1.66,
+    "id": "w5"
+  },
+  {
+    "text": "record",
+    "start": 1.66,
+    "end": 2.05,
+    "id": "w6"
+  },
+  {
+    "text": "de",
+    "start": 2.18,
+    "end": 2.23,
+    "id": "w7"
+  },
+  {
+    "text": "vente",
+    "start": 2.23,
+    "end": 2.59,
+    "id": "w8"
+  },
+  {
+    "text": "en",
+    "start": 2.59,
+    "end": 2.73,
+    "id": "w9"
+  },
+  {
+    "text": "ligne",
+    "start": 2.73,
+    "end": 3.05,
+    "id": "w10"
+  },
+  {
+    "text": "aux",
+    "start": 3.15,
+    "end": 3.26,
+    "id": "w11"
+  },
+  {
+    "text": "États-Unis.",
+    "start": 3.26,
+    "end": 3.73,
+    "id": "w12"
+  },
+  {
+    "text": "Qu'est-ce",
+    "start": 3.91,
+    "end": 4.26,
+    "id": "w13"
+  },
+  {
+    "text": "que",
+    "start": 4.26,
+    "end": 4.36,
+    "id": "w14"
+  },
+  {
+    "text": "ça",
+    "start": 4.36,
+    "end": 4.47,
+    "id": "w15"
+  },
+  {
+    "text": "nous",
+    "start": 4.47,
+    "end": 4.63,
+    "id": "w16"
+  },
+  {
+    "text": "apprend?",
+    "start": 4.63,
+    "end": 5.1,
+    "id": "w17"
+  },
+  {
+    "text": "Selon",
+    "start": 5.11,
+    "end": 5.48,
+    "id": "w18"
+  },
+  {
+    "text": "les",
+    "start": 5.48,
+    "end": 5.56,
+    "id": "w19"
+  },
+  {
+    "text": "premières",
+    "start": 5.7,
+    "end": 6.38,
+    "id": "w20"
+  },
+  {
+    "text": "données",
+    "start": 6.43,
+    "end": 6.94,
+    "id": "w21"
+  },
+  {
+    "text": "publiées,",
+    "start": 6.99,
+    "end": 7.77,
+    "id": "w22"
+  },
+  {
+    "text": "les",
+    "start": 7.8,
+    "end": 7.95,
+    "id": "w23"
+  },
+  {
+    "text": "Américains",
+    "start": 7.95,
+    "end": 8.44,
+    "id": "w24"
+  },
+  {
+    "text": "ont",
+    "start": 8.5,
+    "end": 8.6,
+    "id": "w25"
+  },
+  {
+    "text": "dépensé",
+    "start": 8.6,
+    "end": 8.96,
+    "id": "w26"
+  },
+  {
+    "text": "environ",
+    "start": 9.26,
+    "end": 9.38,
+    "id": "w27"
+  },
+  {
+    "text": "13,1",
+    "start": 9.38,
+    "end": 10.15,
+    "id": "w28"
+  },
+  {
+    "text": "milliards",
+    "start": 10.77,
+    "end": 11.08,
+    "id": "w29"
+  },
+  {
+    "text": "de",
+    "start": 11.09,
+    "end": 11.19,
+    "id": "w30"
+  },
+  {
+    "text": "dollars",
+    "start": 11.19,
+    "end": 11.54,
+    "id": "w31"
+  },
+  {
+    "text": "en",
+    "start": 11.54,
+    "end": 11.69,
+    "id": "w32"
+  },
+  {
+    "text": "ligne",
+    "start": 11.69,
+    "end": 11.97,
+    "id": "w33"
+  },
+  {
+    "text": "le",
+    "start": 11.97,
+    "end": 12.01,
+    "id": "w34"
+  },
+  {
+    "text": "27",
+    "start": 12.11,
+    "end": 12.36,
+    "id": "w35"
+  },
+  {
+    "text": "novembre",
+    "start": 12.41,
+    "end": 12.85,
+    "id": "w36"
+  },
+  {
+    "text": "de",
+    "start": 12.85,
+    "end": 12.89,
+    "id": "w37"
+  },
+  {
+    "text": "2026.",
+    "start": 12.97,
+    "end": 13.84,
+    "id": "w38"
+  },
+  {
+    "text": "C'est",
+    "start": 13.85,
+    "end": 14.13,
+    "id": "w39"
+  },
+  {
+    "text": "11,1%",
+    "start": 14.13,
+    "end": 14.87,
+    "id": "w40"
+  },
+  {
+    "text": "de",
+    "start": 14.87,
+    "end": 14.99,
+    "id": "w41"
+  },
+  {
+    "text": "plus",
+    "start": 14.99,
+    "end": 15.22,
+    "id": "w42"
+  },
+  {
+    "text": "qu'un",
+    "start": 15.22,
+    "end": 15.54,
+    "id": "w43"
+  },
+  {
+    "text": "an",
+    "start": 15.54,
+    "end": 15.65,
+    "id": "w44"
+  },
+  {
+    "text": "plus",
+    "start": 15.7,
+    "end": 15.89,
+    "id": "w45"
+  },
+  {
+    "text": "tôt,",
+    "start": 15.97,
+    "end": 16.21,
+    "id": "w46"
+  },
+  {
+    "text": "et",
+    "start": 16.21,
+    "end": 16.31,
+    "id": "w47"
+  },
+  {
+    "text": "environ",
+    "start": 16.35,
+    "end": 16.76,
+    "id": "w48"
+  },
+  {
+    "text": "200",
+    "start": 16.76,
+    "end": 17.32,
+    "id": "w49"
+  },
+  {
+    "text": "millions",
+    "start": 17.32,
+    "end": 17.56,
+    "id": "w50"
+  },
+  {
+    "text": "de",
+    "start": 17.86,
+    "end": 17.87,
+    "id": "w51"
+  },
+  {
+    "text": "dollars",
+    "start": 18,
+    "end": 18.35,
+    "id": "w52"
+  },
+  {
+    "text": "de",
+    "start": 18.37,
+    "end": 18.48,
+    "id": "w53"
+  },
+  {
+    "text": "plus",
+    "start": 18.48,
+    "end": 18.84,
+    "id": "w54"
+  },
+  {
+    "text": "que",
+    "start": 18.85,
+    "end": 18.96,
+    "id": "w55"
+  },
+  {
+    "text": "ce",
+    "start": 18.96,
+    "end": 19.04,
+    "id": "w56"
+  },
+  {
+    "text": "qu'Adobe",
+    "start": 19.04,
+    "end": 19.3,
+    "id": "w57"
+  },
+  {
+    "text": "avait",
+    "start": 19.46,
+    "end": 19.57,
+    "id": "w58"
+  },
+  {
+    "text": "prévu.",
+    "start": 19.57,
+    "end": 19.96,
+    "id": "w59"
+  },
+  {
+    "text": "Dans",
+    "start": 19.97,
+    "end": 20.27,
+    "id": "w60"
+  },
+  {
+    "text": "le",
+    "start": 20.27,
+    "end": 20.42,
+    "id": "w61"
+  },
+  {
+    "text": "monde,",
+    "start": 20.42,
+    "end": 20.89,
+    "id": "w62"
+  },
+  {
+    "text": "Salesforce",
+    "start": 20.99,
+    "end": 21.71,
+    "id": "w63"
+  },
+  {
+    "text": "parle",
+    "start": 21.74,
+    "end": 22,
+    "id": "w64"
+  },
+  {
+    "text": "de",
+    "start": 22.14,
+    "end": 22.25,
+    "id": "w65"
+  },
+  {
+    "text": "82,7",
+    "start": 22.25,
+    "end": 23,
+    "id": "w66"
+  },
+  {
+    "text": "milliards",
+    "start": 23.11,
+    "end": 23.64,
+    "id": "w67"
+  },
+  {
+    "text": "de",
+    "start": 23.78,
+    "end": 23.89,
+    "id": "w68"
+  },
+  {
+    "text": "dollars",
+    "start": 24.12,
+    "end": 24.47,
+    "id": "w69"
+  },
+  {
+    "text": "de",
+    "start": 24.49,
+    "end": 24.62,
+    "id": "w70"
+  },
+  {
+    "text": "vente",
+    "start": 24.62,
+    "end": 24.97,
+    "id": "w71"
+  },
+  {
+    "text": "en",
+    "start": 24.97,
+    "end": 24.99,
+    "id": "w72"
+  },
+  {
+    "text": "ligne,",
+    "start": 25.13,
+    "end": 25.67,
+    "id": "w73"
+  },
+  {
+    "text": "soit",
+    "start": 26.07,
+    "end": 26.08,
+    "id": "w74"
+  },
+  {
+    "text": "4,9%",
+    "start": 26.16,
+    "end": 27.4,
+    "id": "w75"
+  },
+  {
+    "text": "de",
+    "start": 27.4,
+    "end": 27.48,
+    "id": "w76"
+  },
+  {
+    "text": "plus.",
+    "start": 27.49,
+    "end": 28.41,
+    "id": "w77"
+  },
+  {
+    "text": "Les",
+    "start": 28.49,
+    "end": 28.59,
+    "id": "w78"
+  },
+  {
+    "text": "montants",
+    "start": 28.59,
+    "end": 28.89,
+    "id": "w79"
+  },
+  {
+    "text": "viennent",
+    "start": 28.89,
+    "end": 29.19,
+    "id": "w80"
+  },
+  {
+    "text": "de",
+    "start": 29.19,
+    "end": 29.25,
+    "id": "w81"
+  },
+  {
+    "text": "sources",
+    "start": 29.25,
+    "end": 29.52,
+    "id": "w82"
+  },
+  {
+    "text": "différentes,",
+    "start": 29.52,
+    "end": 29.99,
+    "id": "w83"
+  },
+  {
+    "text": "il",
+    "start": 30.06,
+    "end": 30.08,
+    "id": "w84"
+  },
+  {
+    "text": "ne",
+    "start": 30.08,
+    "end": 30.15,
+    "id": "w85"
+  },
+  {
+    "text": "faut",
+    "start": 30.15,
+    "end": 30.3,
+    "id": "w86"
+  },
+  {
+    "text": "donc",
+    "start": 30.37,
+    "end": 30.45,
+    "id": "w87"
+  },
+  {
+    "text": "pas",
+    "start": 30.45,
+    "end": 30.52,
+    "id": "w88"
+  },
+  {
+    "text": "les",
+    "start": 30.66,
+    "end": 30.67,
+    "id": "w89"
+  },
+  {
+    "text": "additionner.",
+    "start": 30.67,
+    "end": 31.28,
+    "id": "w90"
+  },
+  {
+    "text": "Autre",
+    "start": 31.29,
+    "end": 31.61,
+    "id": "w91"
+  },
+  {
+    "text": "nuance,",
+    "start": 31.61,
+    "end": 32.14,
+    "id": "w92"
+  },
+  {
+    "text": "selon",
+    "start": 32.14,
+    "end": 32.48,
+    "id": "w93"
+  },
+  {
+    "text": "MasterCard,",
+    "start": 32.48,
+    "end": 33.27,
+    "id": "w94"
+  },
+  {
+    "text": "les",
+    "start": 33.27,
+    "end": 33.47,
+    "id": "w95"
+  },
+  {
+    "text": "ventes",
+    "start": 33.47,
+    "end": 33.87,
+    "id": "w96"
+  },
+  {
+    "text": "en",
+    "start": 33.87,
+    "end": 34,
+    "id": "w97"
+  },
+  {
+    "text": "ligne",
+    "start": 34,
+    "end": 34.33,
+    "id": "w98"
+  },
+  {
+    "text": "américaines",
+    "start": 34.34,
+    "end": 35,
+    "id": "w99"
+  },
+  {
+    "text": "progressent",
+    "start": 35.44,
+    "end": 35.82,
+    "id": "w100"
+  },
+  {
+    "text": "de",
+    "start": 35.82,
+    "end": 35.95,
+    "id": "w101"
+  },
+  {
+    "text": "13,4%",
+    "start": 35.95,
+    "end": 37.6,
+    "id": "w102"
+  },
+  {
+    "text": "contre",
+    "start": 37.61,
+    "end": 38.02,
+    "id": "w103"
+  },
+  {
+    "text": "3,8%",
+    "start": 38.02,
+    "end": 38.65,
+    "id": "w104"
+  },
+  {
+    "text": "en",
+    "start": 38.65,
+    "end": 38.79,
+    "id": "w105"
+  },
+  {
+    "text": "magasin.",
+    "start": 38.79,
+    "end": 39.52,
+    "id": "w106"
+  },
+  {
+    "text": "Le",
+    "start": 39.53,
+    "end": 39.63,
+    "id": "w107"
+  },
+  {
+    "text": "Black",
+    "start": 39.63,
+    "end": 39.92,
+    "id": "w108"
+  },
+  {
+    "text": "Friday",
+    "start": 39.92,
+    "end": 40.26,
+    "id": "w109"
+  },
+  {
+    "text": "se",
+    "start": 40.26,
+    "end": 40.37,
+    "id": "w110"
+  },
+  {
+    "text": "joue",
+    "start": 40.37,
+    "end": 40.6,
+    "id": "w111"
+  },
+  {
+    "text": "donc",
+    "start": 40.6,
+    "end": 40.8,
+    "id": "w112"
+  },
+  {
+    "text": "surtout",
+    "start": 40.85,
+    "end": 41.23,
+    "id": "w113"
+  },
+  {
+    "text": "sur",
+    "start": 41.23,
+    "end": 41.33,
+    "id": "w114"
+  },
+  {
+    "text": "Internet.",
+    "start": 41.41,
+    "end": 42.08,
+    "id": "w115"
+  },
+  {
+    "text": "Et",
+    "start": 42.09,
+    "end": 42.21,
+    "id": "w116"
+  },
+  {
+    "text": "en",
+    "start": 42.21,
+    "end": 42.33,
+    "id": "w117"
+  },
+  {
+    "text": "France,",
+    "start": 42.33,
+    "end": 42.86,
+    "id": "w118"
+  },
+  {
+    "text": "je",
+    "start": 42.86,
+    "end": 42.99,
+    "id": "w119"
+  },
+  {
+    "text": "n'ai",
+    "start": 42.99,
+    "end": 43.24,
+    "id": "w120"
+  },
+  {
+    "text": "pas",
+    "start": 43.24,
+    "end": 43.43,
+    "id": "w121"
+  },
+  {
+    "text": "trouvé",
+    "start": 43.43,
+    "end": 43.81,
+    "id": "w122"
+  },
+  {
+    "text": "de",
+    "start": 43.85,
+    "end": 43.89,
+    "id": "w123"
+  },
+  {
+    "text": "bilan",
+    "start": 43.97,
+    "end": 44.27,
+    "id": "w124"
+  },
+  {
+    "text": "complet",
+    "start": 44.27,
+    "end": 44.7,
+    "id": "w125"
+  },
+  {
+    "text": "des",
+    "start": 44.75,
+    "end": 44.91,
+    "id": "w126"
+  },
+  {
+    "text": "ventes",
+    "start": 44.91,
+    "end": 45.3,
+    "id": "w127"
+  },
+  {
+    "text": "pour",
+    "start": 45.3,
+    "end": 45.56,
+    "id": "w128"
+  },
+  {
+    "text": "2026,",
+    "start": 45.56,
+    "end": 46.46,
+    "id": "w129"
+  },
+  {
+    "text": "on",
+    "start": 46.51,
+    "end": 46.58,
+    "id": "w130"
+  },
+  {
+    "text": "connait",
+    "start": 46.61,
+    "end": 47.09,
+    "id": "w131"
+  },
+  {
+    "text": "seulement",
+    "start": 47.09,
+    "end": 47.12,
+    "id": "w132"
+  },
+  {
+    "text": "des",
+    "start": 47.37,
+    "end": 47.54,
+    "id": "w133"
+  },
+  {
+    "text": "intentions.",
+    "start": 47.54,
+    "end": 48.29,
+    "id": "w134"
+  },
+  {
+    "text": "Selon",
+    "start": 48.37,
+    "end": 48.69,
+    "id": "w135"
+  },
+  {
+    "text": "le",
+    "start": 48.69,
+    "end": 48.82,
+    "id": "w136"
+  },
+  {
+    "text": "Credoc,",
+    "start": 48.82,
+    "end": 49.29,
+    "id": "w137"
+  },
+  {
+    "text": "54%",
+    "start": 49.39,
+    "end": 49.81,
+    "id": "w138"
+  },
+  {
+    "text": "des",
+    "start": 49.81,
+    "end": 50.01,
+    "id": "w139"
+  },
+  {
+    "text": "Français",
+    "start": 50.01,
+    "end": 50.55,
+    "id": "w140"
+  },
+  {
+    "text": "pensaient",
+    "start": 50.55,
+    "end": 51.15,
+    "id": "w141"
+  },
+  {
+    "text": "en",
+    "start": 51.15,
+    "end": 51.28,
+    "id": "w142"
+  },
+  {
+    "text": "profiter",
+    "start": 51.28,
+    "end": 51.82,
+    "id": "w143"
+  },
+  {
+    "text": "contre",
+    "start": 51.82,
+    "end": 52.08,
+    "id": "w144"
+  },
+  {
+    "text": "44%",
+    "start": 52.52,
+    "end": 52.68,
+    "id": "w145"
+  },
+  {
+    "text": "en",
+    "start": 52.68,
+    "end": 52.81,
+    "id": "w146"
+  },
+  {
+    "text": "2023.",
+    "start": 52.81,
+    "end": 53.92,
+    "id": "w147"
+  },
+  {
+    "text": "Selon",
+    "start": 53.93,
+    "end": 54.3,
+    "id": "w148"
+  },
+  {
+    "text": "Bognal,",
+    "start": 54.3,
+    "end": 54.85,
+    "id": "w149"
+  },
+  {
+    "text": "le",
+    "start": 54.95,
+    "end": 55.05,
+    "id": "w150"
+  },
+  {
+    "text": "budget",
+    "start": 55.05,
+    "end": 55.51,
+    "id": "w151"
+  },
+  {
+    "text": "moyen",
+    "start": 55.51,
+    "end": 55.9,
+    "id": "w152"
+  },
+  {
+    "text": "envisagé",
+    "start": 55.9,
+    "end": 56.5,
+    "id": "w153"
+  },
+  {
+    "text": "serait",
+    "start": 56.5,
+    "end": 56.96,
+    "id": "w154"
+  },
+  {
+    "text": "de",
+    "start": 56.96,
+    "end": 57.11,
+    "id": "w155"
+  },
+  {
+    "text": "341",
+    "start": 57.11,
+    "end": 57.64,
+    "id": "w156"
+  },
+  {
+    "text": "euros,",
+    "start": 58.08,
+    "end": 58.3,
+    "id": "w157"
+  },
+  {
+    "text": "soit",
+    "start": 58.35,
+    "end": 58.65,
+    "id": "w158"
+  },
+  {
+    "text": "47",
+    "start": 58.65,
+    "end": 58.93,
+    "id": "w159"
+  },
+  {
+    "text": "euros",
+    "start": 59.1,
+    "end": 59.49,
+    "id": "w160"
+  },
+  {
+    "text": "de",
+    "start": 59.59,
+    "end": 59.65,
+    "id": "w161"
+  },
+  {
+    "text": "moins",
+    "start": 60.04,
+    "end": 60.16,
+    "id": "w162"
+  },
+  {
+    "text": "qu'en",
+    "start": 60.17,
+    "end": 60.39,
+    "id": "w163"
+  },
+  {
+    "text": "2024.",
+    "start": 60.39,
+    "end": 61.09,
+    "id": "w164"
+  },
+  {
+    "text": "Attention,",
+    "start": 61.17,
+    "end": 61.83,
+    "id": "w165"
+  },
+  {
+    "text": "dépenser",
+    "start": 61.83,
+    "end": 62.31,
+    "id": "w166"
+  },
+  {
+    "text": "plus",
+    "start": 62.31,
+    "end": 62.54,
+    "id": "w167"
+  },
+  {
+    "text": "ne",
+    "start": 62.54,
+    "end": 62.67,
+    "id": "w168"
+  },
+  {
+    "text": "veut",
+    "start": 62.67,
+    "end": 62.91,
+    "id": "w169"
+  },
+  {
+    "text": "pas",
+    "start": 62.94,
+    "end": 63.09,
+    "id": "w170"
+  },
+  {
+    "text": "dire",
+    "start": 63.09,
+    "end": 63.2,
+    "id": "w171"
+  },
+  {
+    "text": "acheter",
+    "start": 63.34,
+    "end": 63.75,
+    "id": "w172"
+  },
+  {
+    "text": "plus",
+    "start": 63.75,
+    "end": 63.99,
+    "id": "w173"
+  },
+  {
+    "text": "de",
+    "start": 63.99,
+    "end": 64.11,
+    "id": "w174"
+  },
+  {
+    "text": "produits,",
+    "start": 64.11,
+    "end": 64.72,
+    "id": "w175"
+  },
+  {
+    "text": "notamment",
+    "start": 64.72,
+    "end": 64.88,
+    "id": "w176"
+  },
+  {
+    "text": "quand",
+    "start": 65.32,
+    "end": 65.67,
+    "id": "w177"
+  },
+  {
+    "text": "les",
+    "start": 65.69,
+    "end": 65.83,
+    "id": "w178"
+  },
+  {
+    "text": "prix",
+    "start": 65.83,
+    "end": 66.03,
+    "id": "w179"
+  },
+  {
+    "text": "augmentent.",
+    "start": 66.03,
+    "end": 66.61,
+    "id": "w180"
+  },
+  {
+    "text": "Retenez,",
+    "start": 66.69,
+    "end": 67.14,
+    "id": "w181"
+  },
+  {
+    "text": "c'est",
+    "start": 67.23,
+    "end": 67.45,
+    "id": "w182"
+  },
+  {
+    "text": "un",
+    "start": 67.45,
+    "end": 67.56,
+    "id": "w183"
+  },
+  {
+    "text": "record",
+    "start": 67.56,
+    "end": 67.9,
+    "id": "w184"
+  },
+  {
+    "text": "en",
+    "start": 67.9,
+    "end": 67.96,
+    "id": "w185"
+  },
+  {
+    "text": "ligne",
+    "start": 68.01,
+    "end": 68.29,
+    "id": "w186"
+  },
+  {
+    "text": "aux",
+    "start": 68.29,
+    "end": 68.46,
+    "id": "w187"
+  },
+  {
+    "text": "Etats-Unis,",
+    "start": 68.46,
+    "end": 69.12,
+    "id": "w188"
+  },
+  {
+    "text": "mais",
+    "start": 69.12,
+    "end": 69.3,
+    "id": "w189"
+  },
+  {
+    "text": "les",
+    "start": 69.38,
+    "end": 69.51,
+    "id": "w190"
+  },
+  {
+    "text": "dépenses",
+    "start": 69.51,
+    "end": 69.96,
+    "id": "w191"
+  },
+  {
+    "text": "réelles",
+    "start": 69.96,
+    "end": 70.35,
+    "id": "w192"
+  },
+  {
+    "text": "des",
+    "start": 70.35,
+    "end": 70.4,
+    "id": "w193"
+  },
+  {
+    "text": "Français",
+    "start": 70.84,
+    "end": 71.06,
+    "id": "w194"
+  },
+  {
+    "text": "ne",
+    "start": 71.11,
+    "end": 71.18,
+    "id": "w195"
+  },
+  {
+    "text": "sont",
+    "start": 71.21,
+    "end": 71.38,
+    "id": "w196"
+  },
+  {
+    "text": "pas",
+    "start": 71.38,
+    "end": 71.51,
+    "id": "w197"
+  },
+  {
+    "text": "encore",
+    "start": 71.51,
+    "end": 71.66,
+    "id": "w198"
+  },
+  {
+    "text": "connues.",
+    "start": 71.79,
+    "end": 72.28,
+    "id": "w199"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 72.29,
+    "end": 72.67,
+    "id": "w200"
+  },
+  {
+    "text": "en",
+    "start": 72.67,
+    "end": 72.74,
+    "id": "w201"
+  },
+  {
+    "text": "commentaire,",
+    "start": 72.9,
+    "end": 73.35,
+    "id": "w202"
+  },
+  {
+    "text": "avez-vous",
+    "start": 73.35,
+    "end": 73.75,
+    "id": "w203"
+  },
+  {
+    "text": "acheté",
+    "start": 73.75,
+    "end": 74.01,
+    "id": "w204"
+  },
+  {
+    "text": "pendant",
+    "start": 74.01,
+    "end": 74.33,
+    "id": "w205"
+  },
+  {
+    "text": "le",
+    "start": 74.33,
+    "end": 74.46,
+    "id": "w206"
+  },
+  {
+    "text": "Black",
+    "start": 74.46,
+    "end": 74.65,
+    "id": "w207"
+  },
+  {
+    "text": "Friday",
+    "start": 74.65,
+    "end": 74.9,
+    "id": "w208"
+  },
+  {
+    "text": "cette",
+    "start": 74.98,
+    "end": 75.15,
+    "id": "w209"
+  },
+  {
+    "text": "année?",
+    "start": 75.15,
+    "end": 75.6,
+    "id": "w210"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 75.6,
+    "end": 76.66,
+    "id": "w211"
+  },
+  {
+    "text": "à",
+    "start": 76.69,
+    "end": 76.72,
+    "id": "w212"
+  },
+  {
+    "text": "Descript",
+    "start": 76.72,
+    "end": 77.1,
+    "id": "w213"
+  },
+  {
+    "text": "Business",
+    "start": 77.1,
+    "end": 77.48,
+    "id": "w214"
+  },
+  {
+    "text": "pour",
+    "start": 77.48,
+    "end": 77.61,
+    "id": "w215"
+  },
+  {
+    "text": "comprendre",
+    "start": 77.71,
+    "end": 78.15,
+    "id": "w216"
+  },
+  {
+    "text": "l'économie",
+    "start": 78.15,
+    "end": 78.6,
+    "id": "w217"
+  },
+  {
+    "text": "en",
+    "start": 78.6,
+    "end": 78.69,
+    "id": "w218"
+  },
+  {
+    "text": "quelques",
+    "start": 78.69,
+    "end": 79.07,
+    "id": "w219"
+  },
+  {
+    "text": "minutes.",
+    "start": 79.07,
+    "end": 79.64,
+    "id": "w220"
+  }
+]
