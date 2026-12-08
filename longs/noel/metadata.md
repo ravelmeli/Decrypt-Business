@@ -26,8 +26,6 @@ Chapitres :
 6:24 Quatre réflexes
 6:51 Conclusion
 
-(Horodatages indicatifs, .)
-
 Sources et limites :
 - Baromètre Cofidis / CSA Research (octobre 2026, publié le 4 novembre, 1 009 personnes) : budget moyen 581 euros, médiane 400 euros, cadeaux 340 euros, 7 cadeaux en moyenne. Échantillon par quotas, moyenne tirée par les gros budgets.
 - Circana (cumul au 8 novembre 2026), relayé par Economie Matin : marché du jouet +11 %, 5 milliards d'euros « pourrait être franchi », 43 % des ventes sur novembre et décembre. Projection, non un résultat final.
