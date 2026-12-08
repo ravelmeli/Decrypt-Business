@@ -15,18 +15,18 @@ Dans cette vidéo, on suit l'argent de Noël : le budget (moyenne ou médiane ?)
 Dites-moi en commentaire : quel poste de Noël vous coûte le plus cher cette année, les cadeaux, le repas ou la livraison ?
 
 Chapitres :
-00:00 Plus d'argent, moins de cadeaux
-00:30 Le budget : moyenne ou médiane ?
-01:25 Les cadeaux et le marché du jouet
-03:00 Qui touche quoi sur un jouet ?
-04:00 Le réveillon : les prix du panier
-05:25 La livraison : la ruée des colis
-06:25 Le sapin
-06:55 Qui gagne vraiment ?
-07:40 Quatre réflexes
-08:35 Conclusion
+0:00 Plus d'argent, moins de cadeaux
+0:26 Le budget : moyenne ou médiane ?
+1:11 Les cadeaux et le marché du jouet
+2:47 Qui touche quoi sur un jouet ?
+3:36 Le réveillon : les prix du panier
+4:45 La livraison : la ruée des colis
+5:29 Le sapin
+5:54 Qui gagne vraiment ?
+6:24 Quatre réflexes
+6:51 Conclusion
 
-(Horodatages indicatifs, à recaler sur la voix.)
+(Horodatages indicatifs, .)
 
 Sources et limites :
 - Baromètre Cofidis / CSA Research (octobre 2026, publié le 4 novembre, 1 009 personnes) : budget moyen 581 euros, médiane 400 euros, cadeaux 340 euros, 7 cadeaux en moyenne. Échantillon par quotas, moyenne tirée par les gros budgets.
