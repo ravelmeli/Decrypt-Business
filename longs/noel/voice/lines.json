@@ -1,0 +1,476 @@
+[
+ {
+  "i": 0,
+  "text": "Cette année, les Français prévoient de dépenser en moyenne cinq cent quatre-vingt-un euros pour Noël, quatre-vingt-dix euros de plus que l'an dernier.",
+  "start": 0.0,
+  "end": 7.17
+ },
+ {
+  "i": 1,
+  "text": "Pourtant, ils pensent offrir sept cadeaux en moyenne, contre neuf en 2025.",
+  "start": 7.27,
+  "end": 11.19
+ },
+ {
+  "i": 2,
+  "text": "Plus d'argent, moins de cadeaux : où passe la différence ?",
+  "start": 11.29,
+  "end": 14.25
+ },
+ {
+  "i": 3,
+  "text": "Dans cette vidéo, on suit l'argent de Noël, du jouet au réveillon, en passant par le colis et le sapin, pour comprendre qui encaisse quoi.",
+  "start": 14.35,
+  "end": 21.51
+ },
+ {
+  "i": 4,
+  "text": "Et à la fin, je vous donne quatre réflexes pour que votre budget ne parte pas là où vous ne l'aviez pas prévu.",
+  "start": 21.61,
+  "end": 26.37
+ },
+ {
+  "i": 5,
+  "text": "Commençons par le chiffre qui fait les titres : cinq cent quatre-vingt-un euros.",
+  "start": 26.47,
+  "end": 29.95
+ },
+ {
+  "i": 6,
+  "text": "Il vient du dixième baromètre Cofidis, réalisé par CSA Research auprès d'environ mille personnes, interrogées début octobre.",
+  "start": 30.05,
+  "end": 36.06
+ },
+ {
+  "i": 7,
+  "text": "Mais ce chiffre est une moyenne, et une moyenne cache beaucoup de choses.",
+  "start": 36.16,
+  "end": 39.63
+ },
+ {
+  "i": 8,
+  "text": "Le même baromètre donne aussi une médiane : quatre cents euros.",
+  "start": 39.73,
+  "end": 43.21
+ },
+ {
+  "i": 9,
+  "text": "La médiane, c'est le budget qui coupe les Français en deux : la moitié dépense moins, la moitié dépense plus.",
+  "start": 43.31,
+  "end": 48.07
+ },
+ {
+  "i": 10,
+  "text": "Quelques gros budgets tirent donc la moyenne vers le haut.",
+  "start": 48.17,
+  "end": 50.69
+ },
+ {
+  "i": 11,
+  "text": "Autre nuance importante : l'an dernier, la moyenne était de quatre cent quatre-vingt-onze euros, son niveau le plus bas depuis 2017.",
+  "start": 50.79,
+  "end": 56.63
+ },
+ {
+  "i": 12,
+  "text": "Cette hausse est donc en partie un rebond, après des années où le budget avait reculé.",
+  "start": 56.73,
+  "end": 61.425
+ },
+ {
+  "i": 13,
+  "text": "Et le moral n'est pas au beau fixe : selon la même étude, soixante-trois pour cent des sondés disent que Noël pèse lourd sur leur budget.",
+  "start": 61.575,
+  "end": 66.5
+ },
+ {
+  "i": 14,
+  "text": "Un tiers prévoit même de dépenser moins qu'en 2025.",
+  "start": 67.13,
+  "end": 70.885
+ },
+ {
+  "i": 15,
+  "text": "Voilà pour le budget. Voyons maintenant où il va, en commençant par les cadeaux.",
+  "start": 71.44,
+  "end": 74.86
+ },
+ {
+  "i": 16,
+  "text": "Selon le baromètre, le budget cadeaux monte à trois cent quarante euros, contre deux cent quatre-vingt-dix-sept l'an dernier.",
+  "start": 75.22,
+  "end": 78.265
+ },
+ {
+  "i": 17,
+  "text": "Avec sept cadeaux au lieu de neuf, un petit calcul, qui est le mien et reste approximatif, donne environ quarante-neuf euros par cadeau, contre trente-trois euros l'an dernier.",
+  "start": 78.8,
+  "end": 87.36
+ },
+ {
+  "i": 18,
+  "text": "Autrement dit, les Français offrent moins, mais plus cher : trente pour cent d'entre eux disent préférer donner moins, mais mieux.",
+  "start": 87.46,
+  "end": 96.33
+ },
+ {
+  "i": 19,
+  "text": "Du côté des jouets, les chiffres du cabinet Circana, présentés par les fédérations du secteur et relayés par la presse, vont dans le même sens.",
+  "start": 96.43,
+  "end": 103.89
+ },
+ {
+  "i": 20,
+  "text": "Au huit novembre, le marché français du jeu et du jouet était en hausse d'environ onze pour cent depuis le début de l'année.",
+  "start": 103.99,
+  "end": 109.44
+ },
+ {
+  "i": 21,
+  "text": "Et il pourrait dépasser cinq milliards d'euros de chiffre d'affaires cette année, une première, d'après Circana.",
+  "start": 109.93,
+  "end": 115.365
+ },
+ {
+  "i": 22,
+  "text": "Attention : c'est une projection, pas un résultat final.",
+  "start": 116.45,
+  "end": 119.43
+ },
+ {
+  "i": 23,
+  "text": "Une chose frappe dans ces données : le calendrier.",
+  "start": 119.53,
+  "end": 122.44
+ },
+ {
+  "i": 24,
+  "text": "Novembre et décembre représentent à eux seuls quarante-trois pour cent des ventes annuelles de jouets.",
+  "start": 122.98,
+  "end": 127.14
+ },
+ {
+  "i": 25,
+  "text": "Presque la moitié d'une année de ventes se joue donc en huit semaines.",
+  "start": 127.635,
+  "end": 130.99
+ },
+ {
+  "i": 26,
+  "text": "C'est pour cela que les enseignes préparent Noël dès l'été, et que les promotions arrivent dès novembre.",
+  "start": 131.605,
+  "end": 135.97
+ },
+ {
+  "i": 27,
+  "text": "Qu'est-ce qui se vend ? Les produits sous licence, comme les personnages de films, de jeux ou de séries, pèsent désormais un tiers du chiffre d'affaires du secteur, avec une hausse d'environ vingt-cinq pour cent.",
+  "start": 136.07,
+  "end": 145.84
+ },
+ {
+  "i": 28,
+  "text": "Les cartes à collectionner ont bondi de cinquante-neuf pour cent en un an.",
+  "start": 146.9,
+  "end": 150.77
+ },
+ {
+  "i": 29,
+  "text": "Et plus d'un tiers des ventes en valeur concerne des acheteurs de douze ans et plus : le jouet n'est plus réservé aux enfants.",
+  "start": 150.87,
+  "end": 157.07
+ },
+ {
+  "i": 30,
+  "text": "Les ventes ont lieu surtout dans les magasins spécialisés, qui détiennent environ quarante-huit pour cent du marché, devant les grandes surfaces.",
+  "start": 157.17,
+  "end": 163.17
+ },
+ {
+  "i": 31,
+  "text": "Les spécialistes progressent de douze pour cent, les grandes surfaces de neuf pour cent.",
+  "start": 163.27,
+  "end": 167.335
+ },
+ {
+  "i": 32,
+  "text": "Reste la question qui fâche : sur un jouet à quarante euros, qui touche quoi ?",
+  "start": 167.435,
+  "end": 172.25
+ },
+ {
+  "i": 33,
+  "text": "Soyons clairs : je n'ai trouvé aucune décomposition fiable et publiée du prix d'un jouet.",
+  "start": 172.35,
+  "end": 176.74
+ },
+ {
+  "i": 34,
+  "text": "Ce qu'on peut décrire, c'est la mécanique, d'après les définitions de l'Institut national de la consommation.",
+  "start": 176.84,
+  "end": 181.87
+ },
+ {
+  "i": 35,
+  "text": "Le fabricant vend son jouet au distributeur à un prix d'achat hors taxes.",
+  "start": 181.97,
+  "end": 185.36
+ },
+ {
+  "i": 36,
+  "text": "Le distributeur ajoute ses frais, comme le personnel, le magasin et le transport, puis sa marge.",
+  "start": 186.225,
+  "end": 191.415
+ },
+ {
+  "i": 37,
+  "text": "Et la TVA s'applique en dernier, au taux de vingt pour cent pour un jouet.",
+  "start": 191.85,
+  "end": 196.3
+ },
+ {
+  "i": 38,
+  "text": "Un exemple purement arithmétique : sur quarante euros affichés, environ six euros soixante-sept partent donc en TVA.",
+  "start": 196.4,
+  "end": 203.07
+ },
+ {
+  "i": 39,
+  "text": "Les trente-trois euros restants se répartissent entre le fabricant, la licence éventuelle, la logistique et le magasin.",
+  "start": 203.17,
+  "end": 209.17
+ },
+ {
+  "i": 40,
+  "text": "La répartition exacte varie selon les produits et les contrats, et ces contrats ne sont pas publics.",
+  "start": 209.27,
+  "end": 215.29
+ },
+ {
+  "i": 41,
+  "text": "Passons au réveillon. Ici, une source solide : l'observatoire de Que Choisir, publié le quatre décembre.",
+  "start": 215.855,
+  "end": 220.835
+ },
+ {
+  "i": 42,
+  "text": "Ses relevés de prix portent sur environ cinq mille cinq cents drives de grandes surfaces, de décembre 2025 à décembre 2026.",
+  "start": 220.935,
+  "end": 227.57
+ },
+ {
+  "i": 43,
+  "text": "Résultat : le panier de produits du réveillon coûte trois virgule quatre pour cent de plus en un an.",
+  "start": 227.67,
+  "end": 232.47
+ },
+ {
+  "i": 44,
+  "text": "Mais cette moyenne cache de grands écarts.",
+  "start": 232.57,
+  "end": 234.465
+ },
+ {
+  "i": 45,
+  "text": "Les fruits montent d'environ dix-neuf pour cent, les légumes de neuf, les poissons de huit, les viandes de six.",
+  "start": 234.895,
+  "end": 240.61
+ },
+ {
+  "i": 46,
+  "text": "À l'inverse, le foie gras, les saumons fumés et les escargots baissent d'environ un pour cent.",
+  "start": 241.23,
+  "end": 245.095
+ },
+ {
+  "i": 47,
+  "text": "Les chocolats et les fromages ne bougent que d'un pour cent, la bûche de deux pour cent, et le champagne d'un pour cent.",
+  "start": 245.715,
+  "end": 250.295
+ },
+ {
+  "i": 48,
+  "text": "Pourquoi ces hausses ? Que Choisir évoque des coûts de production plus élevés, liés au conflit au Moyen-Orient, et les effets de la canicule de l'été dernier.",
+  "start": 251.195,
+  "end": 259.17
+ },
+ {
+  "i": 49,
+  "text": "Un point pratique intéressant : dans les dix semaines avant les fêtes, les prix bougent d'environ un pour cent autour de leur moyenne.",
+  "start": 259.27,
+  "end": 265.27
+ },
+ {
+  "i": 50,
+  "text": "Attendre le dernier moment ne change donc pas grand-chose, sauf peut-être sur certains produits frais en fin de saison.",
+  "start": 265.37,
+  "end": 271.075
+ },
+ {
+  "i": 51,
+  "text": "Attention aussi aux budgets annoncés pour le repas, qui varient beaucoup selon les études.",
+  "start": 271.175,
+  "end": 275.475
+ },
+ {
+  "i": 52,
+  "text": "Cofidis parle d'environ cent trente-deux euros pour les repas, une autre étude de cent quatre-vingts euros pour le seul réveillon.",
+  "start": 275.575,
+  "end": 280.87
+ },
+ {
+  "i": 53,
+  "text": "Ce ne sont pas les mêmes périmètres : méfiez-vous des comparaisons d'une étude à l'autre.",
+  "start": 280.97,
+  "end": 284.57
+ },
+ {
+  "i": 54,
+  "text": "Troisième poste, souvent oublié : la livraison.",
+  "start": 284.67,
+  "end": 288.17
+ },
+ {
+  "i": 55,
+  "text": "Selon une dépêche de l'AFP du vingt-six novembre, La Poste s'attend à plus de cent quatre-vingt-quinze millions de colis en France en novembre et décembre, soit huit virgule trois pour cent de plus que l'an dernier.",
+  "start": 288.27,
+  "end": 299.43
+ },
+ {
+  "i": 56,
+  "text": "Ce sont des prévisions, pas encore des résultats.",
+  "start": 299.88,
+  "end": 301.47
+ },
+ {
+  "i": 57,
+  "text": "Pour tenir, elle annonce trois mille cinq cents renforts saisonniers, cinq cents de plus que l'an dernier.",
+  "start": 301.57,
+  "end": 306.87
+ },
+ {
+  "i": 58,
+  "text": "La semaine qui suit le Black Friday est la plus chargée : environ dix-sept millions de colis pour Colissimo.",
+  "start": 306.97,
+  "end": 312.37
+ },
+ {
+  "i": 59,
+  "text": "Et les points relais et consignes devraient voir leurs volumes augmenter d'environ vingt-deux pour cent.",
+  "start": 312.47,
+  "end": 316.56
+ },
+ {
+  "i": 60,
+  "text": "Avec ses activités européennes, le groupe table sur plus de cinq cents millions de colis sur ces deux mois.",
+  "start": 317.64,
+  "end": 323.07
+ },
+ {
+  "i": 61,
+  "text": "Derrière chaque cadeau commandé en ligne, il y a donc une chaîne logistique qui se prépare des mois à l'avance.",
+  "start": 323.17,
+  "end": 328.76
+ },
+ {
+  "i": 62,
+  "text": "Dernier symbole de Noël : le sapin.",
+  "start": 328.86,
+  "end": 331.57
+ },
+ {
+  "i": 63,
+  "text": "D'après des articles de presse reprenant une étude Kantar pour FranceAgriMer, environ quatre millions et demi de sapins naturels auraient été achetés en 2025.",
+  "start": 331.67,
+  "end": 340.27
+ },
+ {
+  "i": 64,
+  "text": "Le Nordmann domine, à environ trente-cinq euros en moyenne, et près de quatre-vingts pour cent des sapins naturels vendus seraient cultivés en France, selon la filière.",
+  "start": 340.37,
+  "end": 348.77
+ },
+ {
+  "i": 65,
+  "text": "Ces chiffres datent de l'an dernier : je n'ai pas trouvé de bilan 2026 publié.",
+  "start": 348.87,
+  "end": 353.58
+ },
+ {
+  "i": 66,
+  "text": "Alors, qui gagne vraiment de l'argent à Noël ?",
+  "start": 354.0,
+  "end": 356.27
+ },
+ {
+  "i": 67,
+  "text": "Les données permettent de dire une chose : l'activité se concentre sur quelques semaines, et elle profite à toute une chaîne, des fabricants de jouets aux transporteurs, en passant par les magasins.",
+  "start": 356.37,
+  "end": 365.77
+ },
+ {
+  "i": 68,
+  "text": "Elles ne permettent pas de dire qui garde quelle marge : je n'ai trouvé aucune donnée fiable et publiée sur ce point, et je préfère vous le dire plutôt que d'inventer un chiffre.",
+  "start": 365.87,
+  "end": 374.365
+ },
+ {
+  "i": 69,
+  "text": "Ce qu'on voit côté consommateurs, c'est un arbitrage : moins de cadeaux, plus chers, des économies sur la décoration et les tenues, et un budget alimentaire sous tension.",
+  "start": 374.6,
+  "end": 383.58
+ },
+ {
+  "i": 70,
+  "text": "Alors, comment garder la main ? Quatre réflexes.",
+  "start": 383.95,
+  "end": 386.84
+ },
+ {
+  "i": 71,
+  "text": "Un : fixez un budget total par poste, cadeaux, repas, transport, avant de commencer à acheter.",
+  "start": 387.075,
+  "end": 392.705
+ },
+ {
+  "i": 72,
+  "text": "Deux : comparez le prix par personne, pas seulement le prix total, surtout pour le repas.",
+  "start": 393.035,
+  "end": 397.715
+ },
+ {
+  "i": 73,
+  "text": "Trois : sur le repas, privilégiez les produits dont le prix baisse ou reste stable, comme le foie gras ou le chocolat, et surveillez les fruits, les légumes et le poisson.",
+  "start": 398.045,
+  "end": 406.12
+ },
+ {
+  "i": 74,
+  "text": "Quatre : anticipez les colis, car le pic de livraison arrive juste avant Noël.",
+  "start": 406.57,
+  "end": 411.27
+ },
+ {
+  "i": 75,
+  "text": "En résumé : Noël coûte plus cher en moyenne, mais cette moyenne cache de grandes différences, et personne ne publie la marge de chaque maillon.",
+  "start": 411.37,
+  "end": 418.47
+ },
+ {
+  "i": 76,
+  "text": "Et vous, quel poste de Noël vous coûte le plus cher cette année : les cadeaux, le repas ou la livraison ?",
+  "start": 418.57,
+  "end": 422.98
+ },
+ {
+  "i": 77,
+  "text": "Dites-le-moi en commentaire.",
+  "start": 423.36,
+  "end": 424.625
+ },
+ {
+  "i": 78,
+  "text": "Abonnez-vous à Decrypt Business pour comprendre l'économie en quelques minutes.",
+  "start": 424.725,
+  "end": 428.63
+ }
+]
