@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "77cb779c-a515-48be-b0a5-55c2b4897008",
-  "currentRevision": "ec59bb48-691d-43f7-9f05-ea0d1de8aa72",
+  "currentRevision": "49992bee-7bba-4126-857f-24aa6fc5d731",
   "pendingChanges": false,
   "files": {
     "CLAUDE.md": {
@@ -717,8 +717,8 @@
       "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/ad/ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17"
     },
     "index.html": {
-      "hash": "9b17838bc44ac679bd5da6a67b16c7823d0b5de2ed719aec96e3ae4b8f476c59",
-      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/9b/9b17838bc44ac679bd5da6a67b16c7823d0b5de2ed719aec96e3ae4b8f476c59"
+      "hash": "e991219580e0907b016124c35ec523cd119deb1194dad0db990241811eacf0ec",
+      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/e9/e991219580e0907b016124c35ec523cd119deb1194dad0db990241811eacf0ec"
     },
     "meta.json": {
       "hash": "b5f5a1e65f7e3aeee40a06f20ed391efcb20090a56d6afd572c9c57bdcd141f3",
@@ -767,6 +767,10 @@
     "assets/three/three.core.js": {
       "hash": "03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631",
       "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/03/03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
+    },
+    "assets/mix_chunk.wav": {
+      "hash": "f8f09cf50752b2ab5da4606e494271c24967bfadd53c43a5c91d7e5e01a77466",
+      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/f8/f8f09cf50752b2ab5da4606e494271c24967bfadd53c43a5c91d7e5e01a77466"
     }
   },
   "revisions": {
@@ -817,6 +821,25 @@
         "world.js": {
           "before": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/70/7058d004ec128af8105e60a5bed811520ed6824c790decc9752cf292e064f5ad",
           "after": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/ae/ae808b9acac195c2ac0baa6e6482baef674f7267ef9b11ff6b911a1784d8ca8a"
+        }
+      }
+    },
+    "49992bee-7bba-4126-857f-24aa6fc5d731": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796831031067,
+      "endedAt": 1796831031088,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": null,
+          "after": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/f8/f8f09cf50752b2ab5da4606e494271c24967bfadd53c43a5c91d7e5e01a77466"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/9b/9b17838bc44ac679bd5da6a67b16c7823d0b5de2ed719aec96e3ae4b8f476c59",
+          "after": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/e9/e991219580e0907b016124c35ec523cd119deb1194dad0db990241811eacf0ec"
         }
       }
     }
