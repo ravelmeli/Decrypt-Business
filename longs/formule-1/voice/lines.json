@@ -1,0 +1,782 @@
+[
+ {
+  "i": 0,
+  "text": "Une écurie de Formule 1 a le droit de dépenser deux cent quinze millions de dollars par an pour fabriquer ses voitures.",
+  "start": 1.17,
+  "end": 6.25
+ },
+ {
+  "i": 1,
+  "text": "Selon le magazine Forbes, la valeur de Ferrari atteint neuf milliards et demi de dollars.",
+  "start": 7.2,
+  "end": 11.59
+ },
+ {
+  "i": 2,
+  "text": "Pourtant, sur huit écuries qui publient leurs comptes, quatre ont perdu de l'argent en deux mille vingt-cinq.",
+  "start": 12.21,
+  "end": 16.525
+ },
+ {
+  "i": 3,
+  "text": "Alors comment une activité qui perd de l'argent peut-elle valoir autant ?",
+  "start": 17.36,
+  "end": 20.53
+ },
+ {
+  "i": 4,
+  "text": "Dans cette vidéo, on suit l'argent d'une écurie de Formule 1, des droits télé aux salaires, pour comprendre qui gagne vraiment.",
+  "start": 21.5,
+  "end": 29.275
+ },
+ {
+  "i": 5,
+  "text": "Et à la fin, je vous dis ce que ce modèle révèle sur la valeur d'une entreprise.",
+  "start": 29.52,
+  "end": 31.97
+ },
+ {
+  "i": 6,
+  "text": "Commençons par la source de tout l'argent : la Formule 1 elle-même.",
+  "start": 32.595,
+  "end": 38.82
+ },
+ {
+  "i": 7,
+  "text": "La discipline appartient à Liberty Media, qui publie ses résultats.",
+  "start": 39.625,
+  "end": 42.345
+ },
+ {
+  "i": 8,
+  "text": "En deux mille vingt-cinq, elle a encaissé un record : trois milliards huit cent soixante-dix millions de dollars, en hausse de quatorze pour cent.",
+  "start": 43.195,
+  "end": 49.885
+ },
+ {
+  "i": 9,
+  "text": "Ce chiffre se répartit en quatre grandes lignes.",
+  "start": 50.77,
+  "end": 53.05
+ },
+ {
+  "i": 10,
+  "text": "Les droits de diffusion télé : un milliard deux cent dix millions de dollars.",
+  "start": 53.15,
+  "end": 57.0
+ },
+ {
+  "i": 11,
+  "text": "Les frais payés par les circuits pour accueillir un Grand Prix : un milliard trente millions.",
+  "start": 57.1,
+  "end": 61.59
+ },
+ {
+  "i": 12,
+  "text": "Le sponsoring de la Formule 1 elle-même : huit cent quarante millions, contre six cent trente-quatre millions un an plus tôt.",
+  "start": 61.69,
+  "end": 68.81
+ },
+ {
+  "i": 13,
+  "text": "Et le reste, comme l'hospitalité, le fret ou les licences : sept cent quatre-vingt-six millions.",
+  "start": 69.005,
+  "end": 72.825
+ },
+ {
+  "i": 14,
+  "text": "Les droits télé et les frais des circuits, à eux deux, pèsent donc plus de la moitié du total, un calcul de la chaîne.",
+  "start": 73.82,
+  "end": 78.99
+ },
+ {
+  "i": 15,
+  "text": "Le sponsoring, lui, progresse très vite : environ trente-deux pour cent en un an, toujours selon nos calculs.",
+  "start": 79.09,
+  "end": 84.57
+ },
+ {
+  "i": 16,
+  "text": "Du côté des coûts, les dépenses liées à la compétition atteignent deux milliards cinq cent quatre-vingt-un millions de dollars.",
+  "start": 85.76,
+  "end": 90.125
+ },
+ {
+  "i": 17,
+  "text": "Au bout du compte, il reste six cent trente-deux millions de dollars de résultat d'exploitation.",
+  "start": 91.18,
+  "end": 94.945
+ },
+ {
+  "i": 18,
+  "text": "Retenez ce chiffre : c'est le bénéfice de celui qui organise le spectacle.",
+  "start": 95.685,
+  "end": 99.105
+ },
+ {
+  "i": 19,
+  "text": "Et une partie de cet argent repart vers les dix écuries.",
+  "start": 99.85,
+  "end": 101.925
+ },
+ {
+  "i": 20,
+  "text": "Selon Liberty Media, un milliard quatre cents millions de dollars leur ont été versés en deux mille vingt-cinq.",
+  "start": 102.405,
+  "end": 106.44
+ },
+ {
+  "i": 21,
+  "text": "Un point de vigilance : un article parle de quarante-cinq pour cent du chiffre d'affaires, alors que le calcul donne plutôt un tiers.",
+  "start": 107.305,
+  "end": 112.89
+ },
+ {
+  "i": 22,
+  "text": "Les bonus expliquent peut-être l'écart, mais personne ne le détaille publiquement.",
+  "start": 113.755,
+  "end": 117.06
+ },
+ {
+  "i": 23,
+  "text": "Le montant total est donc fiable, mais la façon dont il est partagé reste en partie secrète.",
+  "start": 117.16,
+  "end": 120.905
+ },
+ {
+  "i": 24,
+  "text": "Passons au partage, qui est le cœur du système.",
+  "start": 121.84,
+  "end": 127.68
+ },
+ {
+  "i": 25,
+  "text": "Le contrat qui lie les écuries à la Formule 1 s'appelle l'accord Concorde, et ses termes exacts sont confidentiels.",
+  "start": 128.34,
+  "end": 132.945
+ },
+ {
+  "i": 26,
+  "text": "On sait quand même comment il fonctionne dans les grandes lignes, grâce aux calculs de la presse spécialisée.",
+  "start": 133.615,
+  "end": 136.765
+ },
+ {
+  "i": 27,
+  "text": "Première couche : des paiements spéciaux, dont un paiement de base à Ferrari, de l'ordre de cinq pour cent selon la presse.",
+  "start": 137.54,
+  "end": 142.77
+ },
+ {
+  "i": 28,
+  "text": "Deuxième couche : des primes qui récompensent les résultats sur les dix dernières saisons.",
+  "start": 143.44,
+  "end": 146.6
+ },
+ {
+  "i": 29,
+  "text": "Troisième couche : une cagnotte de base d'environ un milliard cinquante millions de dollars.",
+  "start": 147.2,
+  "end": 150.995
+ },
+ {
+  "i": 30,
+  "text": "Elle est répartie selon le classement au championnat de l'année précédente.",
+  "start": 151.54,
+  "end": 154.05
+ },
+ {
+  "i": 31,
+  "text": "En deux mille vingt-cinq, McLaren, championne en titre du classement des constructeurs, en a reçu environ quatorze pour cent.",
+  "start": 154.71,
+  "end": 159.19
+ },
+ {
+  "i": 32,
+  "text": "La dixième, Sauber, a reçu soixante-trois millions de dollars.",
+  "start": 159.86,
+  "end": 162.695
+ },
+ {
+  "i": 33,
+  "text": "Voici ce que donne le total par écurie, selon les calculs du site PlanetF1, donc des estimations et non des chiffres officiels.",
+  "start": 162.795,
+  "end": 168.7
+ },
+ {
+  "i": 34,
+  "text": "Ferrari en tête, avec deux cent soixante-dix-sept millions sept cent mille dollars.",
+  "start": 169.545,
+  "end": 174.085
+ },
+ {
+  "i": 35,
+  "text": "Mercedes : deux cent trente et un millions.",
+  "start": 174.295,
+  "end": 175.205
+ },
+ {
+  "i": 36,
+  "text": "Red Bull : deux cent trois millions.",
+  "start": 175.715,
+  "end": 176.925
+ },
+ {
+  "i": 37,
+  "text": "McLaren : cent soixante-six millions.",
+  "start": 177.485,
+  "end": 180.12
+ },
+ {
+  "i": 38,
+  "text": "Tout en bas, Williams touche soixante-dix-sept millions, et Sauber soixante-trois.",
+  "start": 180.34,
+  "end": 183.33
+ },
+ {
+  "i": 39,
+  "text": "Entre la première et la dernière, l'écart est d'environ un à quatre virgule quatre.",
+  "start": 183.935,
+  "end": 188.07
+ },
+ {
+  "i": 40,
+  "text": "C'est un calcul de la chaîne, mais il montre que l'argent va d'abord à celles qui gagnent depuis longtemps.",
+  "start": 188.53,
+  "end": 192.775
+ },
+ {
+  "i": 41,
+  "text": "McLaren a gagné les deux titres en deux mille vingt-cinq, et pourtant elle n'est que quatrième dans ce classement des gains.",
+  "start": 193.33,
+  "end": 198.94
+ },
+ {
+  "i": 42,
+  "text": "Car les primes se calculent sur le passé, pas sur la saison en cours.",
+  "start": 199.04,
+  "end": 201.73
+ },
+ {
+  "i": 43,
+  "text": "Autre information utile : Cadillac arrive en deux mille vingt-six comme onzième écurie.",
+  "start": 202.575,
+  "end": 206.425
+ },
+ {
+  "i": 44,
+  "text": "Un droit d'entrée de quatre cent cinquante millions de dollars a été fixé, soit quarante-cinq millions pour chacune des dix écuries déjà présentes.",
+  "start": 206.895,
+  "end": 212.86
+ },
+ {
+  "i": 45,
+  "text": "Et à partir de deux mille vingt-six, la cagnotte est divisée en onze et non plus en dix.",
+  "start": 213.425,
+  "end": 217.295
+ },
+ {
+  "i": 46,
+  "text": "La part de chacun baisse donc mécaniquement, et l'écurie qui rentre a payé pour entrer.",
+  "start": 217.73,
+  "end": 221.73
+ },
+ {
+  "i": 47,
+  "text": "Voyons maintenant ce que les écuries ont le droit de dépenser.",
+  "start": 222.55,
+  "end": 227.32
+ },
+ {
+  "i": 48,
+  "text": "Avant cela, aucune règle ne limitait ce que chaque équipe pouvait dépenser pour sa voiture.",
+  "start": 227.86,
+  "end": 232.07
+ },
+ {
+  "i": 49,
+  "text": "Le plafond budgétaire est arrivé en deux mille vingt et un, à cent quarante-cinq millions de dollars.",
+  "start": 232.17,
+  "end": 236.13
+ },
+ {
+  "i": 50,
+  "text": "Il est ensuite descendu à cent quarante millions, puis à cent trente-cinq millions, avec une indexation sur l'inflation.",
+  "start": 236.65,
+  "end": 241.61
+ },
+ {
+  "i": 51,
+  "text": "En deux mille vingt-six, il monte à deux cent quinze millions de dollars.",
+  "start": 242.395,
+  "end": 245.65
+ },
+ {
+  "i": 52,
+  "text": "Attention : ce n'est pas une vraie hausse du pouvoir de dépense.",
+  "start": 246.19,
+  "end": 248.71
+ },
+ {
+  "i": 53,
+  "text": "La Formule 1 explique que l'effet est à peu près neutre, car beaucoup de coûts qui étaient hors plafond y entrent maintenant.",
+  "start": 249.14,
+  "end": 253.825
+ },
+ {
+  "i": 54,
+  "text": "Par exemple, l'amortissement des investissements, que la règle précédente traitait à part, est désormais compté.",
+  "start": 254.315,
+  "end": 259.12
+ },
+ {
+  "i": 55,
+  "text": "Que contient ce plafond ?",
+  "start": 259.845,
+  "end": 260.84
+ },
+ {
+  "i": 56,
+  "text": "Tout ce qui améliore directement la performance de la voiture, comme la conception et la fabrication des pièces aérodynamiques.",
+  "start": 261.515,
+  "end": 266.855
+ },
+ {
+  "i": 57,
+  "text": "Mais d'autres dépenses restent en dehors.",
+  "start": 267.54,
+  "end": 269.47
+ },
+ {
+  "i": 58,
+  "text": "Les salaires des pilotes.",
+  "start": 269.57,
+  "end": 270.65
+ },
+ {
+  "i": 59,
+  "text": "Les salaires des trois personnes les mieux payées de l'équipe, souvent le directeur d'équipe et le directeur technique.",
+  "start": 271.34,
+  "end": 275.91
+ },
+ {
+  "i": 60,
+  "text": "Les frais de déplacement, le marketing, les dépenses juridiques et les ressources humaines.",
+  "start": 276.01,
+  "end": 280.11
+ },
+ {
+  "i": 61,
+  "text": "C'est ici que se trouve l'astuce : le plafond limite la voiture, pas toute l'entreprise.",
+  "start": 280.78,
+  "end": 285.415
+ },
+ {
+  "i": 62,
+  "text": "Il existe aussi un plafond séparé pour le moteur : quatre-vingt-quinze millions de dollars de deux mille vingt-trois à deux mille vingt-cinq, puis cent quatre-vingt-dix millions en deux mille vingt-six.",
+  "start": 286.1,
+  "end": 294.395
+ },
+ {
+  "i": 63,
+  "text": "Et une équipe peut reporter jusqu'à deux millions de dollars non dépensés sur l'année suivante.",
+  "start": 295.065,
+  "end": 300.365
+ },
+ {
+  "i": 64,
+  "text": "Autre règle : si un salarié consacre ne serait-ce qu'un peu de temps à la Formule 1, tout son salaire compte dans le plafond.",
+  "start": 300.735,
+  "end": 305.7
+ },
+ {
+  "i": 65,
+  "text": "Les dépenses de santé, de sécurité et de restauration, elles, restent à l'extérieur.",
+  "start": 305.8,
+  "end": 309.885
+ },
+ {
+  "i": 66,
+  "text": "Et pour les équipes installées dans des pays chers, comme l'écurie Audi en Suisse, une compensation sur les salaires est prévue.",
+  "start": 310.605,
+  "end": 315.665
+ },
+ {
+  "i": 67,
+  "text": "Le but affiché est simple : empêcher les plus riches d'acheter sans limite les meilleurs talents et les meilleures technologies.",
+  "start": 316.725,
+  "end": 322.09
+ },
+ {
+  "i": 68,
+  "text": "La Formule 1 compare d'ailleurs ce système aux plafonds salariaux des ligues américaines de football, de basket ou de hockey.",
+  "start": 323.06,
+  "end": 327.965
+ },
+ {
+  "i": 69,
+  "text": "Mais un plafond de dépense ne dit rien sur la rentabilité.",
+  "start": 328.67,
+  "end": 331.01
+ },
+ {
+  "i": 70,
+  "text": "Alors regardons les comptes, tels que les équipes britanniques les déposent officiellement.",
+  "start": 331.84,
+  "end": 339.365
+ },
+ {
+  "i": 71,
+  "text": "Le site RacingNews365 les a compilés pour deux mille vingt-cinq, en livres sterling.",
+  "start": 340.15,
+  "end": 344.385
+ },
+ {
+  "i": 72,
+  "text": "Mercedes domine : un chiffre d'affaires de six cent trente-trois millions de livres, et un bénéfice de cent trente-trois millions.",
+  "start": 345.4,
+  "end": 351.025
+ },
+ {
+  "i": 73,
+  "text": "À elle seule, elle gagne plus de cinq fois le bénéfice cumulé de Red Bull, Alpine et Haas.",
+  "start": 351.62,
+  "end": 355.67
+ },
+ {
+  "i": 74,
+  "text": "Red Bull affiche trois cent quatre-vingts millions de chiffre d'affaires et un petit bénéfice de neuf millions.",
+  "start": 356.62,
+  "end": 360.91
+ },
+ {
+  "i": 75,
+  "text": "Alpine fait huit millions de bénéfice, après une perte de quatorze millions l'année précédente.",
+  "start": 361.01,
+  "end": 365.075
+ },
+ {
+  "i": 76,
+  "text": "Haas gagne près de sept millions sur cent quarante-sept millions de chiffre d'affaires.",
+  "start": 365.69,
+  "end": 368.62
+ },
+ {
+  "i": 77,
+  "text": "En face, McLaren a perdu dix-sept millions de livres sur cinq cent quatre-vingt-huit millions de chiffre d'affaires.",
+  "start": 369.2,
+  "end": 375.51
+ },
+ {
+  "i": 78,
+  "text": "Pourtant, l'année précédente, elle avait gagné plus de cinquante millions.",
+  "start": 376.13,
+  "end": 379.11
+ },
+ {
+  "i": 79,
+  "text": "Son chiffre d'affaires, lui, progresse : de cinq cent trente millions à cinq cent quatre-vingt-huit, selon deux sources différentes, soit environ onze pour cent.",
+  "start": 379.565,
+  "end": 386.08
+ },
+ {
+  "i": 80,
+  "text": "L'article explique cette perte en partie par le remboursement de prêts contractés pendant la crise du Covid, pour cent soixante-dix-neuf millions de livres au total.",
+  "start": 386.235,
+  "end": 394.045
+ },
+ {
+  "i": 81,
+  "text": "Aston Martin a perdu vingt-huit millions et Williams vingt-cinq millions de livres.",
+  "start": 394.845,
+  "end": 398.6
+ },
+ {
+  "i": 82,
+  "text": "Ces deux pertes sont plus faibles que celles de deux mille vingt-quatre, qui dépassaient quarante-cinq millions de livres.",
+  "start": 399.255,
+  "end": 403.555
+ },
+ {
+  "i": 83,
+  "text": "Cadillac, qui prépare son arrivée, a perdu cent vingt-deux millions de livres alors qu'elle n'a presque rien encaissé.",
+  "start": 404.13,
+  "end": 410.465
+ },
+ {
+  "i": 84,
+  "text": "Résultat : quatre équipes gagnent de l'argent, quatre en perdent, et la plus riche écrase les autres.",
+  "start": 410.845,
+  "end": 416.015
+ },
+ {
+  "i": 85,
+  "text": "Attention aux limites : ces comptes couvrent huit écuries seulement.",
+  "start": 416.245,
+  "end": 418.085
+ },
+ {
+  "i": 86,
+  "text": "Ferrari, Audi et Racing Bulls ne sont pas dans cette liste, et leurs résultats exacts ne sont pas publics ici.",
+  "start": 418.485,
+  "end": 423.26
+ },
+ {
+  "i": 87,
+  "text": "Et le chiffre d'affaires est ici défini comme la part reçue de la Formule 1 plus les revenus commerciaux.",
+  "start": 423.895,
+  "end": 428.02
+ },
+ {
+  "i": 88,
+  "text": "Mais alors, pourquoi ces écuries valent-elles autant ?",
+  "start": 428.82,
+  "end": 434.305
+ },
+ {
+  "i": 89,
+  "text": "Chaque année, Forbes publie ses estimations de valeur.",
+  "start": 434.845,
+  "end": 437.11
+ },
+ {
+  "i": 90,
+  "text": "Pour deux mille vingt-six, publiées le vingt novembre, Ferrari vaut neuf milliards et demi de dollars, Mercedes neuf milliards deux cents millions.",
+  "start": 437.44,
+  "end": 444.42
+ },
+ {
+  "i": 91,
+  "text": "McLaren sept milliards six cents millions, Red Bull six milliards six cents millions.",
+  "start": 444.52,
+  "end": 449.87
+ },
+ {
+  "i": 92,
+  "text": "Tout en bas, Haas est estimée à deux milliards huit cents millions de dollars.",
+  "start": 450.055,
+  "end": 452.68
+ },
+ {
+  "i": 93,
+  "text": "En moyenne, la valeur d'une écurie a bondi de quarante-sept pour cent en un an, de trois milliards six cents millions à cinq milliards deux cents millions.",
+  "start": 453.41,
+  "end": 461.065
+ },
+ {
+  "i": 94,
+  "text": "Haas a presque doublé : plus quatre-vingt-sept pour cent.",
+  "start": 461.34,
+  "end": 462.49
+ },
+ {
+  "i": 95,
+  "text": "McLaren gagne soixante-treize pour cent, et passe à sept milliards six cents millions.",
+  "start": 463.075,
+  "end": 467.945
+ },
+ {
+  "i": 96,
+  "text": "Mercedes et McLaren devraient dépasser le milliard de dollars de chiffre d'affaires en deux mille vingt-six, toujours selon Forbes.",
+  "start": 468.675,
+  "end": 476.71
+ },
+ {
+  "i": 97,
+  "text": "Forbes estime aussi le chiffre d'affaires moyen par écurie à cinq cent trente millions de dollars en deux mille vingt-cinq, en hausse de quinze pour cent.",
+  "start": 476.81,
+  "end": 482.365
+ },
+ {
+  "i": 98,
+  "text": "Une écurie vaut donc en moyenne plus de dix fois son chiffre d'affaires, contre un peu plus de deux fois en deux mille dix-neuf.",
+  "start": 482.54,
+  "end": 488.805
+ },
+ {
+  "i": 99,
+  "text": "Ce sont des estimations, pas des prix de vente.",
+  "start": 489.005,
+  "end": 493.15
+ },
+ {
+  "i": 100,
+  "text": "D'ailleurs, deux sources divergent : Forbes et Sportico ne s'accordent pas, à un milliard trois cents millions de dollars près, sur la seule valeur de Ferrari.",
+  "start": 493.25,
+  "end": 501.37
+ },
+ {
+  "i": 101,
+  "text": "Autre repère : la part de Mark Walter dans Cadillac serait proposée à au moins trois milliards de dollars, selon Sportico.",
+  "start": 502.08,
+  "end": 508.71
+ },
+ {
+  "i": 102,
+  "text": "Voilà le paradoxe.",
+  "start": 508.81,
+  "end": 510.035
+ },
+ {
+  "i": 103,
+  "text": "Une écurie peut perdre de l'argent chaque année et valoir de plus en plus cher.",
+  "start": 510.775,
+  "end": 514.45
+ },
+ {
+  "i": 104,
+  "text": "Pourquoi ? Parce que l'on n'achète pas des bénéfices, on achète une place.",
+  "start": 515.285,
+  "end": 519.58
+ },
+ {
+  "i": 105,
+  "text": "Il y a seulement onze places sur la grille, et le plafond budgétaire protège ceux qui sont déjà dedans.",
+  "start": 520.425,
+  "end": 524.87
+ },
+ {
+  "i": 106,
+  "text": "Les revenus de la Formule 1 progressent, les droits télé et le sponsoring aussi.",
+  "start": 525.88,
+  "end": 529.45
+ },
+ {
+  "i": 107,
+  "text": "Et un investisseur parie sur la hausse future plutôt que sur le résultat de l'année.",
+  "start": 530.03,
+  "end": 535.02
+ },
+ {
+  "i": 108,
+  "text": "Alors, qui gagne vraiment ?",
+  "start": 535.425,
+  "end": 539.15
+ },
+ {
+  "i": 109,
+  "text": "D'abord, celui qui organise : la Formule 1 dégage plus de six cents millions de dollars de résultat d'exploitation.",
+  "start": 539.25,
+  "end": 544.265
+ },
+ {
+  "i": 110,
+  "text": "Ensuite, quelques écuries, comme Mercedes, qui additionnent primes, sponsors et bénéfice.",
+  "start": 545.05,
+  "end": 549.775
+ },
+ {
+  "i": 111,
+  "text": "Enfin, les propriétaires, quand la valeur de leur écurie grimpe sur le papier.",
+  "start": 550.38,
+  "end": 553.855
+ },
+ {
+  "i": 112,
+  "text": "Mais attention : cette valeur n'est réalisée que si quelqu'un vend, et peu de ventes sont publiques.",
+  "start": 554.67,
+  "end": 558.665
+ },
+ {
+  "i": 113,
+  "text": "Les petites équipes, elles, vivent plus fragilement : Williams perd de l'argent, Haas gagne à peine.",
+  "start": 559.65,
+  "end": 564.57
+ },
+ {
+  "i": 114,
+  "text": "Et personne ne publie les marges d'une course ou d'une voiture.",
+  "start": 565.32,
+  "end": 567.635
+ },
+ {
+  "i": 115,
+  "text": "Ce que l'on sait : un système très inégal, où le passé rapporte plus que la saison en cours.",
+  "start": 568.215,
+  "end": 573.025
+ },
+ {
+  "i": 116,
+  "text": "Ce que l'on ne sait pas : les termes exacts du contrat Concorde, et les comptes complets de plusieurs écuries.",
+  "start": 573.725,
+  "end": 578.745
+ },
+ {
+  "i": 117,
+  "text": "Alors, que retenir pour juger une entreprise ?",
+  "start": 579.48,
+  "end": 583.93
+ },
+ {
+  "i": 118,
+  "text": "Un : une valorisation n'est pas un bénéfice.",
+  "start": 584.615,
+  "end": 587.06
+ },
+ {
+  "i": 119,
+  "text": "Une entreprise qui perd de l'argent peut valoir très cher, si l'on parie sur son avenir.",
+  "start": 587.325,
+  "end": 590.63
+ },
+ {
+  "i": 120,
+  "text": "Deux : regardez toujours qui fixe les règles.",
+  "start": 591.255,
+  "end": 593.525
+ },
+ {
+  "i": 121,
+  "text": "Ici, c'est la Formule 1 qui répartit l'argent et qui limite les dépenses.",
+  "start": 593.95,
+  "end": 597.225
+ },
+ {
+  "i": 122,
+  "text": "Trois : méfiez-vous des chiffres sans source.",
+  "start": 597.855,
+  "end": 600.38
+ },
+ {
+  "i": 123,
+  "text": "Dans ce sujet, beaucoup de montants sont des estimations, et je vous ai dit lesquels.",
+  "start": 600.87,
+  "end": 604.33
+ },
+ {
+  "i": 124,
+  "text": "Quatre : comparez les chiffres entre eux.",
+  "start": 605.09,
+  "end": 607.025
+ },
+ {
+  "i": 125,
+  "text": "Un plafond de deux cent quinze millions paraît énorme, mais il ne couvre pas tout.",
+  "start": 607.595,
+  "end": 612.48
+ },
+ {
+  "i": 126,
+  "text": "En résumé : la Formule 1 rapporte beaucoup à ceux qui organisent et à quelques écuries, mais la plupart des équipes gagnent peu ou perdent, et leur valeur repose sur la rareté de leur place.",
+  "start": 612.705,
+  "end": 622.92
+ },
+ {
+  "i": 127,
+  "text": "Et vous, une écurie de Formule 1 à neuf milliards de dollars, ça vous paraît une bonne affaire ou une bulle ?",
+  "start": 623.125,
+  "end": 629.955
+ },
+ {
+  "i": 128,
+  "text": "Dites-le-moi en commentaire.",
+  "start": 630.53,
+  "end": 630.315
+ },
+ {
+  "i": 129,
+  "text": "Abonnez-vous à Decrypt Business pour comprendre l'économie en quelques minutes.",
+  "start": 630.415,
+  "end": 633.82
+ }
+]
