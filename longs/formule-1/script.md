@@ -5,14 +5,14 @@ Durée visée : environ 10 min (1999 mots, 130 lignes, estimation sur le rythme 
 
 ## Chapitres
 1. Une activité qui perd de l'argent vaut des milliards (lignes 1 à 6)
-2. D'où vient l'argent de la Formule 1 (7 à 24)
-3. Comment les écuries se partagent la cagnotte (25 à 47)
-4. Le plafond budgétaire : ce qu'on peut dépenser (48 à 70)
-5. Les comptes : qui gagne, qui perd (71 à 88)
-6. Pourquoi une écurie vaut des milliards (89 à 108)
-7. Qui gagne vraiment ? (109 à 117)
-8. Quatre réflexes (118 à 127)
-9. Conclusion et question (128 à 130)
+2. D'où vient l'argent de la Formule 1 (lignes 7 à 24)
+3. Comment les écuries se partagent la cagnotte (lignes 25 à 47)
+4. Le plafond budgétaire : ce qu'on peut dépenser (lignes 48 à 70)
+5. Les comptes : qui gagne, qui perd (lignes 71 à 88)
+6. Pourquoi une écurie vaut des milliards (lignes 89 à 108)
+7. Qui gagne vraiment ? (lignes 109 à 117)
+8. Quatre réflexes (lignes 118 à 127)
+9. Conclusion et question (lignes 128 à 130)
 
 ## Sources
 - Formula1.com, « What is the F1 cost cap and why has it gone up? » (10 avril 2026) : plafond 145 M$ en 2021, 140 en 2022, 135 en 2023 (maintenu avec inflation jusqu'en 2025), 215 M$ en 2026 ; amortissement désormais inclus, plafond capex de 36 M$ supprimé ; exclus : salaires des pilotes, des trois mieux payés, déplacements, marketing, juridique, RH ; plafond moteur 95 M$ (2023 à 2025) puis 190 M$ en 2026 ; report de 2 M$ ; comparaison avec les ligues américaines ; effet décrit comme « à peu près neutre ». Les pénalités ne figurent pas sur cette page : non traitées.
