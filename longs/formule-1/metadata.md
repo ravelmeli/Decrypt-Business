@@ -17,13 +17,13 @@ Dites-moi en commentaire : une écurie à 9 milliards de dollars, bonne affaire 
 Chapitres :
 0:00 Une activité qui perd de l'argent vaut des milliards
 0:32 D'où vient l'argent de la Formule 1
-1:48 Comment les écuries se partagent la cagnotte
-3:32 Le plafond budgétaire
-5:05 Les comptes : qui gagne, qui perd
-6:29 Pourquoi une écurie vaut des milliards
-7:57 Qui gagne vraiment ?
-8:38 Quatre réflexes
-9:19 Conclusion
+2:01 Comment les écuries se partagent la cagnotte
+3:45 Le plafond budgétaire
+5:36 Les comptes : qui gagne, qui perd
+7:07 Pourquoi une écurie vaut des milliards
+8:46 Qui gagne vraiment ?
+9:26 Quatre réflexes
+10:07 Conclusion
 
 (Horodatages indicatifs, à recaler sur la voix.)
 

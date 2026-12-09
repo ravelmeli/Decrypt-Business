@@ -1,18 +1,18 @@
 # Financer une équipe de Formule 1 : qui gagne vraiment ? (vidéo longue, stock n°6)
 
 Sujet n°6 du stock (`sujets/idees-longs.md`), vidéo 1/3 du cycle 1, validé par l'utilisateur le 2026-12-09.
-Durée visée : environ 9 min 30 (1 843 mots, 122 lignes, estimation sur le rythme de la voix de la vidéo Noël).
+Durée visée : environ 10 min (1999 mots, 130 lignes, estimation sur le rythme de la voix de la vidéo Noël).
 
 ## Chapitres
 1. Une activité qui perd de l'argent vaut des milliards (lignes 1 à 6)
-2. D'où vient l'argent de la Formule 1 (7 à 22)
-3. Comment les écuries se partagent la cagnotte (23 à 45)
-4. Le plafond budgétaire : ce qu'on peut dépenser (46 à 65)
-5. Les comptes : qui gagne, qui perd (66 à 82)
-6. Pourquoi une écurie vaut des milliards (83 à 100)
-7. Qui gagne vraiment ? (101 à 109)
-8. Quatre réflexes (110 à 119)
-9. Conclusion et question (120 à 122)
+2. D'où vient l'argent de la Formule 1 (7 à 24)
+3. Comment les écuries se partagent la cagnotte (25 à 47)
+4. Le plafond budgétaire : ce qu'on peut dépenser (48 à 70)
+5. Les comptes : qui gagne, qui perd (71 à 88)
+6. Pourquoi une écurie vaut des milliards (89 à 108)
+7. Qui gagne vraiment ? (109 à 117)
+8. Quatre réflexes (118 à 127)
+9. Conclusion et question (128 à 130)
 
 ## Sources
 - Formula1.com, « What is the F1 cost cap and why has it gone up? » (10 avril 2026) : plafond 145 M$ en 2021, 140 en 2022, 135 en 2023 (maintenu avec inflation jusqu'en 2025), 215 M$ en 2026 ; amortissement désormais inclus, plafond capex de 36 M$ supprimé ; exclus : salaires des pilotes, des trois mieux payés, déplacements, marketing, juridique, RH ; plafond moteur 95 M$ (2023 à 2025) puis 190 M$ en 2026 ; report de 2 M$ ; comparaison avec les ligues américaines ; effet décrit comme « à peu près neutre ». Les pénalités ne figurent pas sur cette page : non traitées.
@@ -29,3 +29,4 @@ Durée visée : environ 9 min 30 (1 843 mots, 122 lignes, estimation sur le ryth
 - Comptes 2025 : huit écuries seulement ; les chiffres d'affaires sont en livres et ne sont pas convertis.
 - McLaren 2024 : deux sources donnent 53,8 et 54,2 M£, le script dit « plus de cinquante millions ».
 - Aucune donnée de marge par course ou par voiture trouvée.
+- Calculs de la chaîne : droits TV + frais de circuits supérieurs à la moitié du total (2,24 / 3,87), sponsoring +32 % (840,4 / 634,5), CA McLaren +11 % (588,5 / 530,3, deux sources et périmètres possiblement différents).
