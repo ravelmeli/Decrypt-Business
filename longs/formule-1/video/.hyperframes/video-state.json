@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "77cb779c-a515-48be-b0a5-55c2b4897008",
-  "currentRevision": "0ad00768-7d00-4907-a258-67ba31f43556",
+  "currentRevision": "187d204e-00e5-49d0-960f-5710392a61ea",
   "pendingChanges": false,
   "files": {
     "CLAUDE.md": {
@@ -717,8 +717,8 @@
       "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/ad/ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17"
     },
     "index.html": {
-      "hash": "3075cfee6704a85ee621d93960e9e1ae6e07c0dfca7ccd5db1c15509fa8f6cc1",
-      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/30/3075cfee6704a85ee621d93960e9e1ae6e07c0dfca7ccd5db1c15509fa8f6cc1"
+      "hash": "12132e187721ca6338d1009abf457b7458d95b811d2097eb84b790a1238499cb",
+      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/12/12132e187721ca6338d1009abf457b7458d95b811d2097eb84b790a1238499cb"
     },
     "meta.json": {
       "hash": "b5f5a1e65f7e3aeee40a06f20ed391efcb20090a56d6afd572c9c57bdcd141f3",
@@ -769,8 +769,8 @@
       "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/03/03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
     },
     "assets/mix_chunk.wav": {
-      "hash": "e64c302b241422da53772c499893f7c6c194bcdd557e9ce3f4e895569b3109c7",
-      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/e6/e64c302b241422da53772c499893f7c6c194bcdd557e9ce3f4e895569b3109c7"
+      "hash": "bede6278e4d794fb689fd59df6174dbe7c5d8f198ed763fb97e6f84c6f616f04",
+      "content": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/be/bede6278e4d794fb689fd59df6174dbe7c5d8f198ed763fb97e6f84c6f616f04"
     }
   },
   "revisions": {
@@ -1030,6 +1030,25 @@
         "index.html": {
           "before": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/5d/5d85944d13a99925d1c77468d3cf92e4910a14b4d7ce059d2017f7e53865773a",
           "after": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/30/3075cfee6704a85ee621d93960e9e1ae6e07c0dfca7ccd5db1c15509fa8f6cc1"
+        }
+      }
+    },
+    "187d204e-00e5-49d0-960f-5710392a61ea": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1796846517595,
+      "endedAt": 1796846517615,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/e6/e64c302b241422da53772c499893f7c6c194bcdd557e9ce3f4e895569b3109c7",
+          "after": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/be/bede6278e4d794fb689fd59df6174dbe7c5d8f198ed763fb97e6f84c6f616f04"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/30/3075cfee6704a85ee621d93960e9e1ae6e07c0dfca7ccd5db1c15509fa8f6cc1",
+          "after": "/root/.cache/hyperframes/history/77cb779c-a515-48be-b0a5-55c2b4897008/blobs/12/12132e187721ca6338d1009abf457b7458d95b811d2097eb84b790a1238499cb"
         }
       }
     }
@@ -1776,15 +1795,15 @@
   },
   "renders": {
     "latest": {
-      "id": "e2969ce1-9a7b-46ce-986c-8c8b3ba81dc9",
-      "completedAt": 1796845084139,
-      "output": "/home/user/Decrypt-Business/longs/formule-1/out/ch10.mp4.tmp.mp4",
+      "id": "b6836ccd-e705-4465-9c7c-fa14acd2aa53",
+      "completedAt": 1796847999068,
+      "output": "/home/user/Decrypt-Business/longs/formule-1/out/ch12.mp4.tmp.mp4",
       "status": "completed",
-      "revision": "12e0629a-465a-4c4d-a9db-297a90c0db60"
+      "revision": "187d204e-00e5-49d0-960f-5710392a61ea"
     },
     "retainedRevisions": [
-      "12e0629a-465a-4c4d-a9db-297a90c0db60",
-      "bf782ce0-0232-421c-822d-3df712764b30"
+      "187d204e-00e5-49d0-960f-5710392a61ea",
+      "0ad00768-7d00-4907-a258-67ba31f43556"
     ]
   },
   "pendingArtifactCleanup": []

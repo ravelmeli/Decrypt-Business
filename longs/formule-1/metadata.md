@@ -18,14 +18,13 @@ Chapitres :
 0:00 Une activité qui perd de l'argent vaut des milliards
 0:32 D'où vient l'argent de la Formule 1
 2:01 Comment les écuries se partagent la cagnotte
-3:45 Le plafond budgétaire
-5:36 Les comptes : qui gagne, qui perd
-7:07 Pourquoi une écurie vaut des milliards
-8:46 Qui gagne vraiment ?
-9:26 Quatre réflexes
-10:07 Conclusion
+3:42 Le plafond budgétaire
+5:31 Les comptes : qui gagne, qui perd
+7:08 Pourquoi une écurie vaut des milliards
+8:55 Qui gagne vraiment ?
+9:39 Quatre réflexes
+10:23 Conclusion
 
-(Horodatages indicatifs, à recaler sur la voix.)
 
 Sources et limites :
 - Liberty Media via PlanetF1 (février 2026) : revenus 2025 de la Formule 1 de 3,87 milliards de dollars (+14 %), résultat d'exploitation 632 millions, 1,4 milliard versé aux écuries.
