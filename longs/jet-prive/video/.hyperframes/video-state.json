@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "11db9d8c-61f4-4c7e-9085-44e9d3f9811a",
-  "currentRevision": "4947fb4b-b93b-456f-83e4-b192f51e72d5",
+  "currentRevision": "49e77067-3935-4319-b492-811b8b3e56f1",
   "pendingChanges": false,
   "files": {
     "CLAUDE.md": {
@@ -725,8 +725,8 @@
       "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/ad/ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17"
     },
     "index.html": {
-      "hash": "a1d8c999ce151adb85c2757445408d2319d0e7dedaf8b1473a559333ca6e0228",
-      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a1/a1d8c999ce151adb85c2757445408d2319d0e7dedaf8b1473a559333ca6e0228"
+      "hash": "3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca",
+      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/3e/3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca"
     },
     "meta.json": {
       "hash": "b5f5a1e65f7e3aeee40a06f20ed391efcb20090a56d6afd572c9c57bdcd141f3",
@@ -757,8 +757,8 @@
       "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/6c/6cf8b8f0197dd7e836417ed789c869336098e060958ec9539f6e2570519708a2"
     },
     "assets/mix_chunk.wav": {
-      "hash": "a0eee6a20f60bb1bc047c280dcbc54e50d03ad1f8711d1971136944b33cdaeed",
-      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a0/a0eee6a20f60bb1bc047c280dcbc54e50d03ad1f8711d1971136944b33cdaeed"
+      "hash": "160c4b99aa9a19a9435cf2bfc81b26904c06e48711d345ee9a43fa6732755d6a",
+      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/16/160c4b99aa9a19a9435cf2bfc81b26904c06e48711d345ee9a43fa6732755d6a"
     },
     "assets/models/potted_plant_01/potted_plant_01.bin": {
       "hash": "a8dd1f7ce75f50dc25bbedc20809da02ee4193815c155b883a329925fa5548f7",
@@ -838,19 +838,75 @@
           "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a1/a1d8c999ce151adb85c2757445408d2319d0e7dedaf8b1473a559333ca6e0228"
         }
       }
+    },
+    "72c855a9-9edf-471b-978a-972db471c4ac": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797010330377,
+      "endedAt": 1797010330420,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a0/a0eee6a20f60bb1bc047c280dcbc54e50d03ad1f8711d1971136944b33cdaeed",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/de/de97ec86fb6e695473de47ed3323796fe7f26bc0b8765f90f85d16d74d573ea6"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a1/a1d8c999ce151adb85c2757445408d2319d0e7dedaf8b1473a559333ca6e0228",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/4a/4aef56da63f26f0ce3ca03d0a1d1d2d2fe448ca285c3d41ec18d6635767543b3"
+        }
+      }
+    },
+    "5d2f55b8-1237-446c-8702-e0501e6ac3b7": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797012400454,
+      "endedAt": 1797012400480,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/de/de97ec86fb6e695473de47ed3323796fe7f26bc0b8765f90f85d16d74d573ea6",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/63/634748af6452db267a2383ee45e490fed67600356377dfa426db18e5b11dc135"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/4a/4aef56da63f26f0ce3ca03d0a1d1d2d2fe448ca285c3d41ec18d6635767543b3",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/d7/d79fbb390687eb04a2331c22ff0b2e213a53bc75d77d42930572931cfe145f1f"
+        }
+      }
+    },
+    "49e77067-3935-4319-b492-811b8b3e56f1": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797014113557,
+      "endedAt": 1797014113579,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/63/634748af6452db267a2383ee45e490fed67600356377dfa426db18e5b11dc135",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/16/160c4b99aa9a19a9435cf2bfc81b26904c06e48711d345ee9a43fa6732755d6a"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/d7/d79fbb390687eb04a2331c22ff0b2e213a53bc75d77d42930572931cfe145f1f",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/3e/3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca"
+        }
+      }
     }
   },
   "checks": {
     "latest": {
-      "revision": "939f7f02-c07d-4b95-a821-db25230e2c69",
-      "id": "3aace7fb-10e9-4b2e-9eee-b78c663f5fa3"
+      "revision": null,
+      "id": "c88b0f1d-3ac0-455b-8c81-991c96f97f77"
     },
     "revisions": {
       "613b140e-23d7-4784-8f0e-efc4873b4bc3": [
         {
           "id": "39ec39cb-4f5d-4321-8ab8-08f986d0724b",
           "scope": "project",
-          "report": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/checks/39ec39cb-4f5d-4321-8ab8-08f986d0724b.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -872,14 +928,15 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         }
       ],
       "939f7f02-c07d-4b95-a821-db25230e2c69": [
         {
           "id": "3aace7fb-10e9-4b2e-9eee-b78c663f5fa3",
           "scope": "project",
-          "report": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/checks/3aace7fb-10e9-4b2e-9eee-b78c663f5fa3.json",
           "metadata": {
             "ok": true,
             "browserSkipped": false,
@@ -901,7 +958,9 @@
           "revision": "939f7f02-c07d-4b95-a821-db25230e2c69",
           "inputFingerprint": "3fed5f43e370062709143ea92033d63c26693c8adda01ad28aea63f480e524ec",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         }
       ]
     },
@@ -937,15 +996,14 @@
   },
   "snapshots": {
     "latest": {
-      "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
-      "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-10"
+      "revision": null,
+      "id": "41bdbb52-f707-4b7e-9f4a-4354ce4fefed-0"
     },
     "revisions": {
       "613b140e-23d7-4784-8f0e-efc4873b4bc3": [
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-0",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-00-at-36s.png",
           "time": 36,
           "metadata": {
             "width": 1920,
@@ -962,12 +1020,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-1",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-01-at-100s.png",
           "time": 100,
           "metadata": {
             "width": 1920,
@@ -984,12 +1043,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-2",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-02-at-150s.png",
           "time": 150,
           "metadata": {
             "width": 1920,
@@ -1006,12 +1066,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-3",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-03-at-255s.png",
           "time": 255,
           "metadata": {
             "width": 1920,
@@ -1028,12 +1089,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-4",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-04-at-330s.png",
           "time": 330,
           "metadata": {
             "width": 1920,
@@ -1050,12 +1112,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-5",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-05-at-380s.png",
           "time": 380,
           "metadata": {
             "width": 1920,
@@ -1072,12 +1135,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-6",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-06-at-440s.png",
           "time": 440,
           "metadata": {
             "width": 1920,
@@ -1094,12 +1158,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-7",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-07-at-480s.png",
           "time": 480,
           "metadata": {
             "width": 1920,
@@ -1116,12 +1181,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-8",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-08-at-540s.png",
           "time": 540,
           "metadata": {
             "width": 1920,
@@ -1138,12 +1204,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-9",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-09-at-570s.png",
           "time": 570,
           "metadata": {
             "width": 1920,
@@ -1160,12 +1227,13 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         },
         {
           "scope": "full",
           "id": "dff5e73e-1db4-4e22-a1b5-ee678c2684a9-10",
-          "image": "/home/user/Decrypt-Business/longs/jet-prive/video/.hyperframes/artifacts/snapshots/dcae937f-d09b-4952-9012-eb679d932ed9/frame-10-at-583.329s.png",
           "time": 583.329,
           "metadata": {
             "width": 1920,
@@ -1182,7 +1250,9 @@
           "revision": "613b140e-23d7-4784-8f0e-efc4873b4bc3",
           "inputFingerprint": "f48bca5fd1cb7618abb492ff45343963d935743d4992a91a16f6e35349d9d1a1",
           "inputScope": "local-project-files",
-          "attribution": "recorded-revision"
+          "attribution": "recorded-revision",
+          "status": "cleaned",
+          "cleanedAfterRender": "a4daaca5-83ef-46e5-82e0-e9a772acfd5f"
         }
       ]
     },
@@ -1430,5 +1500,19 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "f03b3467-c800-4549-b995-17db8967432f",
+      "completedAt": 1797014111542,
+      "output": "/home/user/Decrypt-Business/longs/jet-prive/out/ch03.mp4.tmp.mp4",
+      "status": "completed",
+      "revision": "5d2f55b8-1237-446c-8702-e0501e6ac3b7"
+    },
+    "retainedRevisions": [
+      "5d2f55b8-1237-446c-8702-e0501e6ac3b7",
+      "72c855a9-9edf-471b-978a-972db471c4ac"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
