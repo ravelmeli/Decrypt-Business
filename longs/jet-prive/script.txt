@@ -26,9 +26,9 @@ Le plus gros coût commence après.
 Voyons d'abord ce qu'on paie même quand l'avion reste au hangar.
 Ce sont les coûts fixes.
 Pour estimer ces coûts, j'utilise le modèle publié par CRAFT, un opérateur de vols privés.
+Il s'appuie sur des salaires publics, des tarifs de hangar et des consommations officielles, et il retient la valeur médiane de chaque catégorie.
 Un point de méthode : ces chiffres viennent d'un opérateur qui vend des vols, donc d'une source qui a un intérêt.
 Je vous les donne comme des ordres de grandeur, et je dis à chaque fois d'où ils viennent.
-Il s'appuie sur des salaires publics, des tarifs de hangar et des consommations officielles, et il retient la valeur médiane de chaque catégorie.
 Pour un jet léger, le premier poste est l'équipage : environ trois cent onze mille dollars par an.
 Il faut en général deux pilotes, avec leurs avantages sociaux.
 Le modèle utilise les salaires publiés par le gouvernement américain, majorés d'environ quarante-trois pour cent pour les avantages sociaux.
@@ -67,10 +67,10 @@ Pour un grand jet, environ six mille six cent quarante.
 Et pour un jet à très long rayon d'action, environ huit mille huit cent soixante-cinq.
 Voyons ce que cela donne sur une année.
 Si le jet vole deux cents heures, le coût annuel dépasse un million cent soixante mille dollars.
+Pour un jet de taille intermédiaire, environ un million cinq cent mille.
 Pour un jet super-intermédiaire, environ un million huit cent mille.
 Pour un grand jet, environ deux millions quatre cent mille.
 Et pour un jet à très long rayon d'action, environ trois millions cinq cent mille dollars.
-Pour un jet de taille intermédiaire, environ un million cinq cent mille.
 Ce qui compte, c'est le prix de l'heure réellement payé.
 Avec cent heures de vol par an, une heure revient à environ huit mille trois cents dollars.
 Avec deux cents heures, environ cinq mille huit cent soixante-dix.
@@ -132,4 +132,3 @@ En résumé : un jet privé est une machine à coûts fixes, qui ne devient rais
 Et vous, posséder un jet privé, ça vous paraît un luxe raisonnable ou une dépense qui ne se justifie jamais ?
 Dites-le-moi en commentaire.
 Abonnez-vous à Decrypt Business pour comprendre l'économie en quelques minutes.
-
