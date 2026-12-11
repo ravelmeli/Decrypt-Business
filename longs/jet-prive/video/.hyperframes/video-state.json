@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "11db9d8c-61f4-4c7e-9085-44e9d3f9811a",
-  "currentRevision": "49e77067-3935-4319-b492-811b8b3e56f1",
+  "currentRevision": "971e4965-8fe5-41c7-beb3-aee01c4fdc31",
   "pendingChanges": false,
   "files": {
     "CLAUDE.md": {
@@ -725,8 +725,8 @@
       "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/ad/ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17"
     },
     "index.html": {
-      "hash": "3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca",
-      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/3e/3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca"
+      "hash": "520b4de707cad09874d7947ece858558379325819f53ba666b4c6ab7cda310c5",
+      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/52/520b4de707cad09874d7947ece858558379325819f53ba666b4c6ab7cda310c5"
     },
     "meta.json": {
       "hash": "b5f5a1e65f7e3aeee40a06f20ed391efcb20090a56d6afd572c9c57bdcd141f3",
@@ -757,8 +757,8 @@
       "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/6c/6cf8b8f0197dd7e836417ed789c869336098e060958ec9539f6e2570519708a2"
     },
     "assets/mix_chunk.wav": {
-      "hash": "160c4b99aa9a19a9435cf2bfc81b26904c06e48711d345ee9a43fa6732755d6a",
-      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/16/160c4b99aa9a19a9435cf2bfc81b26904c06e48711d345ee9a43fa6732755d6a"
+      "hash": "a39f3561a8ae422ee0da2fd29c51cd6b45b2db8ee9abc0d956849ef123a247d5",
+      "content": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a3/a39f3561a8ae422ee0da2fd29c51cd6b45b2db8ee9abc0d956849ef123a247d5"
     },
     "assets/models/potted_plant_01/potted_plant_01.bin": {
       "hash": "a8dd1f7ce75f50dc25bbedc20809da02ee4193815c155b883a329925fa5548f7",
@@ -893,6 +893,63 @@
         "index.html": {
           "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/d7/d79fbb390687eb04a2331c22ff0b2e213a53bc75d77d42930572931cfe145f1f",
           "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/3e/3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca"
+        }
+      }
+    },
+    "9a2fd444-433c-4913-8874-8e43b502dd1d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797017558372,
+      "endedAt": 1797017558398,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/16/160c4b99aa9a19a9435cf2bfc81b26904c06e48711d345ee9a43fa6732755d6a",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/18/1812732608080b8a547767a77a9895df7a7e4e46099bdd76c820f5536d927f38"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/3e/3e7dcc7f6d6024f2fc7d280b727aa6fc4ce221057199dd22728fa64e28c2aeca",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/99/99e8c0dfc742beaac37d1f9dee6b7aeb615c75ed336473550e95d53115d79b43"
+        }
+      }
+    },
+    "ddf635dc-fdc3-4a3b-be72-696a551db114": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797019920429,
+      "endedAt": 1797019920464,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/18/1812732608080b8a547767a77a9895df7a7e4e46099bdd76c820f5536d927f38",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/03/03d065666c272f5eaf444bc75683becab5cf35f5ff0402711c8f2262352a4a10"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/99/99e8c0dfc742beaac37d1f9dee6b7aeb615c75ed336473550e95d53115d79b43",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/85/858b5759cf3fd53a6f3e4d107673a6539ef34f3e9b956e4898139ce335f2d464"
+        }
+      }
+    },
+    "971e4965-8fe5-41c7-beb3-aee01c4fdc31": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797022408553,
+      "endedAt": 1797022408579,
+      "files": {
+        "assets/mix_chunk.wav": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/03/03d065666c272f5eaf444bc75683becab5cf35f5ff0402711c8f2262352a4a10",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/a3/a39f3561a8ae422ee0da2fd29c51cd6b45b2db8ee9abc0d956849ef123a247d5"
+        },
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/85/858b5759cf3fd53a6f3e4d107673a6539ef34f3e9b956e4898139ce335f2d464",
+          "after": "/root/.cache/hyperframes/history/11db9d8c-61f4-4c7e-9085-44e9d3f9811a/blobs/52/520b4de707cad09874d7947ece858558379325819f53ba666b4c6ab7cda310c5"
         }
       }
     }
@@ -1503,15 +1560,15 @@
   },
   "renders": {
     "latest": {
-      "id": "f03b3467-c800-4549-b995-17db8967432f",
-      "completedAt": 1797014111542,
-      "output": "/home/user/Decrypt-Business/longs/jet-prive/out/ch03.mp4.tmp.mp4",
+      "id": "a68a440b-1dc6-47eb-871f-e83ae07c8a27",
+      "completedAt": 1797022406326,
+      "output": "/home/user/Decrypt-Business/longs/jet-prive/out/ch06.mp4.tmp.mp4",
       "status": "completed",
-      "revision": "5d2f55b8-1237-446c-8702-e0501e6ac3b7"
+      "revision": "ddf635dc-fdc3-4a3b-be72-696a551db114"
     },
     "retainedRevisions": [
-      "5d2f55b8-1237-446c-8702-e0501e6ac3b7",
-      "72c855a9-9edf-471b-978a-972db471c4ac"
+      "ddf635dc-fdc3-4a3b-be72-696a551db114",
+      "9a2fd444-433c-4913-8874-8e43b502dd1d"
     ]
   },
   "pendingArtifactCleanup": []
