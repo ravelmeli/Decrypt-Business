@@ -1,0 +1,806 @@
+[
+ {
+  "i": 0,
+  "text": "Un jet privé léger coûte plus de quatre cent quatre-vingt mille dollars par an, rien que pour exister.",
+  "start": 0.0,
+  "end": 6.105
+ },
+ {
+  "i": 1,
+  "text": "Même s'il ne décolle jamais.",
+  "start": 6.205,
+  "end": 7.85
+ },
+ {
+  "i": 2,
+  "text": "Et un jet de ce type vaut, neuf, environ onze millions de dollars.",
+  "start": 8.595,
+  "end": 12.535
+ },
+ {
+  "i": 3,
+  "text": "Pourtant, beaucoup d'acteurs du secteur conseillent de ne pas en posséder un quand on vole peu.",
+  "start": 13.16,
+  "end": 17.51
+ },
+ {
+  "i": 4,
+  "text": "Alors, que coûte vraiment un jet privé, et qui gagne de l'argent dessus ?",
+  "start": 17.855,
+  "end": 21.405
+ },
+ {
+  "i": 5,
+  "text": "Dans cette vidéo, on suit l'argent d'un jet, de l'achat à l'heure de vol, pour comprendre le prix réel.",
+  "start": 21.825,
+  "end": 26.545
+ },
+ {
+  "i": 6,
+  "text": "Et à la fin, je vous dis ce que ce modèle révèle sur les coûts cachés de n'importe quel actif.",
+  "start": 27.135,
+  "end": 30.905
+ },
+ {
+  "i": 7,
+  "text": "Commençons par le prix d'achat, la partie la plus visible.",
+  "start": 31.94,
+  "end": 34.045
+ },
+ {
+  "i": 8,
+  "text": "Un jet se vend à des prix très différents selon sa taille.",
+  "start": 34.765,
+  "end": 37.35
+ },
+ {
+  "i": 9,
+  "text": "D'après un guide publié par BlackJet, une entreprise du secteur, un Embraer Phenom trois cent E, un jet léger, coûte entre dix millions et demi et onze millions et demi de dollars neuf.",
+  "start": 37.45,
+  "end": 47.54
+ },
+ {
+  "i": 10,
+  "text": "Un Praetor six cent, un jet super-intermédiaire, coûte entre vingt et un et vingt-trois millions.",
+  "start": 48.18,
+  "end": 52.615
+ },
+ {
+  "i": 11,
+  "text": "Un Challenger trois mille cinq cents, un grand jet, entre vingt-sept et vingt-neuf millions.",
+  "start": 53.165,
+  "end": 57.095
+ },
+ {
+  "i": 12,
+  "text": "Et un Gulfstream G six cent cinquante ER, un jet à très long rayon d'action, entre soixante-dix et soixante-quinze millions.",
+  "start": 57.345,
+  "end": 64.25
+ },
+ {
+  "i": 13,
+  "text": "Ces prix sont des fourchettes, sans date précise, publiées par une entreprise qui vend des vols privés.",
+  "start": 64.835,
+  "end": 68.975
+ },
+ {
+  "i": 14,
+  "text": "Prenez-les comme un ordre de grandeur, pas comme un tarif officiel.",
+  "start": 69.335,
+  "end": 71.86
+ },
+ {
+  "i": 15,
+  "text": "Même le plus petit des avions à réaction n'est pas à la portée de tout le monde.",
+  "start": 73.64,
+  "end": 76.575
+ },
+ {
+  "i": 16,
+  "text": "Dans un article de deux mille vingt, le site The War Zone citait environ deux millions de dollars pour un Cirrus Vision, un tout petit jet monomoteur, neuf.",
+  "start": 76.925,
+  "end": 84.29
+ },
+ {
+  "i": 17,
+  "text": "Et environ six millions et demi de dollars pour un Cessna Citation CJ quatre d'occasion peu utilisé.",
+  "start": 84.5,
+  "end": 90.45
+ },
+ {
+  "i": 18,
+  "text": "Ces chiffres ont six ans : ils montrent surtout les marches de l'échelle, pas les prix d'aujourd'hui.",
+  "start": 91.215,
+  "end": 94.735
+ },
+ {
+  "i": 19,
+  "text": "Ce marché est aussi plus grand qu'on ne l'imagine.",
+  "start": 95.925,
+  "end": 97.615
+ },
+ {
+  "i": 20,
+  "text": "En deux mille vingt-cinq, selon l'association des constructeurs GAMA, les livraisons mondiales de jets d'affaires ont progressé de douze pour cent, à huit cent cinquante-quatre appareils.",
+  "start": 98.285,
+  "end": 109.445
+ },
+ {
+  "i": 21,
+  "text": "Gulfstream en a livré cent cinquante-huit, Bombardier cent cinquante-sept.",
+  "start": 110.0,
+  "end": 112.745
+ },
+ {
+  "i": 22,
+  "text": "Et la facturation de Gulfstream a dépassé dix milliards de dollars, en hausse de plus de vingt pour cent.",
+  "start": 112.845,
+  "end": 118.59
+ },
+ {
+  "i": 23,
+  "text": "Mais acheter l'avion n'est que le premier chèque.",
+  "start": 119.345,
+  "end": 121.105
+ },
+ {
+  "i": 24,
+  "text": "Le plus gros coût commence après.",
+  "start": 121.525,
+  "end": 123.45
+ },
+ {
+  "i": 25,
+  "text": "Voyons d'abord ce qu'on paie même quand l'avion reste au hangar.",
+  "start": 124.16,
+  "end": 126.855
+ },
+ {
+  "i": 26,
+  "text": "Ce sont les coûts fixes.",
+  "start": 127.12,
+  "end": 128.26
+ },
+ {
+  "i": 27,
+  "text": "Pour estimer ces coûts, j'utilise le modèle publié par CRAFT, un opérateur de vols privés.",
+  "start": 128.99,
+  "end": 133.075
+ },
+ {
+  "i": 28,
+  "text": "Il s'appuie sur des salaires publics, des tarifs de hangar et des consommations officielles, et il retient la valeur médiane de chaque catégorie.",
+  "start": 133.415,
+  "end": 139.54
+ },
+ {
+  "i": 29,
+  "text": "Un point de méthode : ces chiffres viennent d'un opérateur qui vend des vols, donc d'une source qui a un intérêt.",
+  "start": 140.135,
+  "end": 144.655
+ },
+ {
+  "i": 30,
+  "text": "Je vous les donne comme des ordres de grandeur, et je dis à chaque fois d'où ils viennent.",
+  "start": 145.035,
+  "end": 148.405
+ },
+ {
+  "i": 31,
+  "text": "Pour un jet léger, le premier poste est l'équipage : environ trois cent onze mille dollars par an.",
+  "start": 149.285,
+  "end": 153.44
+ },
+ {
+  "i": 32,
+  "text": "Il faut en général deux pilotes, avec leurs avantages sociaux.",
+  "start": 153.93,
+  "end": 156.275
+ },
+ {
+  "i": 33,
+  "text": "Le modèle utilise les salaires publiés par le gouvernement américain, majorés d'environ quarante-trois pour cent pour les avantages sociaux.",
+  "start": 156.875,
+  "end": 162.01
+ },
+ {
+  "i": 34,
+  "text": "Et plus l'avion est gros, plus l'équipage coûte cher : à plus d'un million de dollars par an pour un jet à très long rayon d'action, avec un troisième pilote.",
+  "start": 162.585,
+  "end": 169.75
+ },
+ {
+  "i": 35,
+  "text": "Ensuite, la formation obligatoire des pilotes : environ trente-huit mille dollars.",
+  "start": 169.85,
+  "end": 174.11
+ },
+ {
+  "i": 36,
+  "text": "Les cours de remise à niveau coûtent entre treize mille et vingt-trois mille dollars par pilote pour un jet léger ou intermédiaire, selon CRAFT.",
+  "start": 174.21,
+  "end": 179.345
+ },
+ {
+  "i": 37,
+  "text": "Le hangar, pour mettre l'avion à l'abri : environ trente-neuf mille dollars.",
+  "start": 180.29,
+  "end": 184.875
+ },
+ {
+  "i": 38,
+  "text": "L'assurance : environ quatorze mille dollars.",
+  "start": 185.06,
+  "end": 186.185
+ },
+ {
+  "i": 39,
+  "text": "Un autre site, Boltflight, avance une règle simple : l'assurance coûte souvent de un à trois pour cent de la valeur de l'avion par an.",
+  "start": 186.605,
+  "end": 192.51
+ },
+ {
+  "i": 40,
+  "text": "Sur un jet de onze millions, cela ferait entre cent dix mille et trois cent trente mille dollars, bien plus que le chiffre médian ci-dessus.",
+  "start": 192.61,
+  "end": 199.7
+ },
+ {
+  "i": 41,
+  "text": "La société de gestion, qui s'occupe de l'avion : environ quarante-cinq mille dollars.",
+  "start": 200.92,
+  "end": 205.32
+ },
+ {
+  "i": 42,
+  "text": "Cette société recrute l'équipage, planifie les vols et suit la maintenance.",
+  "start": 205.42,
+  "end": 208.855
+ },
+ {
+  "i": 43,
+  "text": "Selon Boltflight, ses frais représentent souvent dix à quinze pour cent des dépenses annuelles d'exploitation.",
+  "start": 209.645,
+  "end": 214.71
+ },
+ {
+  "i": 44,
+  "text": "Et divers frais fixes : environ quarante mille dollars.",
+  "start": 214.81,
+  "end": 217.775
+ },
+ {
+  "i": 45,
+  "text": "Au total, environ quatre cent quatre-vingt-sept mille dollars par an.",
+  "start": 218.41,
+  "end": 221.035
+ },
+ {
+  "i": 46,
+  "text": "Pour un jet de taille intermédiaire, la facture monte à environ six cent dix-huit mille dollars.",
+  "start": 221.745,
+  "end": 225.66
+ },
+ {
+  "i": 47,
+  "text": "Et pour un jet super-intermédiaire, à environ sept cent cinquante mille dollars.",
+  "start": 226.045,
+  "end": 229.885
+ },
+ {
+  "i": 48,
+  "text": "Pour un jet à très long rayon d'action, à plus d'un million sept cent mille.",
+  "start": 230.68,
+  "end": 233.61
+ },
+ {
+  "i": 49,
+  "text": "Ce sont des estimations médianes, avant le prix d'achat et avant la perte de valeur.",
+  "start": 233.71,
+  "end": 239.36
+ },
+ {
+  "i": 50,
+  "text": "Le lieu change beaucoup ces chiffres : à New York ou à Miami, un hangar peut coûter plusieurs fois plus cher.",
+  "start": 239.46,
+  "end": 244.55
+ },
+ {
+  "i": 51,
+  "text": "Pour le hangar, selon le modèle, le lieu compte plus que la taille de l'avion.",
+  "start": 245.055,
+  "end": 248.46
+ },
+ {
+  "i": 52,
+  "text": "Et ces coûts tombent même si l'avion ne vole pas.",
+  "start": 249.08,
+  "end": 251.39
+ },
+ {
+  "i": 53,
+  "text": "Maintenant, faisons voler l'avion.",
+  "start": 251.49,
+  "end": 253.125
+ },
+ {
+  "i": 54,
+  "text": "Chaque heure de vol ajoute des coûts variables.",
+  "start": 253.73,
+  "end": 255.525
+ },
+ {
+  "i": 55,
+  "text": "Pour le même jet léger, le modèle compte d'abord le carburant : environ mille quatre cent quatre-vingt-dix dollars par heure.",
+  "start": 255.91,
+  "end": 261.67
+ },
+ {
+  "i": 56,
+  "text": "Il fixe le prix du kérosène à sept dollars soixante-six le gallon début octobre deux mille vingt-six, et précise qu'un carburant acheté par contrat coûte souvent moins.",
+  "start": 261.77,
+  "end": 268.545
+ },
+ {
+  "i": 57,
+  "text": "Ensuite, la maintenance : environ huit cents dollars par heure.",
+  "start": 269.475,
+  "end": 272.185
+ },
+ {
+  "i": 58,
+  "text": "Cette ligne grimpe avec la taille : environ mille cinquante dollars par heure pour un jet intermédiaire, mille trois cents pour un super-intermédiaire.",
+  "start": 272.65,
+  "end": 278.95
+ },
+ {
+  "i": 59,
+  "text": "La réserve pour les moteurs : environ six cents dollars par heure.",
+  "start": 279.93,
+  "end": 282.95
+ },
+ {
+  "i": 60,
+  "text": "Les frais d'aéroport et les déplacements d'équipage : environ quatre cents dollars.",
+  "start": 283.05,
+  "end": 286.5
+ },
+ {
+  "i": 61,
+  "text": "Et quelques frais divers : environ cent dix dollars.",
+  "start": 286.92,
+  "end": 289.3
+ },
+ {
+  "i": 62,
+  "text": "Au total, environ trois mille trois cent soixante-dix dollars chaque heure de vol.",
+  "start": 289.84,
+  "end": 293.7
+ },
+ {
+  "i": 63,
+  "text": "Pour un jet intermédiaire, le total monte à environ quatre mille trois cent cinquante dollars par heure.",
+  "start": 293.8,
+  "end": 298.35
+ },
+ {
+  "i": 64,
+  "text": "Pour un super-intermédiaire, environ cinq mille deux cent quarante.",
+  "start": 298.45,
+  "end": 301.26
+ },
+ {
+  "i": 65,
+  "text": "Pour un grand jet, environ six mille six cent quarante.",
+  "start": 301.715,
+  "end": 303.89
+ },
+ {
+  "i": 66,
+  "text": "Et pour un jet à très long rayon d'action, environ huit mille huit cent soixante-cinq.",
+  "start": 304.34,
+  "end": 307.635
+ },
+ {
+  "i": 67,
+  "text": "Voyons ce que cela donne sur une année.",
+  "start": 308.28,
+  "end": 309.89
+ },
+ {
+  "i": 68,
+  "text": "Si le jet vole deux cents heures, le coût annuel dépasse un million cent soixante mille dollars.",
+  "start": 310.515,
+  "end": 315.015
+ },
+ {
+  "i": 69,
+  "text": "Pour un jet de taille intermédiaire, environ un million cinq cent mille.",
+  "start": 315.865,
+  "end": 317.61
+ },
+ {
+  "i": 70,
+  "text": "Pour un jet super-intermédiaire, environ un million huit cent mille.",
+  "start": 317.795,
+  "end": 322.325
+ },
+ {
+  "i": 71,
+  "text": "Pour un grand jet, environ deux millions quatre cent mille.",
+  "start": 322.94,
+  "end": 324.345
+ },
+ {
+  "i": 72,
+  "text": "Et pour un jet à très long rayon d'action, environ trois millions cinq cent mille dollars.",
+  "start": 324.445,
+  "end": 329.23
+ },
+ {
+  "i": 73,
+  "text": "Ce qui compte, c'est le prix de l'heure réellement payé.",
+  "start": 329.87,
+  "end": 331.91
+ },
+ {
+  "i": 74,
+  "text": "Avec cent heures de vol par an, une heure revient à environ huit mille trois cents dollars.",
+  "start": 332.49,
+  "end": 335.955
+ },
+ {
+  "i": 75,
+  "text": "Avec deux cents heures, environ cinq mille huit cent soixante-dix.",
+  "start": 336.715,
+  "end": 338.83
+ },
+ {
+  "i": 76,
+  "text": "Avec quatre cents heures, environ quatre mille six cents.",
+  "start": 338.93,
+  "end": 341.96
+ },
+ {
+  "i": 77,
+  "text": "Ce n'est pas l'avion qui est devenu moins cher : ce sont les coûts fixes qui se répartissent sur plus d'heures.",
+  "start": 342.65,
+  "end": 346.51
+ },
+ {
+  "i": 78,
+  "text": "À deux cents heures, ils représentent encore quarante à cinquante pour cent de la facture.",
+  "start": 347.18,
+  "end": 350.15
+ },
+ {
+  "i": 79,
+  "text": "Et ces chiffres ne comptent toujours pas l'achat de l'avion.",
+  "start": 350.695,
+  "end": 352.555
+ },
+ {
+  "i": 80,
+  "text": "Autrement dit, plus on vole peu, plus chaque heure coûte cher.",
+  "start": 353.225,
+  "end": 356.15
+ },
+ {
+  "i": 81,
+  "text": "C'est la règle qui décide presque tout dans ce secteur.",
+  "start": 356.58,
+  "end": 358.61
+ },
+ {
+  "i": 82,
+  "text": "Reste la ligne que presque personne ne met en avant : la perte de valeur.",
+  "start": 359.275,
+  "end": 363.31
+ },
+ {
+  "i": 83,
+  "text": "Un avion perd de la valeur chaque année, plus vite quand le marché faiblit.",
+  "start": 363.41,
+  "end": 366.78
+ },
+ {
+  "i": 84,
+  "text": "Un article diffusé par BlackJet avance qu'un jet perd environ trente-cinq pour cent de sa valeur d'origine en cinq ans.",
+  "start": 367.425,
+  "end": 372.75
+ },
+ {
+  "i": 85,
+  "text": "Cette estimation renvoie à une page que je n'ai pas pu vérifier, venant d'une entreprise qui vend des vols : prenons-la avec prudence.",
+  "start": 372.85,
+  "end": 378.315
+ },
+ {
+  "i": 86,
+  "text": "Mais faisons le calcul, juste pour voir l'ordre de grandeur.",
+  "start": 378.97,
+  "end": 380.85
+ },
+ {
+  "i": 87,
+  "text": "Trente-cinq pour cent d'un jet léger à onze millions de dollars, c'est environ trois millions huit cent mille dollars.",
+  "start": 381.46,
+  "end": 387.115
+ },
+ {
+  "i": 88,
+  "text": "Répartis sur cinq ans, cela fait environ sept cent soixante-dix mille dollars par an.",
+  "start": 387.765,
+  "end": 391.475
+ },
+ {
+  "i": 89,
+  "text": "Ce calcul est de la chaîne, pas un chiffre publié.",
+  "start": 392.08,
+  "end": 394.485
+ },
+ {
+  "i": 90,
+  "text": "Ajoutez-le aux quelque un million cent soixante mille dollars de coûts d'exploitation à deux cents heures.",
+  "start": 395.315,
+  "end": 400.125
+ },
+ {
+  "i": 91,
+  "text": "On approche alors des deux millions de dollars par an, soit environ neuf mille cinq cents dollars l'heure.",
+  "start": 400.615,
+  "end": 405.535
+ },
+ {
+  "i": 92,
+  "text": "Là encore, c'est un ordre de grandeur, pas un devis.",
+  "start": 406.24,
+  "end": 408.91
+ },
+ {
+  "i": 93,
+  "text": "Et il manque encore le coût d'opportunité : onze millions immobilisés dans un avion ne travaillent pas ailleurs.",
+  "start": 409.01,
+  "end": 414.265
+ },
+ {
+  "i": 94,
+  "text": "Il faut aussi ajouter les rénovations de la cabine, qui, selon le modèle de CRAFT, peuvent atteindre des millions de dollars sur un grand jet.",
+  "start": 414.795,
+  "end": 420.775
+ },
+ {
+  "i": 95,
+  "text": "Si posséder coûte si cher, quelles sont les alternatives ?",
+  "start": 421.685,
+  "end": 424.655
+ },
+ {
+  "i": 96,
+  "text": "La première est l'affrètement, ou charter : on loue l'avion pour un vol.",
+  "start": 425.46,
+  "end": 429.27
+ },
+ {
+  "i": 97,
+  "text": "On ne paie que le vol, sans avion ni équipage à entretenir.",
+  "start": 429.735,
+  "end": 432.485
+ },
+ {
+  "i": 98,
+  "text": "Un exemple, certes ancien, donne l'échelle.",
+  "start": 433.19,
+  "end": 435.015
+ },
+ {
+  "i": 99,
+  "text": "En deux mille vingt, le site The War Zone citait un devis de vingt et un mille dollars pour un week-end à cinq passagers, avec un Citation CJ quatre entre le nord de la Californie et Las Vegas.",
+  "start": 435.555,
+  "end": 445.3
+ },
+ {
+  "i": 100,
+  "text": "Le même voyage en première classe sur une compagnie régulière coûtait environ quinze pour cent de ce prix.",
+  "start": 445.81,
+  "end": 451.165
+ },
+ {
+  "i": 101,
+  "text": "Ce n'est donc pas un moyen de transport comme un autre : c'est un service au temps, avec un prix élevé.",
+  "start": 451.315,
+  "end": 454.94
+ },
+ {
+  "i": 102,
+  "text": "La deuxième est la carte de jet : on prépaie un nombre d'heures.",
+  "start": 455.845,
+  "end": 458.74
+ },
+ {
+  "i": 103,
+  "text": "La troisième est la propriété partagée, où l'on achète une part d'un avion.",
+  "start": 459.475,
+  "end": 462.94
+ },
+ {
+  "i": 104,
+  "text": "Selon le site Jettly, une part d'un huitième donne en général environ cent heures par an, une part d'un seizième environ cinquante.",
+  "start": 463.04,
+  "end": 469.74
+ },
+ {
+  "i": 105,
+  "text": "Les prix d'entrée des parts vont d'environ trois cent mille dollars à plus de trois millions, selon ce même site.",
+  "start": 470.445,
+  "end": 475.51
+ },
+ {
+  "i": 106,
+  "text": "Là encore, ce sont des estimations d'une entreprise qui vend ces produits, pas des tarifs officiels.",
+  "start": 475.61,
+  "end": 479.87
+ },
+ {
+  "i": 107,
+  "text": "Où se situe le point d'équilibre ?",
+  "start": 481.12,
+  "end": 482.435
+ },
+ {
+  "i": 108,
+  "text": "Selon CRAFT, en dessous de cent cinquante à deux cents heures par an, posséder coûte plus cher que l'affrètement.",
+  "start": 483.03,
+  "end": 488.315
+ },
+ {
+  "i": 109,
+  "text": "Et au-dessus de trois cents à quatre cents heures, la propriété commence à devenir rentable.",
+  "start": 488.925,
+  "end": 492.89
+ },
+ {
+  "i": 110,
+  "text": "La règle de pouce de l'association NBAA, citée par un site secondaire, donne une fourchette voisine.",
+  "start": 493.705,
+  "end": 499.03
+ },
+ {
+  "i": 111,
+  "text": "Ces sources vendent ces services : leurs seuils sont indicatifs.",
+  "start": 499.13,
+  "end": 502.025
+ },
+ {
+  "i": 112,
+  "text": "Il existe un contrepoids : beaucoup de sociétés de gestion revendent le temps libre du jet en charter, ce qui compense une partie des coûts fixes.",
+  "start": 502.765,
+  "end": 509.55
+ },
+ {
+  "i": 113,
+  "text": "Mais cela ne change pas la règle : sans beaucoup d'heures, un jet possédé est une dépense.",
+  "start": 509.65,
+  "end": 514.43
+ },
+ {
+  "i": 114,
+  "text": "Alors, qui gagne vraiment de l'argent ?",
+  "start": 515.225,
+  "end": 516.965
+ },
+ {
+  "i": 115,
+  "text": "D'abord les constructeurs : Gulfstream, Bombardier, Textron, qui vendent des avions à des dizaines de millions de dollars et gardent d'énormes carnets de commandes.",
+  "start": 517.745,
+  "end": 525.45
+ },
+ {
+  "i": 116,
+  "text": "Par exemple, Bombardier terminait deux mille vingt-cinq avec un carnet de commandes de dix-sept milliards et demi de dollars.",
+  "start": 526.09,
+  "end": 530.71
+ },
+ {
+  "i": 117,
+  "text": "Ensuite, les sociétés qui gèrent et entretiennent les avions : elles facturent des frais fixes, que l'avion vole ou non.",
+  "start": 531.47,
+  "end": 536.95
+ },
+ {
+  "i": 118,
+  "text": "Elles gagnent sur le temps libre du jet, qu'elles peuvent revendre en charter.",
+  "start": 537.05,
+  "end": 539.92
+ },
+ {
+  "i": 119,
+  "text": "Et enfin, les entreprises de vols privés : elles vendent des heures à ceux qui ne veulent pas posséder.",
+  "start": 540.765,
+  "end": 544.97
+ },
+ {
+  "i": 120,
+  "text": "Le propriétaire, lui, finance l'avion, l'équipage et le hangar, même les jours où il ne vole pas.",
+  "start": 545.725,
+  "end": 551.11
+ },
+ {
+  "i": 121,
+  "text": "Et c'est lui qui prend aussi le risque de la revente, sur un marché qui peut baisser.",
+  "start": 551.21,
+  "end": 554.045
+ },
+ {
+  "i": 122,
+  "text": "Retenons quatre réflexes.",
+  "start": 554.665,
+  "end": 555.95
+ },
+ {
+  "i": 123,
+  "text": "Un : ne regardez jamais le prix d'achat seul.",
+  "start": 556.58,
+  "end": 558.82
+ },
+ {
+  "i": 124,
+  "text": "Un jet à onze millions coûte aussi plusieurs centaines de milliers de dollars par an avant son premier vol.",
+  "start": 559.36,
+  "end": 564.68
+ },
+ {
+  "i": 125,
+  "text": "Deux : regardez le taux d'utilisation.",
+  "start": 564.845,
+  "end": 566.27
+ },
+ {
+  "i": 126,
+  "text": "Plus un actif reste inutilisé, plus chaque usage revient cher.",
+  "start": 566.86,
+  "end": 569.815
+ },
+ {
+  "i": 127,
+  "text": "Trois : demandez qui publie le chiffre.",
+  "start": 570.55,
+  "end": 572.565
+ },
+ {
+  "i": 128,
+  "text": "Dans ce sujet, presque toutes les sources vendent des vols ou des avions, et je vous ai dit lesquelles.",
+  "start": 573.145,
+  "end": 577.105
+ },
+ {
+  "i": 129,
+  "text": "Quatre : comptez ce que l'argent immobilisé aurait pu rapporter ailleurs.",
+  "start": 577.745,
+  "end": 580.64
+ },
+ {
+  "i": 130,
+  "text": "En résumé : un jet privé est une machine à coûts fixes, qui ne devient raisonnable qu'avec beaucoup d'heures de vol.",
+  "start": 581.23,
+  "end": 587.065
+ },
+ {
+  "i": 131,
+  "text": "Et vous, posséder un jet privé, ça vous paraît un luxe raisonnable ou une dépense qui ne se justifie jamais ?",
+  "start": 587.535,
+  "end": 592.74
+ },
+ {
+  "i": 132,
+  "text": "Dites-le-moi en commentaire.",
+  "start": 593.15,
+  "end": 594.43
+ },
+ {
+  "i": 133,
+  "text": "Abonnez-vous à Decrypt Business pour comprendre l'économie en quelques minutes.",
+  "start": 594.53,
+  "end": 598.22
+ }
+]
