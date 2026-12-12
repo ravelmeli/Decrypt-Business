@@ -530,5 +530,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "bf270e07-9835-4ae5-875c-66feb3d7b063",
+      "completedAt": 1797089291867,
+      "output": "/home/user/Decrypt-Business/shorts/decharge-economie/out/decharge-economie-v1.mp4",
+      "status": "completed",
+      "revision": "0cf89966-c109-4f93-8a5b-4360f445bc82"
+    },
+    "retainedRevisions": [
+      "0cf89966-c109-4f93-8a5b-4360f445bc82"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
