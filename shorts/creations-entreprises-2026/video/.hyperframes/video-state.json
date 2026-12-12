@@ -1,0 +1,573 @@
+{
+  "version": 1,
+  "historyId": "1ee5bbc3-00f4-4e96-96d5-f8f199308ce8",
+  "currentRevision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+  "pendingChanges": false,
+  "files": {
+    "AGENTS.md": {
+      "hash": "1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/1d/1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5"
+    },
+    "CLAUDE.md": {
+      "hash": "1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/1d/1d4f0c8ca2507b94fd7c9df709fff01416adbd51a0f922b9d6ed2f40129147d5"
+    },
+    "assets/beats.js": {
+      "hash": "ac9ff5c31ad795bacdceb51d5d80b49077f4cfd7daab017512345c096f4c789d",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/ac/ac9ff5c31ad795bacdceb51d5d80b49077f4cfd7daab017512345c096f4c789d"
+    },
+    "assets/beats.json": {
+      "hash": "a7b89b8e9705b57e4ba6c93ab311e454e1fe3682fd789794e95c47bde2691916",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/a7/a7b89b8e9705b57e4ba6c93ab311e454e1fe3682fd789794e95c47bde2691916"
+    },
+    "assets/fonts/Inter-Black.otf": {
+      "hash": "1dc81aa64047bfb4246ece435105ec85944f575744d6d850ab7a287fe6b640e7",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/1d/1dc81aa64047bfb4246ece435105ec85944f575744d6d850ab7a287fe6b640e7"
+    },
+    "assets/gsap.min.js": {
+      "hash": "c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/c1/c174bfce53a729418d57a8ad8625e7247c793a22fef8e2851e3cfa3de9cd8280"
+    },
+    "assets/models/CREDITS.md": {
+      "hash": "1a25ae173738433f723c26657f3a541011601c6de98cbc04f11a603d9aaa9a5a",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/1a/1a25ae173738433f723c26657f3a541011601c6de98cbc04f11a603d9aaa9a5a"
+    },
+    "assets/sfx/whoosh-short.mp3": {
+      "hash": "c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/c2/c2efd9d902a59bf9ec5019035d7deadd17762136896b6e3cb6dd99ea50997a30"
+    },
+    "assets/tex/plaster_grey_04_diff.jpg": {
+      "hash": "e78df7d6e762fe767634278e14316564e0d4510031986239458994ec9fc5410d",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/e7/e78df7d6e762fe767634278e14316564e0d4510031986239458994ec9fc5410d"
+    },
+    "assets/tex/plaster_grey_04_nor.jpg": {
+      "hash": "9d0eb5299f797c07eb841737eb7164755a2c8a2363540e175a76188a2aa5a2dc",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/9d/9d0eb5299f797c07eb841737eb7164755a2c8a2363540e175a76188a2aa5a2dc"
+    },
+    "assets/tex/plaster_grey_04_rough.jpg": {
+      "hash": "0d8cc6216ac3dc9dc4339cb17a08d249f7341961f432ae1451c35cdff222869b",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/0d/0d8cc6216ac3dc9dc4339cb17a08d249f7341961f432ae1451c35cdff222869b"
+    },
+    "assets/tex/smooth_concrete_floor_nor.jpg": {
+      "hash": "588bdbcc16b8dfa2869a2c154c076a419abb8ed83284691c2dffdddfcf20cc0c",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/58/588bdbcc16b8dfa2869a2c154c076a419abb8ed83284691c2dffdddfcf20cc0c"
+    },
+    "assets/tex/smooth_concrete_floor_rough.jpg": {
+      "hash": "89082ede1efd3a60fd600a49e381a5822c89ee3bf75456ad883b3057190042a5",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/89/89082ede1efd3a60fd600a49e381a5822c89ee3bf75456ad883b3057190042a5"
+    },
+    "assets/three/addons/environments/RoomEnvironment.js": {
+      "hash": "c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/c2/c20f0b4677f6128a138d7152b85cbef9091f4f45cdfa05adca04d40c1697c7ae"
+    },
+    "assets/three/addons/geometries/RoundedBoxGeometry.js": {
+      "hash": "c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/c1/c1b7c9bd2cddff2e3f3a0723f618a3d364a47450e3d25771d21faed88410bec8"
+    },
+    "assets/three/addons/loaders/GLTFLoader.js": {
+      "hash": "a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/a2/a2d45c28c56774cc789b99154e914c34db3197f9ea2b89fee27600cc2509b14f"
+    },
+    "assets/three/addons/utils/BufferGeometryUtils.js": {
+      "hash": "fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/fd/fda7e946b8e0b5ab39b779206589e7a1079a22eb24efb89d7223e03fdfb1f751"
+    },
+    "assets/three/addons/utils/SkeletonUtils.js": {
+      "hash": "0761b1e003917b215d25dd81439d854b36034b5a57ce84c2cfe3b02428d7b253",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/07/0761b1e003917b215d25dd81439d854b36034b5a57ce84c2cfe3b02428d7b253"
+    },
+    "assets/three/three.module.js": {
+      "hash": "1bb0b770bac5da2b59b21aa5fff4c547eeb864d4e408e4c36fbc6ced1dce0e9e",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/1b/1bb0b770bac5da2b59b21aa5fff4c547eeb864d4e408e4c36fbc6ced1dce0e9e"
+    },
+    "assets/words.js": {
+      "hash": "269d30d5680ca29a9ea550898b47ddb20a49f9a1402c1abb1b2a0ace4e8cc8d1",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/26/269d30d5680ca29a9ea550898b47ddb20a49f9a1402c1abb1b2a0ace4e8cc8d1"
+    },
+    "cta.js": {
+      "hash": "0ec58cc68a5b90790754c4d36c30e2dcb53c84a9e09b74d843c9c909727ff632",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/0e/0ec58cc68a5b90790754c4d36c30e2dcb53c84a9e09b74d843c9c909727ff632"
+    },
+    "engine.js": {
+      "hash": "ce542da94ae49fc67b8932b2968b55dfa13f3153c72b0c9c1c5ff89142db50d1",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/ce/ce542da94ae49fc67b8932b2968b55dfa13f3153c72b0c9c1c5ff89142db50d1"
+    },
+    "helpers.js": {
+      "hash": "a61740ab4d1a8ac03463a930b4d057ce6713e589d842b3899af4c754856d963d",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/a6/a61740ab4d1a8ac03463a930b4d057ce6713e589d842b3899af4c754856d963d"
+    },
+    "hyperframes.json": {
+      "hash": "ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/ad/ad5dadeef78a520800a9e5cdd27a92ff5ac37f11b6a07f611b6b52b9f8c79a17"
+    },
+    "index.html": {
+      "hash": "873a46381a688a752d8091a6e4b60dee07e779963bad9af68a32641de424b6c4",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/87/873a46381a688a752d8091a6e4b60dee07e779963bad9af68a32641de424b6c4"
+    },
+    "meta.json": {
+      "hash": "8b4bce7cbf1eca95e2feca5aa02f13aaa2ca6b766b1e832311514c8b89ddceb5",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/8b/8b4bce7cbf1eca95e2feca5aa02f13aaa2ca6b766b1e832311514c8b89ddceb5"
+    },
+    "package.json": {
+      "hash": "e5ae28c7fdadaf9a1c7887a9b481b49712531d6de5c5fc2bf25a33dff0214be2",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/e5/e5ae28c7fdadaf9a1c7887a9b481b49712531d6de5c5fc2bf25a33dff0214be2"
+    },
+    "scenes.js": {
+      "hash": "7a9f5f16fdef8b27315d882010bfdb7ab43fe6e1681c4d20db91c75b4be36299",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/7a/7a9f5f16fdef8b27315d882010bfdb7ab43fe6e1681c4d20db91c75b4be36299"
+    },
+    "tail.js": {
+      "hash": "691fda64961ef59c1845504bcfd847aecf9d332d853cd9981136931293a6d998",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/69/691fda64961ef59c1845504bcfd847aecf9d332d853cd9981136931293a6d998"
+    },
+    "world.js": {
+      "hash": "b38d0aa680604770a41e29099d3d24425707f47ce71534487f5b14aa813f918f",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/b3/b38d0aa680604770a41e29099d3d24425707f47ce71534487f5b14aa813f918f"
+    },
+    "world_head.js": {
+      "hash": "dd9e4669c6f310850e6cefdf0c2905a67f624f8371f2394d65f4c20fde58e6cb",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/dd/dd9e4669c6f310850e6cefdf0c2905a67f624f8371f2394d65f4c20fde58e6cb"
+    },
+    "assets/mix.wav": {
+      "hash": "6480a2aea423bc00bd780acba40faa0706618eddfaeaeb06b333e36b889ef1aa",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/64/6480a2aea423bc00bd780acba40faa0706618eddfaeaeb06b333e36b889ef1aa"
+    },
+    "assets/three/three.core.js": {
+      "hash": "03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631",
+      "content": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/03/03fb6e9fa08628385a9096948593251ae473239c7039496d7c280cba73d84631"
+    }
+  },
+  "revisions": {
+    "66e579c5-649e-4ad4-8b4b-6283cf636a6d": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1797077311409,
+      "endedAt": 1797077311695,
+      "files": {
+        "index.html": {
+          "before": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/ff/fff2ee4cc8364059558f1e7a04208ba94399841fbce039b013ba56ccd922921c",
+          "after": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/87/873a46381a688a752d8091a6e4b60dee07e779963bad9af68a32641de424b6c4"
+        },
+        "tail.js": {
+          "before": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/0d/0df7648282aef6b470f1e47f6c553811b39e2c3162dcb4f47c00e23ff1274ab0",
+          "after": "/root/.cache/hyperframes/history/1ee5bbc3-00f4-4e96-96d5-f8f199308ce8/blobs/69/691fda64961ef59c1845504bcfd847aecf9d332d853cd9981136931293a6d998"
+        }
+      }
+    }
+  },
+  "checks": {
+    "latest": {
+      "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+      "id": "1f04e34f-48df-40cf-9a8d-ca9ae359d2cd"
+    },
+    "revisions": {
+      "66e579c5-649e-4ad4-8b4b-6283cf636a6d": [
+        {
+          "id": "1f04e34f-48df-40cf-9a8d-ca9ae359d2cd",
+          "scope": "project",
+          "report": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/checks/1f04e34f-48df-40cf-9a8d-ca9ae359d2cd.json",
+          "metadata": {
+            "ok": true,
+            "browserSkipped": false,
+            "options": {
+              "samples": 9,
+              "atTransitions": false,
+              "maxIssues": 80,
+              "collapseStatic": true,
+              "tolerance": 2,
+              "timeout": 3000,
+              "contrast": true,
+              "strict": false,
+              "snapshots": false,
+              "browserGpuMode": "auto"
+            }
+          },
+          "createdAt": 1797077348047,
+          "contentHash": "0af74615c8e2af1f64e6ae59228e1f5f71f7ef02f129c75c9e95cd74ff057649",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": [
+      {
+        "id": "3a80829b-2dfb-4082-8ea0-cf5652f8d64b",
+        "scope": "project",
+        "report": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/checks/3a80829b-2dfb-4082-8ea0-cf5652f8d64b.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 3000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto"
+          }
+        },
+        "createdAt": 1797077278891,
+        "contentHash": "76a155235d54f09dc77d9fdac8f939b63a309ec23eaf3c865e5fadf364a96cda",
+        "revision": null,
+        "inputFingerprint": "83f2b91e9017c6b4668e655dfc12d1b9e7e2f5e1e586a3e4239cfa4fef14d61c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      },
+      {
+        "id": "be566845-9426-46a9-972e-15430f51f58d",
+        "scope": "project",
+        "report": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/checks/be566845-9426-46a9-972e-15430f51f58d.json",
+        "metadata": {
+          "ok": false,
+          "browserSkipped": false,
+          "options": {
+            "samples": 9,
+            "atTransitions": false,
+            "maxIssues": 80,
+            "collapseStatic": true,
+            "tolerance": 2,
+            "timeout": 3000,
+            "contrast": true,
+            "strict": false,
+            "snapshots": false,
+            "browserGpuMode": "auto"
+          }
+        },
+        "createdAt": 1797077297440,
+        "contentHash": "d39c149b1b043ee3a1476fd4f84eaee61362b43a2c258cd2e54692499067265c",
+        "revision": null,
+        "inputFingerprint": "83f2b91e9017c6b4668e655dfc12d1b9e7e2f5e1e586a3e4239cfa4fef14d61c",
+        "inputScope": "local-project-files",
+        "attribution": "unversioned"
+      }
+    ]
+  },
+  "snapshots": {
+    "latest": {
+      "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+      "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-13"
+    },
+    "revisions": {
+      "66e579c5-649e-4ad4-8b4b-6283cf636a6d": [
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-0",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-00-at-3s.png",
+          "time": 3,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "912435c7b7a6e7c2cbb2543c89ce2dbccd9a27e74bf9c0b26bacfb38ca14fd89",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-1",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-01-at-10s.png",
+          "time": 10,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "e43d6ebe141ccd39e779ce790d431fb6748a7bc165f9d183ba5481b1698d9d7f",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-2",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-02-at-16s.png",
+          "time": 16,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "b426b73627d0f3ecdc789f098a80c628b5f50a23833e397a1d526971098d74dd",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-3",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-03-at-23s.png",
+          "time": 23,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "c92fbebc3eff263d24f92901d40e275b40c416ef57783991f247d94f20cd7abf",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-4",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-04-at-28s.png",
+          "time": 28,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "2077e82277abed75d7b4cd5d4ce9766f6b32232d3ddd7fad0d655331d570124f",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-5",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-05-at-34s.png",
+          "time": 34,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "86a0bb2a4a513c9df76e81a83eb4d2b3569d6886a7e603bf250fbee6918b76df",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-6",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-06-at-40s.png",
+          "time": 40,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "7b1f617042026de42dcc61c8573250c622381a0799a63c77024262b8bbba42c9",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-7",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-07-at-46s.png",
+          "time": 46,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "ddb121361773d3e5af39451518fb286e0557eb9d557bb2bb700c05ee0bac061a",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-8",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-08-at-51s.png",
+          "time": 51,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "249af3e05d094d0da57e4f21798b488cf29d99f3b7c8e8d300e8ad6a26ab984a",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-9",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-09-at-55s.png",
+          "time": 55,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "f53f4c718de522b81941321d6adf34251c5e46515d27d979615bff496d41b247",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-10",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-10-at-60s.png",
+          "time": 60,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "7bb8b7d6382788667b98334649043b994915aa833939f2a22d83d38076020196",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-11",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-11-at-66s.png",
+          "time": 66,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "80ee24d5aa1be408383c7dc002599c7f12dabe5d10c3e7e17380ea366707901e",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-12",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-12-at-73s.png",
+          "time": 73,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "6110da9b85c3f9acd8af3fc823c5759c4ebb443e3f2c6c327766977a862ac516",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        },
+        {
+          "scope": "full",
+          "id": "f64f8c7d-c3b1-4899-8d59-912431e088d0-13",
+          "image": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/video/.hyperframes/artifacts/snapshots/9e2fc455-535c-43d6-97fa-abf3ca983daa/frame-13-at-75.786s.png",
+          "time": 75.786,
+          "metadata": {
+            "width": 1080,
+            "height": 1920,
+            "zoomScale": 1,
+            "browserGpuMode": "auto",
+            "warnings": [
+              "Render readiness timed out"
+            ],
+            "partial": true
+          },
+          "createdAt": 1797077407266,
+          "contentHash": "06dfa0ae00111d3fc92703cf894f76bef068d1cb6999e5a8baa1a9a52c404912",
+          "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d",
+          "inputFingerprint": "f12b752db8322a2676e2a06b75c33710094a442c38fe79e61fe4371a5ac09c69",
+          "inputScope": "local-project-files",
+          "attribution": "recorded-revision"
+        }
+      ]
+    },
+    "unversioned": []
+  }
+}

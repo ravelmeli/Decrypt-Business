@@ -1,0 +1,1703 @@
+[
+{
+"line": 0,
+"t": "Une",
+"s": 0.005,
+"e": 0.175,
+"matched": true
+},
+{
+"line": 0,
+"t": "décharge",
+"s": 0.175,
+"e": 0.765,
+"matched": true
+},
+{
+"line": 0,
+"t": "est",
+"s": 0.765,
+"e": 0.885,
+"matched": true
+},
+{
+"line": 0,
+"t": "payée",
+"s": 0.885,
+"e": 1.17,
+"matched": true
+},
+{
+"line": 0,
+"t": "pour",
+"s": 1.17,
+"e": 1.445,
+"matched": true
+},
+{
+"line": 0,
+"t": "recevoir",
+"s": 1.445,
+"e": 1.914,
+"matched": true
+},
+{
+"line": 0,
+"t": "vos",
+"s": 1.914,
+"e": 2.175,
+"matched": true
+},
+{
+"line": 0,
+"t": "déchets,",
+"s": 2.175,
+"e": 2.93,
+"matched": true
+},
+{
+"line": 0,
+"t": "puis",
+"s": 2.93,
+"e": 3.05,
+"matched": true
+},
+{
+"line": 0,
+"t": "elle",
+"s": 3.05,
+"e": 3.226,
+"matched": true
+},
+{
+"line": 0,
+"t": "peut",
+"s": 3.226,
+"e": 3.489,
+"matched": true
+},
+{
+"line": 0,
+"t": "revendre",
+"s": 3.489,
+"e": 4.13,
+"matched": true
+},
+{
+"line": 0,
+"t": "le",
+"s": 4.13,
+"e": 4.265,
+"matched": true
+},
+{
+"line": 0,
+"t": "gaz",
+"s": 4.265,
+"e": 4.385,
+"matched": true
+},
+{
+"line": 0,
+"t": "qu'ils",
+"s": 4.385,
+"e": 4.506,
+"matched": false
+},
+{
+"line": 0,
+"t": "produisent.",
+"s": 4.506,
+"e": 4.67,
+"matched": false
+},
+{
+"line": 1,
+"t": "Mais",
+"s": 5.275,
+"e": 5.43,
+"matched": true
+},
+{
+"line": 1,
+"t": "chaque",
+"s": 5.43,
+"e": 5.73,
+"matched": true
+},
+{
+"line": 1,
+"t": "tonne",
+"s": 5.73,
+"e": 5.909,
+"matched": true
+},
+{
+"line": 1,
+"t": "enfouie",
+"s": 5.909,
+"e": 6.185,
+"matched": true
+},
+{
+"line": 1,
+"t": "en",
+"s": 6.185,
+"e": 6.318,
+"matched": true
+},
+{
+"line": 1,
+"t": "France",
+"s": 6.318,
+"e": 6.495,
+"matched": true
+},
+{
+"line": 1,
+"t": "est",
+"s": 6.495,
+"e": 6.895,
+"matched": true
+},
+{
+"line": 1,
+"t": "aussi",
+"s": 6.895,
+"e": 7.1,
+"matched": true
+},
+{
+"line": 1,
+"t": "taxée",
+"s": 7.1,
+"e": 7.425,
+"matched": true
+},
+{
+"line": 1,
+"t": ":",
+"s": 7.425,
+"e": 7.765,
+"matched": false
+},
+{
+"line": 1,
+"t": "sur",
+"s": 7.765,
+"e": 7.935,
+"matched": true
+},
+{
+"line": 1,
+"t": "le",
+"s": 7.935,
+"e": 8.105,
+"matched": true
+},
+{
+"line": 1,
+"t": "stockage,",
+"s": 8.105,
+"e": 9.12,
+"matched": true
+},
+{
+"line": 1,
+"t": "la",
+"s": 9.12,
+"e": 9.42,
+"matched": true
+},
+{
+"line": 1,
+"t": "taxe",
+"s": 9.42,
+"e": 9.54,
+"matched": true
+},
+{
+"line": 1,
+"t": "générale",
+"s": 9.54,
+"e": 9.972,
+"matched": true
+},
+{
+"line": 1,
+"t": "sur",
+"s": 9.972,
+"e": 10.225,
+"matched": true
+},
+{
+"line": 1,
+"t": "les",
+"s": 10.225,
+"e": 10.345,
+"matched": true
+},
+{
+"line": 1,
+"t": "activités",
+"s": 10.345,
+"e": 10.795,
+"matched": true
+},
+{
+"line": 1,
+"t": "polluantes",
+"s": 10.795,
+"e": 11.365,
+"matched": true
+},
+{
+"line": 1,
+"t": "était",
+"s": 11.365,
+"e": 11.595,
+"matched": true
+},
+{
+"line": 1,
+"t": "de",
+"s": 11.595,
+"e": 11.929,
+"matched": true
+},
+{
+"line": 1,
+"t": "soixante-cinq",
+"s": 11.929,
+"e": 12.26,
+"matched": false
+},
+{
+"line": 1,
+"t": "euros",
+"s": 12.26,
+"e": 12.445,
+"matched": true
+},
+{
+"line": 1,
+"t": "par",
+"s": 12.445,
+"e": 12.595,
+"matched": true
+},
+{
+"line": 1,
+"t": "tonne",
+"s": 12.595,
+"e": 12.81,
+"matched": true
+},
+{
+"line": 1,
+"t": "en",
+"s": 12.81,
+"e": 13.205,
+"matched": true
+},
+{
+"line": 1,
+"t": "deux",
+"s": 13.205,
+"e": 13.436,
+"matched": false
+},
+{
+"line": 1,
+"t": "mille",
+"s": 13.436,
+"e": 13.78,
+"matched": false
+},
+{
+"line": 1,
+"t": "vingt-cinq.",
+"s": 13.78,
+"e": 13.985,
+"matched": false
+},
+{
+"line": 2,
+"t": "Cette",
+"s": 14.635,
+"e": 14.755,
+"matched": false
+},
+{
+"line": 2,
+"t": "taxe",
+"s": 14.755,
+"e": 14.875,
+"matched": true
+},
+{
+"line": 2,
+"t": "est",
+"s": 14.875,
+"e": 14.995,
+"matched": true
+},
+{
+"line": 2,
+"t": "indexée",
+"s": 14.995,
+"e": 15.115,
+"matched": true
+},
+{
+"line": 2,
+"t": "sur",
+"s": 15.115,
+"e": 15.405,
+"matched": true
+},
+{
+"line": 2,
+"t": "l'inflation",
+"s": 15.405,
+"e": 15.865,
+"matched": true
+},
+{
+"line": 2,
+"t": "depuis",
+"s": 15.865,
+"e": 16.224,
+"matched": true
+},
+{
+"line": 2,
+"t": "le",
+"s": 16.224,
+"e": 16.36,
+"matched": true
+},
+{
+"line": 2,
+"t": "premier",
+"s": 16.36,
+"e": 16.58,
+"matched": false
+},
+{
+"line": 2,
+"t": "janvier",
+"s": 16.58,
+"e": 16.856,
+"matched": true
+},
+{
+"line": 2,
+"t": "deux",
+"s": 16.856,
+"e": 17.164,
+"matched": false
+},
+{
+"line": 2,
+"t": "mille",
+"s": 17.164,
+"e": 17.51,
+"matched": false
+},
+{
+"line": 2,
+"t": "vingt-six.",
+"s": 17.51,
+"e": 17.78,
+"matched": false
+},
+{
+"line": 3,
+"t": "Côté",
+"s": 18.49,
+"e": 18.61,
+"matched": false
+},
+{
+"line": 3,
+"t": "coût,",
+"s": 18.61,
+"e": 19.205,
+"matched": true
+},
+{
+"line": 3,
+"t": "l'Ademe",
+"s": 19.205,
+"e": 19.794,
+"matched": false
+},
+{
+"line": 3,
+"t": "donne",
+"s": 19.794,
+"e": 19.98,
+"matched": true
+},
+{
+"line": 3,
+"t": "un",
+"s": 19.98,
+"e": 20.1,
+"matched": true
+},
+{
+"line": 3,
+"t": "coût",
+"s": 20.1,
+"e": 20.235,
+"matched": true
+},
+{
+"line": 3,
+"t": "moyen",
+"s": 20.235,
+"e": 20.539,
+"matched": true
+},
+{
+"line": 3,
+"t": "d'environ",
+"s": 20.539,
+"e": 20.86,
+"matched": true
+},
+{
+"line": 3,
+"t": "cent",
+"s": 20.86,
+"e": 21.18,
+"matched": false
+},
+{
+"line": 3,
+"t": "vingt-deux",
+"s": 21.18,
+"e": 21.5,
+"matched": false
+},
+{
+"line": 3,
+"t": "euros",
+"s": 21.5,
+"e": 21.805,
+"matched": true
+},
+{
+"line": 3,
+"t": "par",
+"s": 21.805,
+"e": 22.005,
+"matched": true
+},
+{
+"line": 3,
+"t": "tonne",
+"s": 22.005,
+"e": 22.187,
+"matched": true
+},
+{
+"line": 3,
+"t": "pour",
+"s": 22.187,
+"e": 22.55,
+"matched": true
+},
+{
+"line": 3,
+"t": "enfouir",
+"s": 22.55,
+"e": 22.834,
+"matched": true
+},
+{
+"line": 3,
+"t": "des",
+"s": 22.834,
+"e": 22.954,
+"matched": true
+},
+{
+"line": 3,
+"t": "déchets",
+"s": 22.954,
+"e": 23.314,
+"matched": true
+},
+{
+"line": 3,
+"t": "ménagers,",
+"s": 23.314,
+"e": 23.825,
+"matched": true
+},
+{
+"line": 3,
+"t": "d'après",
+"s": 23.825,
+"e": 24.07,
+"matched": true
+},
+{
+"line": 3,
+"t": "une",
+"s": 24.07,
+"e": 24.375,
+"matched": true
+},
+{
+"line": 3,
+"t": "étude",
+"s": 24.375,
+"e": 24.52,
+"matched": true
+},
+{
+"line": 3,
+"t": "de",
+"s": 24.52,
+"e": 24.64,
+"matched": true
+},
+{
+"line": 3,
+"t": "deux",
+"s": 24.64,
+"e": 24.985,
+"matched": false
+},
+{
+"line": 3,
+"t": "mille",
+"s": 24.985,
+"e": 25.22,
+"matched": false
+},
+{
+"line": 3,
+"t": "vingt-cinq",
+"s": 25.22,
+"e": 25.365,
+"matched": false
+},
+{
+"line": 3,
+"t": "rapportée",
+"s": 25.365,
+"e": 25.74,
+"matched": true
+},
+{
+"line": 3,
+"t": "par",
+"s": 25.74,
+"e": 25.913,
+"matched": true
+},
+{
+"line": 3,
+"t": "Waga",
+"s": 25.913,
+"e": 26.105,
+"matched": true
+},
+{
+"line": 3,
+"t": "Energy.",
+"s": 26.105,
+"e": 26.56,
+"matched": true
+},
+{
+"line": 4,
+"t": "En",
+"s": 27.115,
+"e": 27.235,
+"matched": false
+},
+{
+"line": 4,
+"t": "comparaison,",
+"s": 27.235,
+"e": 27.355,
+"matched": false
+},
+{
+"line": 4,
+"t": "l'incinération",
+"s": 27.355,
+"e": 27.809,
+"matched": true
+},
+{
+"line": 4,
+"t": "coûterait",
+"s": 27.809,
+"e": 28.123,
+"matched": true
+},
+{
+"line": 4,
+"t": "cent",
+"s": 28.123,
+"e": 28.45,
+"matched": false
+},
+{
+"line": 4,
+"t": "six",
+"s": 28.45,
+"e": 28.675,
+"matched": false
+},
+{
+"line": 4,
+"t": "euros",
+"s": 28.675,
+"e": 28.965,
+"matched": true
+},
+{
+"line": 4,
+"t": "la",
+"s": 28.965,
+"e": 29.085,
+"matched": true
+},
+{
+"line": 4,
+"t": "tonne.",
+"s": 29.085,
+"e": 29.74,
+"matched": true
+},
+{
+"line": 5,
+"t": "Alors,",
+"s": 30.56,
+"e": 30.68,
+"matched": false
+},
+{
+"line": 5,
+"t": "où",
+"s": 30.68,
+"e": 30.8,
+"matched": false
+},
+{
+"line": 5,
+"t": "est",
+"s": 30.8,
+"e": 30.92,
+"matched": true
+},
+{
+"line": 5,
+"t": "le",
+"s": 30.92,
+"e": 31.04,
+"matched": true
+},
+{
+"line": 5,
+"t": "revenu",
+"s": 31.04,
+"e": 31.326,
+"matched": true
+},
+{
+"line": 5,
+"t": "?",
+"s": 31.326,
+"e": 31.69,
+"matched": false
+},
+{
+"line": 5,
+"t": "Dans",
+"s": 31.69,
+"e": 32.06,
+"matched": true
+},
+{
+"line": 5,
+"t": "les",
+"s": 32.06,
+"e": 32.195,
+"matched": true
+},
+{
+"line": 5,
+"t": "déchets",
+"s": 32.195,
+"e": 32.712,
+"matched": true
+},
+{
+"line": 5,
+"t": "enfouis,",
+"s": 32.712,
+"e": 33.294,
+"matched": true
+},
+{
+"line": 5,
+"t": "la",
+"s": 33.294,
+"e": 33.414,
+"matched": true
+},
+{
+"line": 5,
+"t": "matière",
+"s": 33.414,
+"e": 33.83,
+"matched": true
+},
+{
+"line": 5,
+"t": "organique",
+"s": 33.83,
+"e": 34.05,
+"matched": true
+},
+{
+"line": 5,
+"t": "se",
+"s": 34.05,
+"e": 34.175,
+"matched": true
+},
+{
+"line": 5,
+"t": "décompose",
+"s": 34.175,
+"e": 34.705,
+"matched": true
+},
+{
+"line": 5,
+"t": "et",
+"s": 34.705,
+"e": 34.939,
+"matched": true
+},
+{
+"line": 5,
+"t": "produit",
+"s": 34.939,
+"e": 35.345,
+"matched": true
+},
+{
+"line": 5,
+"t": "du",
+"s": 35.345,
+"e": 35.531,
+"matched": true
+},
+{
+"line": 5,
+"t": "biogaz,",
+"s": 35.531,
+"e": 36.057,
+"matched": true
+},
+{
+"line": 5,
+"t": "riche",
+"s": 36.057,
+"e": 36.489,
+"matched": true
+},
+{
+"line": 5,
+"t": "en",
+"s": 36.489,
+"e": 36.609,
+"matched": true
+},
+{
+"line": 5,
+"t": "méthane.",
+"s": 36.609,
+"e": 37.175,
+"matched": true
+},
+{
+"line": 6,
+"t": "Cette",
+"s": 37.79,
+"e": 37.91,
+"matched": false
+},
+{
+"line": 6,
+"t": "production",
+"s": 37.91,
+"e": 38.477,
+"matched": true
+},
+{
+"line": 6,
+"t": "démarre",
+"s": 38.477,
+"e": 38.82,
+"matched": true
+},
+{
+"line": 6,
+"t": "six",
+"s": 38.82,
+"e": 39.145,
+"matched": false
+},
+{
+"line": 6,
+"t": "à",
+"s": 39.145,
+"e": 39.347,
+"matched": true
+},
+{
+"line": 6,
+"t": "douze",
+"s": 39.347,
+"e": 39.53,
+"matched": false
+},
+{
+"line": 6,
+"t": "mois",
+"s": 39.53,
+"e": 39.75,
+"matched": true
+},
+{
+"line": 6,
+"t": "après",
+"s": 39.75,
+"e": 39.93,
+"matched": true
+},
+{
+"line": 6,
+"t": "l'enfouissement,",
+"s": 39.93,
+"e": 40.845,
+"matched": true
+},
+{
+"line": 6,
+"t": "puis",
+"s": 40.845,
+"e": 40.99,
+"matched": true
+},
+{
+"line": 6,
+"t": "diminue",
+"s": 40.99,
+"e": 41.318,
+"matched": true
+},
+{
+"line": 6,
+"t": "sur",
+"s": 41.318,
+"e": 41.45,
+"matched": true
+},
+{
+"line": 6,
+"t": "trente",
+"s": 41.45,
+"e": 41.615,
+"matched": false
+},
+{
+"line": 6,
+"t": "à",
+"s": 41.615,
+"e": 41.89,
+"matched": true
+},
+{
+"line": 6,
+"t": "cinquante",
+"s": 41.89,
+"e": 42.185,
+"matched": false
+},
+{
+"line": 6,
+"t": "ans,",
+"s": 42.185,
+"e": 42.35,
+"matched": true
+},
+{
+"line": 6,
+"t": "selon",
+"s": 42.35,
+"e": 42.505,
+"matched": true
+},
+{
+"line": 6,
+"t": "une",
+"s": 42.505,
+"e": 42.73,
+"matched": true
+},
+{
+"line": 6,
+"t": "source",
+"s": 42.73,
+"e": 43.005,
+"matched": true
+},
+{
+"line": 6,
+"t": "académique.",
+"s": 43.005,
+"e": 43.715,
+"matched": true
+},
+{
+"line": 7,
+"t": "Capté,",
+"s": 44.47,
+"e": 44.59,
+"matched": false
+},
+{
+"line": 7,
+"t": "ce",
+"s": 44.59,
+"e": 44.71,
+"matched": true
+},
+{
+"line": 7,
+"t": "gaz",
+"s": 44.71,
+"e": 44.83,
+"matched": true
+},
+{
+"line": 7,
+"t": "peut",
+"s": 44.83,
+"e": 44.95,
+"matched": true
+},
+{
+"line": 7,
+"t": "produire",
+"s": 44.95,
+"e": 45.365,
+"matched": true
+},
+{
+"line": 7,
+"t": "de",
+"s": 45.365,
+"e": 45.485,
+"matched": true
+},
+{
+"line": 7,
+"t": "l'énergie,",
+"s": 45.485,
+"e": 45.989,
+"matched": true
+},
+{
+"line": 7,
+"t": "donc",
+"s": 45.989,
+"e": 46.109,
+"matched": true
+},
+{
+"line": 7,
+"t": "un",
+"s": 46.109,
+"e": 46.39,
+"matched": true
+},
+{
+"line": 7,
+"t": "second",
+"s": 46.39,
+"e": 46.565,
+"matched": true
+},
+{
+"line": 7,
+"t": "revenu.",
+"s": 46.565,
+"e": 47.45,
+"matched": true
+},
+{
+"line": 8,
+"t": "Depuis",
+"s": 48.215,
+"e": 48.58,
+"matched": false
+},
+{
+"line": 8,
+"t": "deux",
+"s": 48.58,
+"e": 48.825,
+"matched": false
+},
+{
+"line": 8,
+"t": "mille",
+"s": 48.825,
+"e": 48.945,
+"matched": false
+},
+{
+"line": 8,
+"t": "vingt-cinq,",
+"s": 48.945,
+"e": 49.21,
+"matched": false
+},
+{
+"line": 8,
+"t": "le",
+"s": 49.21,
+"e": 49.33,
+"matched": true
+},
+{
+"line": 8,
+"t": "tarif",
+"s": 49.33,
+"e": 49.615,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 49.615,
+"e": 49.74,
+"matched": true
+},
+{
+"line": 8,
+"t": "la",
+"s": 49.74,
+"e": 49.86,
+"matched": true
+},
+{
+"line": 8,
+"t": "taxe",
+"s": 49.86,
+"e": 50.009,
+"matched": true
+},
+{
+"line": 8,
+"t": "est",
+"s": 50.009,
+"e": 50.165,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 50.165,
+"e": 50.312,
+"matched": true
+},
+{
+"line": 8,
+"t": "même,",
+"s": 50.312,
+"e": 50.57,
+"matched": true
+},
+{
+"line": 8,
+"t": "que",
+"s": 50.57,
+"e": 50.69,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 50.69,
+"e": 50.81,
+"matched": true
+},
+{
+"line": 8,
+"t": "gaz",
+"s": 50.81,
+"e": 50.93,
+"matched": true
+},
+{
+"line": 8,
+"t": "soit",
+"s": 50.93,
+"e": 51.07,
+"matched": true
+},
+{
+"line": 8,
+"t": "valorisé",
+"s": 51.07,
+"e": 51.524,
+"matched": true
+},
+{
+"line": 8,
+"t": "ou",
+"s": 51.524,
+"e": 51.644,
+"matched": true
+},
+{
+"line": 8,
+"t": "non.",
+"s": 51.644,
+"e": 52.01,
+"matched": true
+},
+{
+"line": 9,
+"t": "Reste",
+"s": 52.96,
+"e": 53.08,
+"matched": false
+},
+{
+"line": 9,
+"t": "le",
+"s": 53.08,
+"e": 53.205,
+"matched": true
+},
+{
+"line": 9,
+"t": "piège",
+"s": 53.205,
+"e": 53.42,
+"matched": true
+},
+{
+"line": 9,
+"t": ":",
+"s": 53.42,
+"e": 53.95,
+"matched": false
+},
+{
+"line": 9,
+"t": "quand",
+"s": 53.95,
+"e": 54.242,
+"matched": true
+},
+{
+"line": 9,
+"t": "la",
+"s": 54.242,
+"e": 54.47,
+"matched": true
+},
+{
+"line": 9,
+"t": "décharge",
+"s": 54.47,
+"e": 54.735,
+"matched": true
+},
+{
+"line": 9,
+"t": "ferme,",
+"s": 54.735,
+"e": 55.075,
+"matched": true
+},
+{
+"line": 9,
+"t": "le",
+"s": 55.075,
+"e": 55.195,
+"matched": true
+},
+{
+"line": 9,
+"t": "site",
+"s": 55.195,
+"e": 55.395,
+"matched": true
+},
+{
+"line": 9,
+"t": "ne",
+"s": 55.395,
+"e": 55.515,
+"matched": true
+},
+{
+"line": 9,
+"t": "disparaît",
+"s": 55.515,
+"e": 55.765,
+"matched": true
+},
+{
+"line": 9,
+"t": "pas.",
+"s": 55.765,
+"e": 56.085,
+"matched": true
+},
+{
+"line": 10,
+"t": "Il",
+"s": 56.57,
+"e": 56.745,
+"matched": true
+},
+{
+"line": 10,
+"t": "faut",
+"s": 56.745,
+"e": 56.885,
+"matched": true
+},
+{
+"line": 10,
+"t": "le",
+"s": 56.885,
+"e": 57.011,
+"matched": true
+},
+{
+"line": 10,
+"t": "surveiller",
+"s": 57.011,
+"e": 57.548,
+"matched": true
+},
+{
+"line": 10,
+"t": "pendant",
+"s": 57.548,
+"e": 58.09,
+"matched": true
+},
+{
+"line": 10,
+"t": "des",
+"s": 58.09,
+"e": 58.21,
+"matched": true
+},
+{
+"line": 10,
+"t": "décennies",
+"s": 58.21,
+"e": 58.48,
+"matched": true
+},
+{
+"line": 10,
+"t": ":",
+"s": 58.48,
+"e": 58.86,
+"matched": false
+},
+{
+"line": 10,
+"t": "l'arrêté",
+"s": 58.86,
+"e": 59.349,
+"matched": false
+},
+{
+"line": 10,
+"t": "de",
+"s": 59.349,
+"e": 59.546,
+"matched": true
+},
+{
+"line": 10,
+"t": "deux",
+"s": 59.546,
+"e": 59.745,
+"matched": false
+},
+{
+"line": 10,
+"t": "mille",
+"s": 59.745,
+"e": 60.01,
+"matched": false
+},
+{
+"line": 10,
+"t": "seize",
+"s": 60.01,
+"e": 60.155,
+"matched": false
+},
+{
+"line": 10,
+"t": "impose",
+"s": 60.155,
+"e": 60.545,
+"matched": true
+},
+{
+"line": 10,
+"t": "un",
+"s": 60.545,
+"e": 60.665,
+"matched": true
+},
+{
+"line": 10,
+"t": "suivi",
+"s": 60.665,
+"e": 60.82,
+"matched": true
+},
+{
+"line": 10,
+"t": "après",
+"s": 60.82,
+"e": 61.23,
+"matched": true
+},
+{
+"line": 10,
+"t": "fermeture,",
+"s": 61.23,
+"e": 61.615,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 61.615,
+"e": 61.855,
+"matched": true
+},
+{
+"line": 10,
+"t": "vingt",
+"s": 61.855,
+"e": 62.11,
+"matched": false
+},
+{
+"line": 10,
+"t": "ans",
+"s": 62.11,
+"e": 62.35,
+"matched": true
+},
+{
+"line": 10,
+"t": "ou",
+"s": 62.35,
+"e": 62.5,
+"matched": true
+},
+{
+"line": 10,
+"t": "plus",
+"s": 62.5,
+"e": 62.66,
+"matched": true
+},
+{
+"line": 10,
+"t": "selon",
+"s": 62.66,
+"e": 62.995,
+"matched": true
+},
+{
+"line": 10,
+"t": "les",
+"s": 62.995,
+"e": 63.155,
+"matched": true
+},
+{
+"line": 10,
+"t": "casiers.",
+"s": 63.155,
+"e": 63.7,
+"matched": true
+},
+{
+"line": 11,
+"t": "Retenez",
+"s": 64.5,
+"e": 64.62,
+"matched": false
+},
+{
+"line": 11,
+"t": ":",
+"s": 64.62,
+"e": 64.74,
+"matched": false
+},
+{
+"line": 11,
+"t": "une",
+"s": 64.74,
+"e": 64.86,
+"matched": true
+},
+{
+"line": 11,
+"t": "décharge",
+"s": 64.86,
+"e": 65.185,
+"matched": true
+},
+{
+"line": 11,
+"t": "encaisse",
+"s": 65.185,
+"e": 65.63,
+"matched": true
+},
+{
+"line": 11,
+"t": "aujourd'hui,",
+"s": 65.63,
+"e": 66.245,
+"matched": true
+},
+{
+"line": 11,
+"t": "mais",
+"s": 66.245,
+"e": 66.424,
+"matched": true
+},
+{
+"line": 11,
+"t": "garde",
+"s": 66.424,
+"e": 66.73,
+"matched": true
+},
+{
+"line": 11,
+"t": "la",
+"s": 66.73,
+"e": 66.85,
+"matched": true
+},
+{
+"line": 11,
+"t": "facture",
+"s": 66.85,
+"e": 67.225,
+"matched": true
+},
+{
+"line": 11,
+"t": "de",
+"s": 67.225,
+"e": 67.37,
+"matched": true
+},
+{
+"line": 11,
+"t": "demain.",
+"s": 67.37,
+"e": 67.96,
+"matched": true
+},
+{
+"line": 12,
+"t": "Dites-moi",
+"s": 68.76,
+"e": 68.88,
+"matched": false
+},
+{
+"line": 12,
+"t": "en",
+"s": 68.88,
+"e": 69.055,
+"matched": true
+},
+{
+"line": 12,
+"t": "commentaire",
+"s": 69.055,
+"e": 69.19,
+"matched": true
+},
+{
+"line": 12,
+"t": ":",
+"s": 69.19,
+"e": 69.39,
+"matched": false
+},
+{
+"line": 12,
+"t": "faut-il",
+"s": 69.39,
+"e": 69.915,
+"matched": true
+},
+{
+"line": 12,
+"t": "enfouir",
+"s": 69.915,
+"e": 70.245,
+"matched": true
+},
+{
+"line": 12,
+"t": "moins,",
+"s": 70.245,
+"e": 70.721,
+"matched": true
+},
+{
+"line": 12,
+"t": "quitte",
+"s": 70.721,
+"e": 71.041,
+"matched": true
+},
+{
+"line": 12,
+"t": "à",
+"s": 71.041,
+"e": 71.161,
+"matched": true
+},
+{
+"line": 12,
+"t": "payer",
+"s": 71.161,
+"e": 71.335,
+"matched": true
+},
+{
+"line": 12,
+"t": "plus",
+"s": 71.335,
+"e": 71.725,
+"matched": true
+},
+{
+"line": 12,
+"t": "cher",
+"s": 71.725,
+"e": 71.845,
+"matched": true
+},
+{
+"line": 12,
+"t": "?",
+"s": 71.845,
+"e": 72.045,
+"matched": false
+},
+{
+"line": 13,
+"t": "Abonnez-vous",
+"s": 72.82,
+"e": 72.94,
+"matched": false
+},
+{
+"line": 13,
+"t": "à",
+"s": 72.94,
+"e": 73.06,
+"matched": true
+},
+{
+"line": 13,
+"t": "Decrypt",
+"s": 73.06,
+"e": 73.182,
+"matched": false
+},
+{
+"line": 13,
+"t": "Business",
+"s": 73.182,
+"e": 73.873,
+"matched": true
+},
+{
+"line": 13,
+"t": "pour",
+"s": 73.873,
+"e": 74.04,
+"matched": true
+},
+{
+"line": 13,
+"t": "comprendre",
+"s": 74.04,
+"e": 74.535,
+"matched": true
+},
+{
+"line": 13,
+"t": "l'économie",
+"s": 74.535,
+"e": 74.92,
+"matched": true
+},
+{
+"line": 13,
+"t": "en",
+"s": 74.92,
+"e": 75.04,
+"matched": true
+},
+{
+"line": 13,
+"t": "quelques",
+"s": 75.04,
+"e": 75.335,
+"matched": true
+},
+{
+"line": 13,
+"t": "minutes.",
+"s": 75.335,
+"e": 75.78,
+"matched": true
+}
+]

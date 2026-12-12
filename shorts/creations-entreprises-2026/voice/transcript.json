@@ -1,0 +1,1154 @@
+[
+  {
+    "text": "Les",
+    "start": 0.17,
+    "end": 0.18,
+    "id": "w0"
+  },
+  {
+    "text": "créations",
+    "start": 0.18,
+    "end": 0.68,
+    "id": "w1"
+  },
+  {
+    "text": "d'entreprises",
+    "start": 0.68,
+    "end": 1.4,
+    "id": "w2"
+  },
+  {
+    "text": "augmentent",
+    "start": 1.4,
+    "end": 2,
+    "id": "w3"
+  },
+  {
+    "text": "de",
+    "start": 2,
+    "end": 2.21,
+    "id": "w4"
+  },
+  {
+    "text": "12%",
+    "start": 2.21,
+    "end": 2.92,
+    "id": "w5"
+  },
+  {
+    "text": "en",
+    "start": 3.01,
+    "end": 3.12,
+    "id": "w6"
+  },
+  {
+    "text": "un",
+    "start": 3.12,
+    "end": 3.28,
+    "id": "w7"
+  },
+  {
+    "text": "an",
+    "start": 3.28,
+    "end": 3.44,
+    "id": "w8"
+  },
+  {
+    "text": "en",
+    "start": 3.44,
+    "end": 3.6,
+    "id": "w9"
+  },
+  {
+    "text": "France.",
+    "start": 3.6,
+    "end": 4.16,
+    "id": "w10"
+  },
+  {
+    "text": "Mais",
+    "start": 4.34,
+    "end": 4.37,
+    "id": "w11"
+  },
+  {
+    "text": "ce",
+    "start": 4.37,
+    "end": 4.47,
+    "id": "w12"
+  },
+  {
+    "text": "chiffre",
+    "start": 4.47,
+    "end": 4.84,
+    "id": "w13"
+  },
+  {
+    "text": "cache",
+    "start": 4.84,
+    "end": 5.11,
+    "id": "w14"
+  },
+  {
+    "text": "surtout",
+    "start": 5.11,
+    "end": 5.48,
+    "id": "w15"
+  },
+  {
+    "text": "des",
+    "start": 5.5,
+    "end": 5.65,
+    "id": "w16"
+  },
+  {
+    "text": "micro-entrepreneurs.",
+    "start": 5.65,
+    "end": 6.88,
+    "id": "w17"
+  },
+  {
+    "text": "Selon",
+    "start": 7.06,
+    "end": 7.23,
+    "id": "w18"
+  },
+  {
+    "text": "Lindsay,",
+    "start": 7.32,
+    "end": 8.11,
+    "id": "w19"
+  },
+  {
+    "text": "dans",
+    "start": 8.12,
+    "end": 8.3,
+    "id": "w20"
+  },
+  {
+    "text": "sa",
+    "start": 8.36,
+    "end": 8.38,
+    "id": "w21"
+  },
+  {
+    "text": "publication",
+    "start": 8.44,
+    "end": 8.99,
+    "id": "w22"
+  },
+  {
+    "text": "du",
+    "start": 9.02,
+    "end": 9.12,
+    "id": "w23"
+  },
+  {
+    "text": "18",
+    "start": 9.12,
+    "end": 9.31,
+    "id": "w24"
+  },
+  {
+    "text": "novembre",
+    "start": 9.45,
+    "end": 9.8,
+    "id": "w25"
+  },
+  {
+    "text": "2026,",
+    "start": 9.89,
+    "end": 10.68,
+    "id": "w26"
+  },
+  {
+    "text": "il",
+    "start": 10.68,
+    "end": 10.8,
+    "id": "w27"
+  },
+  {
+    "text": "s'est",
+    "start": 10.8,
+    "end": 10.94,
+    "id": "w28"
+  },
+  {
+    "text": "créé",
+    "start": 11.28,
+    "end": 11.36,
+    "id": "w29"
+  },
+  {
+    "text": "113,82",
+    "start": 11.36,
+    "end": 12.75,
+    "id": "w30"
+  },
+  {
+    "text": "entreprises",
+    "start": 12.84,
+    "end": 13.36,
+    "id": "w31"
+  },
+  {
+    "text": "en",
+    "start": 13.36,
+    "end": 13.46,
+    "id": "w32"
+  },
+  {
+    "text": "octobre.",
+    "start": 13.46,
+    "end": 13.93,
+    "id": "w33"
+  },
+  {
+    "text": "C'est",
+    "start": 14.03,
+    "end": 14.35,
+    "id": "w34"
+  },
+  {
+    "text": "un",
+    "start": 14.44,
+    "end": 14.5,
+    "id": "w35"
+  },
+  {
+    "text": "repli",
+    "start": 14.51,
+    "end": 14.88,
+    "id": "w36"
+  },
+  {
+    "text": "de",
+    "start": 14.88,
+    "end": 15.03,
+    "id": "w37"
+  },
+  {
+    "text": "4,5%",
+    "start": 15.03,
+    "end": 15.69,
+    "id": "w38"
+  },
+  {
+    "text": "sur",
+    "start": 15.69,
+    "end": 15.84,
+    "id": "w39"
+  },
+  {
+    "text": "un",
+    "start": 15.95,
+    "end": 16.06,
+    "id": "w40"
+  },
+  {
+    "text": "mois,",
+    "start": 16.06,
+    "end": 16.6,
+    "id": "w41"
+  },
+  {
+    "text": "après",
+    "start": 16.6,
+    "end": 16.89,
+    "id": "w42"
+  },
+  {
+    "text": "deux",
+    "start": 16.89,
+    "end": 17.12,
+    "id": "w43"
+  },
+  {
+    "text": "mois",
+    "start": 17.12,
+    "end": 17.35,
+    "id": "w44"
+  },
+  {
+    "text": "de",
+    "start": 17.35,
+    "end": 17.46,
+    "id": "w45"
+  },
+  {
+    "text": "hausse.",
+    "start": 17.46,
+    "end": 17.98,
+    "id": "w46"
+  },
+  {
+    "text": "Mais",
+    "start": 18.18,
+    "end": 18.27,
+    "id": "w47"
+  },
+  {
+    "text": "sur",
+    "start": 18.27,
+    "end": 18.44,
+    "id": "w48"
+  },
+  {
+    "text": "12",
+    "start": 18.47,
+    "end": 18.86,
+    "id": "w49"
+  },
+  {
+    "text": "mois,",
+    "start": 18.87,
+    "end": 19.24,
+    "id": "w50"
+  },
+  {
+    "text": "de",
+    "start": 19.28,
+    "end": 19.4,
+    "id": "w51"
+  },
+  {
+    "text": "novembre",
+    "start": 19.4,
+    "end": 19.84,
+    "id": "w52"
+  },
+  {
+    "text": "2025",
+    "start": 19.95,
+    "end": 20.7,
+    "id": "w53"
+  },
+  {
+    "text": "à",
+    "start": 20.75,
+    "end": 20.81,
+    "id": "w54"
+  },
+  {
+    "text": "octobre",
+    "start": 20.81,
+    "end": 21.27,
+    "id": "w55"
+  },
+  {
+    "text": "2026,",
+    "start": 21.27,
+    "end": 22.19,
+    "id": "w56"
+  },
+  {
+    "text": "le",
+    "start": 22.19,
+    "end": 22.48,
+    "id": "w57"
+  },
+  {
+    "text": "nombre",
+    "start": 22.48,
+    "end": 22.77,
+    "id": "w58"
+  },
+  {
+    "text": "de",
+    "start": 22.77,
+    "end": 22.87,
+    "id": "w59"
+  },
+  {
+    "text": "créations",
+    "start": 22.92,
+    "end": 23.41,
+    "id": "w60"
+  },
+  {
+    "text": "progresse",
+    "start": 23.49,
+    "end": 23.99,
+    "id": "w61"
+  },
+  {
+    "text": "de",
+    "start": 23.99,
+    "end": 24.16,
+    "id": "w62"
+  },
+  {
+    "text": "12,1%.",
+    "start": 24.16,
+    "end": 25.44,
+    "id": "w63"
+  },
+  {
+    "text": "Les",
+    "start": 25.62,
+    "end": 25.63,
+    "id": "w64"
+  },
+  {
+    "text": "micro-entrepreneurs",
+    "start": 25.63,
+    "end": 26.84,
+    "id": "w65"
+  },
+  {
+    "text": "vont",
+    "start": 26.84,
+    "end": 27.09,
+    "id": "w66"
+  },
+  {
+    "text": "encore",
+    "start": 27.09,
+    "end": 27.47,
+    "id": "w67"
+  },
+  {
+    "text": "plus",
+    "start": 27.47,
+    "end": 27.72,
+    "id": "w68"
+  },
+  {
+    "text": "vite,",
+    "start": 27.72,
+    "end": 28.08,
+    "id": "w69"
+  },
+  {
+    "text": "plus",
+    "start": 28.09,
+    "end": 28.34,
+    "id": "w70"
+  },
+  {
+    "text": "15,2%",
+    "start": 28.34,
+    "end": 29.09,
+    "id": "w71"
+  },
+  {
+    "text": "sur",
+    "start": 29.09,
+    "end": 29.28,
+    "id": "w72"
+  },
+  {
+    "text": "la",
+    "start": 29.28,
+    "end": 29.41,
+    "id": "w73"
+  },
+  {
+    "text": "même",
+    "start": 29.41,
+    "end": 29.44,
+    "id": "w74"
+  },
+  {
+    "text": "période.",
+    "start": 29.92,
+    "end": 30.44,
+    "id": "w75"
+  },
+  {
+    "text": "En",
+    "start": 30.44,
+    "end": 30.61,
+    "id": "w76"
+  },
+  {
+    "text": "octobre,",
+    "start": 30.61,
+    "end": 31.1,
+    "id": "w77"
+  },
+  {
+    "text": "ils",
+    "start": 31.1,
+    "end": 31.16,
+    "id": "w78"
+  },
+  {
+    "text": "pèsent",
+    "start": 31.3,
+    "end": 31.64,
+    "id": "w79"
+  },
+  {
+    "text": "75,039",
+    "start": 31.64,
+    "end": 32.65,
+    "id": "w80"
+  },
+  {
+    "text": "créations",
+    "start": 32.67,
+    "end": 33.22,
+    "id": "w81"
+  },
+  {
+    "text": "sur",
+    "start": 33.22,
+    "end": 33.36,
+    "id": "w82"
+  },
+  {
+    "text": "113,000,",
+    "start": 33.45,
+    "end": 34.92,
+    "id": "w83"
+  },
+  {
+    "text": "soit",
+    "start": 34.92,
+    "end": 35.2,
+    "id": "w84"
+  },
+  {
+    "text": "deux",
+    "start": 35.2,
+    "end": 35.46,
+    "id": "w85"
+  },
+  {
+    "text": "créations",
+    "start": 35.52,
+    "end": 36.11,
+    "id": "w86"
+  },
+  {
+    "text": "sur",
+    "start": 36.11,
+    "end": 36.31,
+    "id": "w87"
+  },
+  {
+    "text": "trois.",
+    "start": 36.33,
+    "end": 36.92,
+    "id": "w88"
+  },
+  {
+    "text": "Le",
+    "start": 36.92,
+    "end": 37.09,
+    "id": "w89"
+  },
+  {
+    "text": "reste,",
+    "start": 37.09,
+    "end": 37.42,
+    "id": "w90"
+  },
+  {
+    "text": "ce",
+    "start": 37.43,
+    "end": 37.54,
+    "id": "w91"
+  },
+  {
+    "text": "sont",
+    "start": 37.54,
+    "end": 37.64,
+    "id": "w92"
+  },
+  {
+    "text": "27,11",
+    "start": 37.78,
+    "end": 38.56,
+    "id": "w93"
+  },
+  {
+    "text": "sociétés",
+    "start": 38.56,
+    "end": 39.01,
+    "id": "w94"
+  },
+  {
+    "text": "et",
+    "start": 39.01,
+    "end": 39.11,
+    "id": "w95"
+  },
+  {
+    "text": "11,032",
+    "start": 39.11,
+    "end": 40.08,
+    "id": "w96"
+  },
+  {
+    "text": "entreprises",
+    "start": 40.08,
+    "end": 40.71,
+    "id": "w97"
+  },
+  {
+    "text": "individuelles",
+    "start": 40.71,
+    "end": 41.45,
+    "id": "w98"
+  },
+  {
+    "text": "classiques.",
+    "start": 41.45,
+    "end": 42.29,
+    "id": "w99"
+  },
+  {
+    "text": "Sur",
+    "start": 42.49,
+    "end": 42.5,
+    "id": "w100"
+  },
+  {
+    "text": "12",
+    "start": 42.5,
+    "end": 42.85,
+    "id": "w101"
+  },
+  {
+    "text": "mois,",
+    "start": 42.87,
+    "end": 43.23,
+    "id": "w102"
+  },
+  {
+    "text": "les",
+    "start": 43.23,
+    "end": 43.41,
+    "id": "w103"
+  },
+  {
+    "text": "sociétés",
+    "start": 43.41,
+    "end": 43.89,
+    "id": "w104"
+  },
+  {
+    "text": "progressent",
+    "start": 43.89,
+    "end": 44.53,
+    "id": "w105"
+  },
+  {
+    "text": "de",
+    "start": 44.56,
+    "end": 44.68,
+    "id": "w106"
+  },
+  {
+    "text": "5,4%,",
+    "start": 44.68,
+    "end": 45.44,
+    "id": "w107"
+  },
+  {
+    "text": "les",
+    "start": 45.44,
+    "end": 45.56,
+    "id": "w108"
+  },
+  {
+    "text": "entreprises",
+    "start": 45.56,
+    "end": 45.98,
+    "id": "w109"
+  },
+  {
+    "text": "individuelles",
+    "start": 46.04,
+    "end": 46.53,
+    "id": "w110"
+  },
+  {
+    "text": "classiques",
+    "start": 46.73,
+    "end": 46.96,
+    "id": "w111"
+  },
+  {
+    "text": "de",
+    "start": 46.96,
+    "end": 47.18,
+    "id": "w112"
+  },
+  {
+    "text": "9,3%.",
+    "start": 47.18,
+    "end": 48.51,
+    "id": "w113"
+  },
+  {
+    "text": "La",
+    "start": 48.51,
+    "end": 48.7,
+    "id": "w114"
+  },
+  {
+    "text": "hausse",
+    "start": 48.7,
+    "end": 48.96,
+    "id": "w115"
+  },
+  {
+    "text": "est",
+    "start": 48.99,
+    "end": 49.18,
+    "id": "w116"
+  },
+  {
+    "text": "donc",
+    "start": 49.18,
+    "end": 49.42,
+    "id": "w117"
+  },
+  {
+    "text": "réelle,",
+    "start": 49.42,
+    "end": 49.9,
+    "id": "w118"
+  },
+  {
+    "text": "mais",
+    "start": 49.9,
+    "end": 50.14,
+    "id": "w119"
+  },
+  {
+    "text": "elle",
+    "start": 50.14,
+    "end": 50.36,
+    "id": "w120"
+  },
+  {
+    "text": "vient",
+    "start": 50.47,
+    "end": 50.64,
+    "id": "w121"
+  },
+  {
+    "text": "d'abord",
+    "start": 50.67,
+    "end": 51.1,
+    "id": "w122"
+  },
+  {
+    "text": "du",
+    "start": 51.1,
+    "end": 51.22,
+    "id": "w123"
+  },
+  {
+    "text": "statut",
+    "start": 51.22,
+    "end": 51.58,
+    "id": "w124"
+  },
+  {
+    "text": "le",
+    "start": 51.58,
+    "end": 51.7,
+    "id": "w125"
+  },
+  {
+    "text": "plus",
+    "start": 51.7,
+    "end": 51.94,
+    "id": "w126"
+  },
+  {
+    "text": "simple",
+    "start": 51.94,
+    "end": 52.29,
+    "id": "w127"
+  },
+  {
+    "text": "à",
+    "start": 52.3,
+    "end": 52.36,
+    "id": "w128"
+  },
+  {
+    "text": "créer.",
+    "start": 52.36,
+    "end": 52.92,
+    "id": "w129"
+  },
+  {
+    "text": "Attention,",
+    "start": 53.09,
+    "end": 53.6,
+    "id": "w130"
+  },
+  {
+    "text": "Lindsay",
+    "start": 53.6,
+    "end": 54.01,
+    "id": "w131"
+  },
+  {
+    "text": "compte",
+    "start": 54.09,
+    "end": 54.4,
+    "id": "w132"
+  },
+  {
+    "text": "des",
+    "start": 54.4,
+    "end": 54.58,
+    "id": "w133"
+  },
+  {
+    "text": "créations,",
+    "start": 54.58,
+    "end": 55.25,
+    "id": "w134"
+  },
+  {
+    "text": "pas",
+    "start": 55.25,
+    "end": 55.35,
+    "id": "w135"
+  },
+  {
+    "text": "des",
+    "start": 55.49,
+    "end": 55.61,
+    "id": "w136"
+  },
+  {
+    "text": "entreprises",
+    "start": 55.61,
+    "end": 56.29,
+    "id": "w137"
+  },
+  {
+    "text": "qui",
+    "start": 56.29,
+    "end": 56.42,
+    "id": "w138"
+  },
+  {
+    "text": "durent",
+    "start": 56.51,
+    "end": 56.83,
+    "id": "w139"
+  },
+  {
+    "text": "ni",
+    "start": 56.83,
+    "end": 56.9,
+    "id": "w140"
+  },
+  {
+    "text": "des",
+    "start": 56.97,
+    "end": 56.98,
+    "id": "w141"
+  },
+  {
+    "text": "emplois.",
+    "start": 56.98,
+    "end": 57.68,
+    "id": "w142"
+  },
+  {
+    "text": "Et",
+    "start": 57.68,
+    "end": 57.85,
+    "id": "w143"
+  },
+  {
+    "text": "ces",
+    "start": 57.85,
+    "end": 57.98,
+    "id": "w144"
+  },
+  {
+    "text": "chiffres",
+    "start": 57.98,
+    "end": 58.4,
+    "id": "w145"
+  },
+  {
+    "text": "restent",
+    "start": 58.54,
+    "end": 58.88,
+    "id": "w146"
+  },
+  {
+    "text": "provisoires,",
+    "start": 58.88,
+    "end": 59.66,
+    "id": "w147"
+  },
+  {
+    "text": "le",
+    "start": 59.66,
+    "end": 59.78,
+    "id": "w148"
+  },
+  {
+    "text": "mois",
+    "start": 59.92,
+    "end": 60.02,
+    "id": "w149"
+  },
+  {
+    "text": "de",
+    "start": 60.02,
+    "end": 60.1,
+    "id": "w150"
+  },
+  {
+    "text": "septembre",
+    "start": 60.25,
+    "end": 60.6,
+    "id": "w151"
+  },
+  {
+    "text": "a",
+    "start": 60.69,
+    "end": 60.74,
+    "id": "w152"
+  },
+  {
+    "text": "déjà",
+    "start": 60.74,
+    "end": 60.98,
+    "id": "w153"
+  },
+  {
+    "text": "été",
+    "start": 60.98,
+    "end": 61.14,
+    "id": "w154"
+  },
+  {
+    "text": "révisé.",
+    "start": 61.16,
+    "end": 61.66,
+    "id": "w155"
+  },
+  {
+    "text": "Retenez,",
+    "start": 61.89,
+    "end": 62.25,
+    "id": "w156"
+  },
+  {
+    "text": "la",
+    "start": 62.27,
+    "end": 62.39,
+    "id": "w157"
+  },
+  {
+    "text": "vague",
+    "start": 62.39,
+    "end": 62.7,
+    "id": "w158"
+  },
+  {
+    "text": "de",
+    "start": 62.7,
+    "end": 62.81,
+    "id": "w159"
+  },
+  {
+    "text": "création",
+    "start": 62.89,
+    "end": 63.31,
+    "id": "w160"
+  },
+  {
+    "text": "est",
+    "start": 63.31,
+    "end": 63.49,
+    "id": "w161"
+  },
+  {
+    "text": "tirée",
+    "start": 63.49,
+    "end": 63.79,
+    "id": "w162"
+  },
+  {
+    "text": "par",
+    "start": 63.79,
+    "end": 63.97,
+    "id": "w163"
+  },
+  {
+    "text": "la",
+    "start": 63.97,
+    "end": 64.09,
+    "id": "w164"
+  },
+  {
+    "text": "micro-entreprise,",
+    "start": 64.09,
+    "end": 65.32,
+    "id": "w165"
+  },
+  {
+    "text": "pas",
+    "start": 65.32,
+    "end": 65.53,
+    "id": "w166"
+  },
+  {
+    "text": "par",
+    "start": 65.53,
+    "end": 65.7,
+    "id": "w167"
+  },
+  {
+    "text": "les",
+    "start": 65.77,
+    "end": 65.78,
+    "id": "w168"
+  },
+  {
+    "text": "sociétés.",
+    "start": 66.19,
+    "end": 66.74,
+    "id": "w169"
+  },
+  {
+    "text": "Dites-moi",
+    "start": 66.77,
+    "end": 67.2,
+    "id": "w170"
+  },
+  {
+    "text": "en",
+    "start": 67.23,
+    "end": 67.32,
+    "id": "w171"
+  },
+  {
+    "text": "commentaire,",
+    "start": 67.32,
+    "end": 67.99,
+    "id": "w172"
+  },
+  {
+    "text": "pensez-vous",
+    "start": 68,
+    "end": 68.57,
+    "id": "w173"
+  },
+  {
+    "text": "qu'une",
+    "start": 68.57,
+    "end": 68.87,
+    "id": "w174"
+  },
+  {
+    "text": "micro-entreprise",
+    "start": 68.96,
+    "end": 69.68,
+    "id": "w175"
+  },
+  {
+    "text": "suffit",
+    "start": 69.77,
+    "end": 70.01,
+    "id": "w176"
+  },
+  {
+    "text": "pour",
+    "start": 70.01,
+    "end": 70.21,
+    "id": "w177"
+  },
+  {
+    "text": "vivre",
+    "start": 70.21,
+    "end": 70.42,
+    "id": "w178"
+  },
+  {
+    "text": "de",
+    "start": 70.48,
+    "end": 70.58,
+    "id": "w179"
+  },
+  {
+    "text": "son",
+    "start": 70.58,
+    "end": 70.73,
+    "id": "w180"
+  },
+  {
+    "text": "activité?",
+    "start": 70.73,
+    "end": 71.44,
+    "id": "w181"
+  },
+  {
+    "text": "Abonnez-vous",
+    "start": 71.53,
+    "end": 71.96,
+    "id": "w182"
+  },
+  {
+    "text": "à",
+    "start": 71.99,
+    "end": 72.03,
+    "id": "w183"
+  },
+  {
+    "text": "Descript",
+    "start": 72.03,
+    "end": 72.41,
+    "id": "w184"
+  },
+  {
+    "text": "Business",
+    "start": 72.41,
+    "end": 72.79,
+    "id": "w185"
+  },
+  {
+    "text": "pour",
+    "start": 72.79,
+    "end": 72.94,
+    "id": "w186"
+  },
+  {
+    "text": "comprendre",
+    "start": 73,
+    "end": 73.46,
+    "id": "w187"
+  },
+  {
+    "text": "l'économie",
+    "start": 73.46,
+    "end": 73.86,
+    "id": "w188"
+  },
+  {
+    "text": "en",
+    "start": 73.86,
+    "end": 74.01,
+    "id": "w189"
+  },
+  {
+    "text": "quelques",
+    "start": 74.01,
+    "end": 74.36,
+    "id": "w190"
+  },
+  {
+    "text": "minutes.",
+    "start": 74.45,
+    "end": 74.9,
+    "id": "w191"
+  }
+]
