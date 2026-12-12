@@ -569,5 +569,18 @@
       ]
     },
     "unversioned": []
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "93f4d3a7-d002-43d7-ae00-d7a3442465d4",
+      "completedAt": 1797081877564,
+      "output": "/home/user/Decrypt-Business/shorts/creations-entreprises-2026/out/creations-entreprises-2026-v1.mp4",
+      "status": "completed",
+      "revision": "66e579c5-649e-4ad4-8b4b-6283cf636a6d"
+    },
+    "retainedRevisions": [
+      "66e579c5-649e-4ad4-8b4b-6283cf636a6d"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
