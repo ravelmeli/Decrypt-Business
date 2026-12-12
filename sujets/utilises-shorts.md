@@ -21,3 +21,5 @@ Source : `idees-shorts.md` (65 sujets numérotés, réservés aux Shorts). Alert
 | 2026-12-05 | Actualité : pouvoir d'achat des ménages en baisse, prévision Insee (`shorts/pouvoir-achat-2026`) | lot 8 (actualité, ajouté à la demande de l'utilisateur) | hors cycle, le cycle 5 reprend ensuite avec le 1/3 |
 | 2026-12-05 | n°64 Jeu en ligne gratuit, les baleines (`shorts/jeu-gratuit-baleines`) | lot 9 (choisi, accroche « 2 % » remplacée par les fourchettes sourcées) | 1/3 (cycle 5) |
 | 2026-12-05 | n°20 Eau en bouteille (`shorts/eau-en-bouteille`) | lot 9 (choisi, traité en ordres de grandeur, sans décomposition du prix faute de source) | 2/3 (cycle 5) |
+| 2026-12-12 | Actualité : créations d'entreprises, Insee octobre 2026 (`shorts/creations-entreprises-2026`) | lot 10 (actualité, validé par l'utilisateur) | 3/3 (cycle 5) |
+| 2026-12-12 | n°94 Décharge (`shorts/decharge-economie`) | lot 10 (choisi) | 1/3 (cycle 6) |
