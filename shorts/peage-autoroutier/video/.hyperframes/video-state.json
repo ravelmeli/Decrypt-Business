@@ -682,5 +682,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "f111db11-e22d-4de5-83e6-1fd1f5ccf3fd",
+      "completedAt": 1797266920396,
+      "output": "/home/user/Decrypt-Business/shorts/peage-autoroutier/out/peage-autoroutier-v1.mp4",
+      "status": "completed",
+      "revision": "22437da4-d57a-40cc-81b7-88970f5a8713"
+    },
+    "retainedRevisions": [
+      "22437da4-d57a-40cc-81b7-88970f5a8713"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
