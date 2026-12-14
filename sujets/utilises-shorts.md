@@ -23,3 +23,5 @@ Source : `idees-shorts.md` (65 sujets numérotés, réservés aux Shorts). Alert
 | 2026-12-05 | n°20 Eau en bouteille (`shorts/eau-en-bouteille`) | lot 9 (choisi, traité en ordres de grandeur, sans décomposition du prix faute de source) | 2/3 (cycle 5) |
 | 2026-12-12 | Actualité : créations d'entreprises, Insee octobre 2026 (`shorts/creations-entreprises-2026`) | lot 10 (actualité, validé par l'utilisateur) | 3/3 (cycle 5) |
 | 2026-12-12 | n°94 Décharge (`shorts/decharge-economie`) | lot 10 (choisi) | 1/3 (cycle 6) |
+| 2026-12-14 | n°40 Écurie de chevaux de course (`shorts/chevaux-de-course`) | lot 11 (choisi, sources secondaires, sans marge ni accroche du stock) | 2/3 (cycle 6) |
+| 2026-12-14 | Actualité : croissance 2026 à 0,4 %, Banque de France septembre 2026 (`shorts/croissance-2026`) | lot 11 (actualité, validé par l'utilisateur) | 3/3 (cycle 6) |
