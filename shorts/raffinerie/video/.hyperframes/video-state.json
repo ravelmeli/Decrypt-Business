@@ -677,5 +677,18 @@
         "attribution": "unversioned"
       }
     ]
-  }
+  },
+  "renders": {
+    "latest": {
+      "id": "6be12e62-6d61-441c-99a7-498fbc7f4fd4",
+      "completedAt": 1797260045481,
+      "output": "/home/user/Decrypt-Business/shorts/raffinerie/out/raffinerie-v1.mp4",
+      "status": "completed",
+      "revision": "895e02fd-04cd-4966-a4b0-78cee8dce493"
+    },
+    "retainedRevisions": [
+      "895e02fd-04cd-4966-a4b0-78cee8dce493"
+    ]
+  },
+  "pendingArtifactCleanup": []
 }
