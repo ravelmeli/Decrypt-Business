@@ -1,0 +1,2284 @@
+[
+{
+"line": 0,
+"t": "Une",
+"s": 0.0,
+"e": 0.178,
+"matched": true
+},
+{
+"line": 0,
+"t": "raffinerie",
+"s": 0.178,
+"e": 0.771,
+"matched": true
+},
+{
+"line": 0,
+"t": "ne",
+"s": 0.771,
+"e": 0.891,
+"matched": true
+},
+{
+"line": 0,
+"t": "gagne",
+"s": 0.891,
+"e": 1.095,
+"matched": true
+},
+{
+"line": 0,
+"t": "pas",
+"s": 1.095,
+"e": 1.355,
+"matched": true
+},
+{
+"line": 0,
+"t": "d'abord",
+"s": 1.355,
+"e": 1.779,
+"matched": true
+},
+{
+"line": 0,
+"t": "sur",
+"s": 1.779,
+"e": 1.92,
+"matched": true
+},
+{
+"line": 0,
+"t": "le",
+"s": 1.92,
+"e": 2.13,
+"matched": true
+},
+{
+"line": 0,
+"t": "pétrole",
+"s": 2.13,
+"e": 2.47,
+"matched": true
+},
+{
+"line": 0,
+"t": ":",
+"s": 2.47,
+"e": 2.83,
+"matched": false
+},
+{
+"line": 0,
+"t": "son",
+"s": 2.83,
+"e": 2.95,
+"matched": true
+},
+{
+"line": 0,
+"t": "revenu",
+"s": 2.95,
+"e": 3.36,
+"matched": true
+},
+{
+"line": 0,
+"t": "dépend",
+"s": 3.36,
+"e": 3.69,
+"matched": true
+},
+{
+"line": 0,
+"t": "de",
+"s": 3.69,
+"e": 3.873,
+"matched": true
+},
+{
+"line": 0,
+"t": "l'écart",
+"s": 3.873,
+"e": 4.328,
+"matched": true
+},
+{
+"line": 0,
+"t": "entre",
+"s": 4.328,
+"e": 4.5,
+"matched": true
+},
+{
+"line": 0,
+"t": "le",
+"s": 4.5,
+"e": 4.654,
+"matched": true
+},
+{
+"line": 0,
+"t": "brut",
+"s": 4.654,
+"e": 4.842,
+"matched": true
+},
+{
+"line": 0,
+"t": "et",
+"s": 4.842,
+"e": 5.0,
+"matched": true
+},
+{
+"line": 0,
+"t": "les",
+"s": 5.0,
+"e": 5.14,
+"matched": true
+},
+{
+"line": 0,
+"t": "produits",
+"s": 5.14,
+"e": 5.36,
+"matched": true
+},
+{
+"line": 0,
+"t": "qu'elle",
+"s": 5.36,
+"e": 5.815,
+"matched": true
+},
+{
+"line": 0,
+"t": "en",
+"s": 5.815,
+"e": 5.935,
+"matched": true
+},
+{
+"line": 0,
+"t": "tire.",
+"s": 5.935,
+"e": 6.235,
+"matched": true
+},
+{
+"line": 1,
+"t": "Cet",
+"s": 7.26,
+"e": 7.38,
+"matched": false
+},
+{
+"line": 1,
+"t": "écart",
+"s": 7.38,
+"e": 7.5,
+"matched": false
+},
+{
+"line": 1,
+"t": "s'appelle",
+"s": 7.5,
+"e": 7.69,
+"matched": true
+},
+{
+"line": 1,
+"t": "le",
+"s": 7.69,
+"e": 7.81,
+"matched": true
+},
+{
+"line": 1,
+"t": "crack",
+"s": 7.81,
+"e": 8.145,
+"matched": true
+},
+{
+"line": 1,
+"t": "spread",
+"s": 8.145,
+"e": 8.415,
+"matched": true
+},
+{
+"line": 1,
+"t": ":",
+"s": 8.415,
+"e": 8.545,
+"matched": false
+},
+{
+"line": 1,
+"t": "la",
+"s": 8.545,
+"e": 8.688,
+"matched": true
+},
+{
+"line": 1,
+"t": "différence",
+"s": 8.688,
+"e": 9.35,
+"matched": true
+},
+{
+"line": 1,
+"t": "entre",
+"s": 9.35,
+"e": 9.615,
+"matched": true
+},
+{
+"line": 1,
+"t": "le",
+"s": 9.615,
+"e": 9.785,
+"matched": true
+},
+{
+"line": 1,
+"t": "prix",
+"s": 9.785,
+"e": 9.95,
+"matched": true
+},
+{
+"line": 1,
+"t": "d'un",
+"s": 9.95,
+"e": 10.105,
+"matched": true
+},
+{
+"line": 1,
+"t": "produit",
+"s": 10.105,
+"e": 10.7,
+"matched": true
+},
+{
+"line": 1,
+"t": "raffiné,",
+"s": 10.7,
+"e": 11.019,
+"matched": true
+},
+{
+"line": 1,
+"t": "comme",
+"s": 11.019,
+"e": 11.205,
+"matched": true
+},
+{
+"line": 1,
+"t": "l'essence",
+"s": 11.205,
+"e": 11.645,
+"matched": true
+},
+{
+"line": 1,
+"t": "ou",
+"s": 11.645,
+"e": 11.87,
+"matched": true
+},
+{
+"line": 1,
+"t": "le",
+"s": 11.87,
+"e": 11.99,
+"matched": true
+},
+{
+"line": 1,
+"t": "gazole,",
+"s": 11.99,
+"e": 12.248,
+"matched": true
+},
+{
+"line": 1,
+"t": "et",
+"s": 12.248,
+"e": 12.368,
+"matched": true
+},
+{
+"line": 1,
+"t": "celui",
+"s": 12.368,
+"e": 12.665,
+"matched": true
+},
+{
+"line": 1,
+"t": "du",
+"s": 12.665,
+"e": 12.785,
+"matched": true
+},
+{
+"line": 1,
+"t": "pétrole",
+"s": 12.785,
+"e": 13.061,
+"matched": true
+},
+{
+"line": 1,
+"t": "brut.",
+"s": 13.061,
+"e": 13.775,
+"matched": true
+},
+{
+"line": 2,
+"t": "Selon",
+"s": 14.61,
+"e": 14.73,
+"matched": false
+},
+{
+"line": 2,
+"t": "la",
+"s": 14.73,
+"e": 14.85,
+"matched": false
+},
+{
+"line": 2,
+"t": "Banque",
+"s": 14.85,
+"e": 14.97,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 14.97,
+"e": 15.09,
+"matched": true
+},
+{
+"line": 2,
+"t": "France,",
+"s": 15.09,
+"e": 15.57,
+"matched": true
+},
+{
+"line": 2,
+"t": "il",
+"s": 15.57,
+"e": 15.69,
+"matched": true
+},
+{
+"line": 2,
+"t": "reflète",
+"s": 15.69,
+"e": 16.09,
+"matched": true
+},
+{
+"line": 2,
+"t": "le",
+"s": 16.09,
+"e": 16.295,
+"matched": true
+},
+{
+"line": 2,
+"t": "coût",
+"s": 16.295,
+"e": 16.415,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 16.415,
+"e": 16.89,
+"matched": true
+},
+{
+"line": 2,
+"t": "transformation,",
+"s": 16.89,
+"e": 17.63,
+"matched": true
+},
+{
+"line": 2,
+"t": "mais",
+"s": 17.63,
+"e": 17.855,
+"matched": true
+},
+{
+"line": 2,
+"t": "aussi",
+"s": 17.855,
+"e": 17.975,
+"matched": true
+},
+{
+"line": 2,
+"t": "les",
+"s": 17.975,
+"e": 18.11,
+"matched": true
+},
+{
+"line": 2,
+"t": "tensions",
+"s": 18.11,
+"e": 18.37,
+"matched": true
+},
+{
+"line": 2,
+"t": "entre",
+"s": 18.37,
+"e": 18.585,
+"matched": true
+},
+{
+"line": 2,
+"t": "l'offre",
+"s": 18.585,
+"e": 18.921,
+"matched": true
+},
+{
+"line": 2,
+"t": "et",
+"s": 18.921,
+"e": 19.07,
+"matched": true
+},
+{
+"line": 2,
+"t": "la",
+"s": 19.07,
+"e": 19.19,
+"matched": true
+},
+{
+"line": 2,
+"t": "demande",
+"s": 19.19,
+"e": 19.351,
+"matched": true
+},
+{
+"line": 2,
+"t": "de",
+"s": 19.351,
+"e": 19.471,
+"matched": true
+},
+{
+"line": 2,
+"t": "produits",
+"s": 19.471,
+"e": 19.695,
+"matched": true
+},
+{
+"line": 2,
+"t": "raffinés.",
+"s": 19.695,
+"e": 20.23,
+"matched": true
+},
+{
+"line": 3,
+"t": "Et",
+"s": 20.95,
+"e": 21.07,
+"matched": false
+},
+{
+"line": 3,
+"t": "en",
+"s": 21.07,
+"e": 21.19,
+"matched": false
+},
+{
+"line": 3,
+"t": "deux",
+"s": 21.19,
+"e": 21.31,
+"matched": false
+},
+{
+"line": 3,
+"t": "mille",
+"s": 21.31,
+"e": 21.43,
+"matched": false
+},
+{
+"line": 3,
+"t": "vingt-six,",
+"s": 21.43,
+"e": 21.55,
+"matched": false
+},
+{
+"line": 3,
+"t": "ces",
+"s": 21.55,
+"e": 21.67,
+"matched": true
+},
+{
+"line": 3,
+"t": "tensions",
+"s": 21.67,
+"e": 21.83,
+"matched": true
+},
+{
+"line": 3,
+"t": "ont",
+"s": 21.83,
+"e": 22.065,
+"matched": true
+},
+{
+"line": 3,
+"t": "explosé",
+"s": 22.065,
+"e": 22.45,
+"matched": true
+},
+{
+"line": 3,
+"t": ":",
+"s": 22.45,
+"e": 22.995,
+"matched": false
+},
+{
+"line": 3,
+"t": "la",
+"s": 22.995,
+"e": 23.115,
+"matched": true
+},
+{
+"line": 3,
+"t": "fermeture",
+"s": 23.115,
+"e": 23.711,
+"matched": true
+},
+{
+"line": 3,
+"t": "du",
+"s": 23.711,
+"e": 23.831,
+"matched": true
+},
+{
+"line": 3,
+"t": "détroit",
+"s": 23.831,
+"e": 24.285,
+"matched": true
+},
+{
+"line": 3,
+"t": "d'Ormuz",
+"s": 24.285,
+"e": 24.83,
+"matched": false
+},
+{
+"line": 3,
+"t": "depuis",
+"s": 24.83,
+"e": 25.235,
+"matched": true
+},
+{
+"line": 3,
+"t": "le",
+"s": 25.235,
+"e": 25.363,
+"matched": true
+},
+{
+"line": 3,
+"t": "conflit",
+"s": 25.363,
+"e": 25.915,
+"matched": true
+},
+{
+"line": 3,
+"t": "États-Unis-Iran",
+"s": 25.915,
+"e": 26.866,
+"matched": true
+},
+{
+"line": 3,
+"t": "du",
+"s": 26.866,
+"e": 27.143,
+"matched": true
+},
+{
+"line": 3,
+"t": "vingt-huit",
+"s": 27.143,
+"e": 27.42,
+"matched": false
+},
+{
+"line": 3,
+"t": "février",
+"s": 27.42,
+"e": 28.028,
+"matched": true
+},
+{
+"line": 3,
+"t": "a",
+"s": 28.028,
+"e": 28.148,
+"matched": true
+},
+{
+"line": 3,
+"t": "réduit",
+"s": 28.148,
+"e": 28.497,
+"matched": true
+},
+{
+"line": 3,
+"t": "les",
+"s": 28.497,
+"e": 28.667,
+"matched": true
+},
+{
+"line": 3,
+"t": "exportations",
+"s": 28.667,
+"e": 29.255,
+"matched": true
+},
+{
+"line": 3,
+"t": "du",
+"s": 29.255,
+"e": 29.655,
+"matched": true
+},
+{
+"line": 3,
+"t": "Golfe.",
+"s": 29.655,
+"e": 29.84,
+"matched": false
+},
+{
+"line": 4,
+"t": "Les",
+"s": 30.5,
+"e": 30.62,
+"matched": false
+},
+{
+"line": 4,
+"t": "attaques",
+"s": 30.62,
+"e": 30.81,
+"matched": true
+},
+{
+"line": 4,
+"t": "contre",
+"s": 30.81,
+"e": 31.1,
+"matched": true
+},
+{
+"line": 4,
+"t": "les",
+"s": 31.1,
+"e": 31.31,
+"matched": true
+},
+{
+"line": 4,
+"t": "infrastructures",
+"s": 31.31,
+"e": 31.945,
+"matched": true
+},
+{
+"line": 4,
+"t": "russes",
+"s": 31.945,
+"e": 32.41,
+"matched": true
+},
+{
+"line": 4,
+"t": "ont",
+"s": 32.41,
+"e": 32.53,
+"matched": true
+},
+{
+"line": 4,
+"t": "aussi",
+"s": 32.53,
+"e": 32.65,
+"matched": true
+},
+{
+"line": 4,
+"t": "limité",
+"s": 32.65,
+"e": 32.99,
+"matched": true
+},
+{
+"line": 4,
+"t": "les",
+"s": 32.99,
+"e": 33.14,
+"matched": true
+},
+{
+"line": 4,
+"t": "livraisons",
+"s": 33.14,
+"e": 33.525,
+"matched": true
+},
+{
+"line": 4,
+"t": "de",
+"s": 33.525,
+"e": 33.645,
+"matched": true
+},
+{
+"line": 4,
+"t": "produits",
+"s": 33.645,
+"e": 34.088,
+"matched": true
+},
+{
+"line": 4,
+"t": "raffinés.",
+"s": 34.088,
+"e": 35.61,
+"matched": true
+},
+{
+"line": 5,
+"t": "Résultat",
+"s": 35.915,
+"e": 36.035,
+"matched": false
+},
+{
+"line": 5,
+"t": ":",
+"s": 36.035,
+"e": 36.155,
+"matched": false
+},
+{
+"line": 5,
+"t": "de",
+"s": 36.155,
+"e": 36.275,
+"matched": true
+},
+{
+"line": 5,
+"t": "mars",
+"s": 36.275,
+"e": 36.395,
+"matched": true
+},
+{
+"line": 5,
+"t": "à",
+"s": 36.395,
+"e": 36.515,
+"matched": true
+},
+{
+"line": 5,
+"t": "août,",
+"s": 36.515,
+"e": 36.815,
+"matched": true
+},
+{
+"line": 5,
+"t": "le",
+"s": 36.815,
+"e": 36.935,
+"matched": true
+},
+{
+"line": 5,
+"t": "raffinage",
+"s": 36.935,
+"e": 37.424,
+"matched": true
+},
+{
+"line": 5,
+"t": "mondial",
+"s": 37.424,
+"e": 37.8,
+"matched": true
+},
+{
+"line": 5,
+"t": "a",
+"s": 37.8,
+"e": 37.945,
+"matched": true
+},
+{
+"line": 5,
+"t": "traité",
+"s": 37.945,
+"e": 38.34,
+"matched": true
+},
+{
+"line": 5,
+"t": "environ",
+"s": 38.34,
+"e": 38.605,
+"matched": true
+},
+{
+"line": 5,
+"t": "quatre",
+"s": 38.605,
+"e": 38.88,
+"matched": false
+},
+{
+"line": 5,
+"t": "virgule",
+"s": 38.88,
+"e": 39.015,
+"matched": false
+},
+{
+"line": 5,
+"t": "quatre",
+"s": 39.015,
+"e": 39.33,
+"matched": false
+},
+{
+"line": 5,
+"t": "millions",
+"s": 39.33,
+"e": 39.815,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 39.815,
+"e": 40.05,
+"matched": true
+},
+{
+"line": 5,
+"t": "barils",
+"s": 40.05,
+"e": 40.32,
+"matched": true
+},
+{
+"line": 5,
+"t": "par",
+"s": 40.32,
+"e": 40.471,
+"matched": true
+},
+{
+"line": 5,
+"t": "jour",
+"s": 40.471,
+"e": 40.77,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 40.77,
+"e": 40.89,
+"matched": true
+},
+{
+"line": 5,
+"t": "moins",
+"s": 40.89,
+"e": 41.078,
+"matched": true
+},
+{
+"line": 5,
+"t": "qu'un",
+"s": 41.078,
+"e": 41.368,
+"matched": true
+},
+{
+"line": 5,
+"t": "an",
+"s": 41.368,
+"e": 41.515,
+"matched": true
+},
+{
+"line": 5,
+"t": "plus",
+"s": 41.515,
+"e": 41.64,
+"matched": true
+},
+{
+"line": 5,
+"t": "tôt,",
+"s": 41.64,
+"e": 41.912,
+"matched": true
+},
+{
+"line": 5,
+"t": "soit",
+"s": 41.912,
+"e": 42.175,
+"matched": false
+},
+{
+"line": 5,
+"t": "environ",
+"s": 42.175,
+"e": 42.383,
+"matched": true
+},
+{
+"line": 5,
+"t": "quatre",
+"s": 42.383,
+"e": 42.635,
+"matched": false
+},
+{
+"line": 5,
+"t": "pour",
+"s": 42.635,
+"e": 42.755,
+"matched": true
+},
+{
+"line": 5,
+"t": "cent",
+"s": 42.755,
+"e": 42.875,
+"matched": true
+},
+{
+"line": 5,
+"t": "de",
+"s": 42.875,
+"e": 42.995,
+"matched": true
+},
+{
+"line": 5,
+"t": "la",
+"s": 42.995,
+"e": 43.115,
+"matched": true
+},
+{
+"line": 5,
+"t": "consommation",
+"s": 43.115,
+"e": 43.69,
+"matched": true
+},
+{
+"line": 5,
+"t": "mondiale.",
+"s": 43.69,
+"e": 44.395,
+"matched": true
+},
+{
+"line": 6,
+"t": "En",
+"s": 45.265,
+"e": 45.385,
+"matched": false
+},
+{
+"line": 6,
+"t": "Europe",
+"s": 45.385,
+"e": 45.505,
+"matched": false
+},
+{
+"line": 6,
+"t": "du",
+"s": 45.505,
+"e": 45.625,
+"matched": true
+},
+{
+"line": 6,
+"t": "Nord-Ouest,",
+"s": 45.625,
+"e": 46.094,
+"matched": true
+},
+{
+"line": 6,
+"t": "le",
+"s": 46.094,
+"e": 46.22,
+"matched": true
+},
+{
+"line": 6,
+"t": "crack",
+"s": 46.22,
+"e": 46.475,
+"matched": true
+},
+{
+"line": 6,
+"t": "spread",
+"s": 46.475,
+"e": 46.885,
+"matched": true
+},
+{
+"line": 6,
+"t": "du",
+"s": 46.885,
+"e": 47.005,
+"matched": true
+},
+{
+"line": 6,
+"t": "gazole",
+"s": 47.005,
+"e": 47.21,
+"matched": true
+},
+{
+"line": 6,
+"t": "est",
+"s": 47.21,
+"e": 47.522,
+"matched": true
+},
+{
+"line": 6,
+"t": "resté",
+"s": 47.522,
+"e": 47.9,
+"matched": true
+},
+{
+"line": 6,
+"t": "proche",
+"s": 47.9,
+"e": 48.135,
+"matched": true
+},
+{
+"line": 6,
+"t": "de",
+"s": 48.135,
+"e": 48.313,
+"matched": true
+},
+{
+"line": 6,
+"t": "cinquante",
+"s": 48.313,
+"e": 48.565,
+"matched": false
+},
+{
+"line": 6,
+"t": "dollars",
+"s": 48.565,
+"e": 49.084,
+"matched": true
+},
+{
+"line": 6,
+"t": "le",
+"s": 49.084,
+"e": 49.204,
+"matched": true
+},
+{
+"line": 6,
+"t": "baril",
+"s": 49.204,
+"e": 49.49,
+"matched": true
+},
+{
+"line": 6,
+"t": "entre",
+"s": 49.49,
+"e": 49.713,
+"matched": true
+},
+{
+"line": 6,
+"t": "avril",
+"s": 49.713,
+"e": 49.998,
+"matched": true
+},
+{
+"line": 6,
+"t": "et",
+"s": 49.998,
+"e": 50.165,
+"matched": true
+},
+{
+"line": 6,
+"t": "juin,",
+"s": 50.165,
+"e": 50.51,
+"matched": true
+},
+{
+"line": 6,
+"t": "puis",
+"s": 50.51,
+"e": 50.684,
+"matched": true
+},
+{
+"line": 6,
+"t": "a",
+"s": 50.684,
+"e": 50.805,
+"matched": true
+},
+{
+"line": 6,
+"t": "dépassé",
+"s": 50.805,
+"e": 51.175,
+"matched": true
+},
+{
+"line": 6,
+"t": "soixante-dix",
+"s": 51.175,
+"e": 51.395,
+"matched": false
+},
+{
+"line": 6,
+"t": "en",
+"s": 51.395,
+"e": 51.608,
+"matched": true
+},
+{
+"line": 6,
+"t": "juillet.",
+"s": 51.608,
+"e": 52.265,
+"matched": true
+},
+{
+"line": 7,
+"t": "Celui",
+"s": 52.85,
+"e": 52.97,
+"matched": false
+},
+{
+"line": 7,
+"t": "de",
+"s": 52.97,
+"e": 53.09,
+"matched": true
+},
+{
+"line": 7,
+"t": "l'essence,",
+"s": 53.09,
+"e": 53.43,
+"matched": true
+},
+{
+"line": 7,
+"t": "négatif",
+"s": 53.43,
+"e": 53.73,
+"matched": true
+},
+{
+"line": 7,
+"t": "en",
+"s": 53.73,
+"e": 53.975,
+"matched": true
+},
+{
+"line": 7,
+"t": "avril,",
+"s": 53.975,
+"e": 54.15,
+"matched": true
+},
+{
+"line": 7,
+"t": "a",
+"s": 54.15,
+"e": 54.27,
+"matched": true
+},
+{
+"line": 7,
+"t": "atteint",
+"s": 54.27,
+"e": 54.54,
+"matched": true
+},
+{
+"line": 7,
+"t": "quarante",
+"s": 54.54,
+"e": 54.925,
+"matched": false
+},
+{
+"line": 7,
+"t": "dollars",
+"s": 54.925,
+"e": 55.175,
+"matched": true
+},
+{
+"line": 7,
+"t": "en",
+"s": 55.175,
+"e": 55.295,
+"matched": true
+},
+{
+"line": 7,
+"t": "juillet.",
+"s": 55.295,
+"e": 56.11,
+"matched": true
+},
+{
+"line": 8,
+"t": "Entre",
+"s": 56.875,
+"e": 56.995,
+"matched": false
+},
+{
+"line": 8,
+"t": "fin",
+"s": 56.995,
+"e": 57.115,
+"matched": false
+},
+{
+"line": 8,
+"t": "avril",
+"s": 57.115,
+"e": 57.27,
+"matched": true
+},
+{
+"line": 8,
+"t": "et",
+"s": 57.27,
+"e": 57.39,
+"matched": true
+},
+{
+"line": 8,
+"t": "fin",
+"s": 57.39,
+"e": 57.51,
+"matched": true
+},
+{
+"line": 8,
+"t": "juin,",
+"s": 57.51,
+"e": 57.87,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 57.87,
+"e": 58.003,
+"matched": true
+},
+{
+"line": 8,
+"t": "Brent",
+"s": 58.003,
+"e": 58.24,
+"matched": true
+},
+{
+"line": 8,
+"t": "a",
+"s": 58.24,
+"e": 58.485,
+"matched": true
+},
+{
+"line": 8,
+"t": "baissé",
+"s": 58.485,
+"e": 58.835,
+"matched": true
+},
+{
+"line": 8,
+"t": "de",
+"s": 58.835,
+"e": 58.955,
+"matched": true
+},
+{
+"line": 8,
+"t": "cinquante",
+"s": 58.955,
+"e": 59.075,
+"matched": false
+},
+{
+"line": 8,
+"t": "et",
+"s": 59.075,
+"e": 59.195,
+"matched": false
+},
+{
+"line": 8,
+"t": "un",
+"s": 59.195,
+"e": 59.315,
+"matched": false
+},
+{
+"line": 8,
+"t": "dollars",
+"s": 59.315,
+"e": 59.72,
+"matched": true
+},
+{
+"line": 8,
+"t": "le",
+"s": 59.72,
+"e": 59.84,
+"matched": true
+},
+{
+"line": 8,
+"t": "baril,",
+"s": 59.84,
+"e": 60.24,
+"matched": true
+},
+{
+"line": 8,
+"t": "contre",
+"s": 60.24,
+"e": 60.7,
+"matched": true
+},
+{
+"line": 8,
+"t": "seulement",
+"s": 60.7,
+"e": 61.243,
+"matched": true
+},
+{
+"line": 8,
+"t": "vingt-cinq",
+"s": 61.243,
+"e": 61.905,
+"matched": false
+},
+{
+"line": 8,
+"t": "dollars",
+"s": 61.905,
+"e": 62.13,
+"matched": true
+},
+{
+"line": 8,
+"t": "pour",
+"s": 62.13,
+"e": 62.275,
+"matched": true
+},
+{
+"line": 8,
+"t": "l'essence",
+"s": 62.275,
+"e": 62.585,
+"matched": true
+},
+{
+"line": 8,
+"t": "européenne.",
+"s": 62.585,
+"e": 63.04,
+"matched": true
+},
+{
+"line": 9,
+"t": "En",
+"s": 63.72,
+"e": 63.84,
+"matched": false
+},
+{
+"line": 9,
+"t": "France,",
+"s": 63.84,
+"e": 63.96,
+"matched": false
+},
+{
+"line": 9,
+"t": "les",
+"s": 63.96,
+"e": 64.08,
+"matched": true
+},
+{
+"line": 9,
+"t": "prix",
+"s": 64.08,
+"e": 64.2,
+"matched": true
+},
+{
+"line": 9,
+"t": "des",
+"s": 64.2,
+"e": 64.41,
+"matched": true
+},
+{
+"line": 9,
+"t": "produits",
+"s": 64.41,
+"e": 64.925,
+"matched": true
+},
+{
+"line": 9,
+"t": "pétroliers",
+"s": 64.925,
+"e": 65.429,
+"matched": true
+},
+{
+"line": 9,
+"t": "ont",
+"s": 65.429,
+"e": 65.625,
+"matched": true
+},
+{
+"line": 9,
+"t": "augmenté",
+"s": 65.625,
+"e": 66.055,
+"matched": true
+},
+{
+"line": 9,
+"t": "d'environ",
+"s": 66.055,
+"e": 66.51,
+"matched": true
+},
+{
+"line": 9,
+"t": "vingt-six",
+"s": 66.51,
+"e": 66.995,
+"matched": false
+},
+{
+"line": 9,
+"t": "pour",
+"s": 66.995,
+"e": 67.115,
+"matched": true
+},
+{
+"line": 9,
+"t": "cent",
+"s": 67.115,
+"e": 67.235,
+"matched": true
+},
+{
+"line": 9,
+"t": "entre",
+"s": 67.235,
+"e": 67.47,
+"matched": true
+},
+{
+"line": 9,
+"t": "février",
+"s": 67.47,
+"e": 68.095,
+"matched": true
+},
+{
+"line": 9,
+"t": "et",
+"s": 68.095,
+"e": 68.215,
+"matched": true
+},
+{
+"line": 9,
+"t": "août,",
+"s": 68.215,
+"e": 68.42,
+"matched": true
+},
+{
+"line": 9,
+"t": "dont",
+"s": 68.42,
+"e": 68.679,
+"matched": true
+},
+{
+"line": 9,
+"t": "environ",
+"s": 68.679,
+"e": 68.97,
+"matched": true
+},
+{
+"line": 9,
+"t": "quinze",
+"s": 68.97,
+"e": 69.436,
+"matched": false
+},
+{
+"line": 9,
+"t": "points",
+"s": 69.436,
+"e": 69.72,
+"matched": true
+},
+{
+"line": 9,
+"t": "dus",
+"s": 69.72,
+"e": 69.905,
+"matched": false
+},
+{
+"line": 9,
+"t": "au",
+"s": 69.905,
+"e": 70.13,
+"matched": true
+},
+{
+"line": 9,
+"t": "crack",
+"s": 70.13,
+"e": 70.43,
+"matched": true
+},
+{
+"line": 9,
+"t": "spread,",
+"s": 70.43,
+"e": 70.745,
+"matched": true
+},
+{
+"line": 9,
+"t": "soit",
+"s": 70.745,
+"e": 71.245,
+"matched": false
+},
+{
+"line": 9,
+"t": "près",
+"s": 71.245,
+"e": 71.425,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 71.425,
+"e": 71.561,
+"matched": true
+},
+{
+"line": 9,
+"t": "soixante",
+"s": 71.561,
+"e": 71.75,
+"matched": false
+},
+{
+"line": 9,
+"t": "pour",
+"s": 71.75,
+"e": 71.87,
+"matched": true
+},
+{
+"line": 9,
+"t": "cent",
+"s": 71.87,
+"e": 71.99,
+"matched": true
+},
+{
+"line": 9,
+"t": "de",
+"s": 71.99,
+"e": 72.11,
+"matched": true
+},
+{
+"line": 9,
+"t": "la",
+"s": 72.11,
+"e": 72.26,
+"matched": true
+},
+{
+"line": 9,
+"t": "hausse.",
+"s": 72.26,
+"e": 72.835,
+"matched": true
+},
+{
+"line": 10,
+"t": "Attention",
+"s": 73.775,
+"e": 73.895,
+"matched": false
+},
+{
+"line": 10,
+"t": ":",
+"s": 73.895,
+"e": 74.015,
+"matched": false
+},
+{
+"line": 10,
+"t": "le",
+"s": 74.015,
+"e": 74.135,
+"matched": true
+},
+{
+"line": 10,
+"t": "crack",
+"s": 74.135,
+"e": 74.255,
+"matched": true
+},
+{
+"line": 10,
+"t": "spread",
+"s": 74.255,
+"e": 74.66,
+"matched": true
+},
+{
+"line": 10,
+"t": "n'est",
+"s": 74.66,
+"e": 74.94,
+"matched": true
+},
+{
+"line": 10,
+"t": "pas",
+"s": 74.94,
+"e": 75.06,
+"matched": true
+},
+{
+"line": 10,
+"t": "le",
+"s": 75.06,
+"e": 75.28,
+"matched": true
+},
+{
+"line": 10,
+"t": "bénéfice",
+"s": 75.28,
+"e": 75.555,
+"matched": true
+},
+{
+"line": 10,
+"t": "d'une",
+"s": 75.555,
+"e": 75.84,
+"matched": true
+},
+{
+"line": 10,
+"t": "raffinerie,",
+"s": 75.84,
+"e": 76.793,
+"matched": true
+},
+{
+"line": 10,
+"t": "il",
+"s": 76.793,
+"e": 76.94,
+"matched": true
+},
+{
+"line": 10,
+"t": "ne",
+"s": 76.94,
+"e": 77.06,
+"matched": true
+},
+{
+"line": 10,
+"t": "tient",
+"s": 77.06,
+"e": 77.355,
+"matched": true
+},
+{
+"line": 10,
+"t": "pas",
+"s": 77.355,
+"e": 77.48,
+"matched": true
+},
+{
+"line": 10,
+"t": "compte",
+"s": 77.48,
+"e": 77.64,
+"matched": true
+},
+{
+"line": 10,
+"t": "de",
+"s": 77.64,
+"e": 77.905,
+"matched": true
+},
+{
+"line": 10,
+"t": "ses",
+"s": 77.905,
+"e": 78.03,
+"matched": true
+},
+{
+"line": 10,
+"t": "coûts",
+"s": 78.03,
+"e": 78.263,
+"matched": false
+},
+{
+"line": 10,
+"t": "réels,",
+"s": 78.263,
+"e": 78.621,
+"matched": true
+},
+{
+"line": 10,
+"t": "et",
+"s": 78.621,
+"e": 78.741,
+"matched": true
+},
+{
+"line": 10,
+"t": "nous",
+"s": 78.741,
+"e": 78.98,
+"matched": true
+},
+{
+"line": 10,
+"t": "n'avons",
+"s": 78.98,
+"e": 79.495,
+"matched": true
+},
+{
+"line": 10,
+"t": "trouvé",
+"s": 79.495,
+"e": 79.646,
+"matched": true
+},
+{
+"line": 10,
+"t": "aucune",
+"s": 79.646,
+"e": 79.94,
+"matched": true
+},
+{
+"line": 10,
+"t": "donnée",
+"s": 79.94,
+"e": 80.435,
+"matched": true
+},
+{
+"line": 10,
+"t": "sourcée",
+"s": 80.435,
+"e": 80.615,
+"matched": true
+},
+{
+"line": 10,
+"t": "sur",
+"s": 80.615,
+"e": 80.785,
+"matched": true
+},
+{
+"line": 10,
+"t": "ses",
+"s": 80.785,
+"e": 80.925,
+"matched": true
+},
+{
+"line": 10,
+"t": "profits.",
+"s": 80.925,
+"e": 81.59,
+"matched": true
+},
+{
+"line": 11,
+"t": "Retenez",
+"s": 81.69,
+"e": 81.976,
+"matched": true
+},
+{
+"line": 11,
+"t": ":",
+"s": 81.976,
+"e": 82.265,
+"matched": false
+},
+{
+"line": 11,
+"t": "le",
+"s": 82.265,
+"e": 82.47,
+"matched": true
+},
+{
+"line": 11,
+"t": "prix",
+"s": 82.47,
+"e": 82.646,
+"matched": true
+},
+{
+"line": 11,
+"t": "à",
+"s": 82.646,
+"e": 82.766,
+"matched": true
+},
+{
+"line": 11,
+"t": "la",
+"s": 82.766,
+"e": 82.886,
+"matched": true
+},
+{
+"line": 11,
+"t": "pompe",
+"s": 82.886,
+"e": 83.145,
+"matched": true
+},
+{
+"line": 11,
+"t": "dépend",
+"s": 83.145,
+"e": 83.545,
+"matched": true
+},
+{
+"line": 11,
+"t": "aussi",
+"s": 83.545,
+"e": 83.785,
+"matched": true
+},
+{
+"line": 11,
+"t": "de",
+"s": 83.785,
+"e": 83.975,
+"matched": true
+},
+{
+"line": 11,
+"t": "la",
+"s": 83.975,
+"e": 84.18,
+"matched": true
+},
+{
+"line": 11,
+"t": "capacité",
+"s": 84.18,
+"e": 84.69,
+"matched": true
+},
+{
+"line": 11,
+"t": "du",
+"s": 84.69,
+"e": 84.81,
+"matched": true
+},
+{
+"line": 11,
+"t": "monde",
+"s": 84.81,
+"e": 85.079,
+"matched": true
+},
+{
+"line": 11,
+"t": "à",
+"s": 85.079,
+"e": 85.199,
+"matched": true
+},
+{
+"line": 11,
+"t": "transformer",
+"s": 85.199,
+"e": 85.845,
+"matched": true
+},
+{
+"line": 11,
+"t": "le",
+"s": 85.845,
+"e": 86.064,
+"matched": true
+},
+{
+"line": 11,
+"t": "brut,",
+"s": 86.064,
+"e": 86.315,
+"matched": true
+},
+{
+"line": 11,
+"t": "pas",
+"s": 86.315,
+"e": 86.6,
+"matched": true
+},
+{
+"line": 11,
+"t": "seulement",
+"s": 86.6,
+"e": 86.815,
+"matched": true
+},
+{
+"line": 11,
+"t": "du",
+"s": 86.815,
+"e": 86.97,
+"matched": true
+},
+{
+"line": 11,
+"t": "prix",
+"s": 86.97,
+"e": 87.12,
+"matched": true
+},
+{
+"line": 11,
+"t": "du",
+"s": 87.12,
+"e": 87.24,
+"matched": true
+},
+{
+"line": 11,
+"t": "baril.",
+"s": 87.24,
+"e": 87.64,
+"matched": true
+},
+{
+"line": 12,
+"t": "Dites-moi",
+"s": 88.415,
+"e": 88.56,
+"matched": false
+},
+{
+"line": 12,
+"t": "en",
+"s": 88.56,
+"e": 88.68,
+"matched": false
+},
+{
+"line": 12,
+"t": "commentaire",
+"s": 88.68,
+"e": 88.82,
+"matched": true
+},
+{
+"line": 12,
+"t": ":",
+"s": 88.82,
+"e": 89.225,
+"matched": false
+},
+{
+"line": 12,
+"t": "le",
+"s": 89.225,
+"e": 89.366,
+"matched": true
+},
+{
+"line": 12,
+"t": "prix",
+"s": 89.366,
+"e": 89.565,
+"matched": true
+},
+{
+"line": 12,
+"t": "à",
+"s": 89.565,
+"e": 89.74,
+"matched": true
+},
+{
+"line": 12,
+"t": "la",
+"s": 89.74,
+"e": 89.86,
+"matched": true
+},
+{
+"line": 12,
+"t": "pompe",
+"s": 89.86,
+"e": 90.027,
+"matched": true
+},
+{
+"line": 12,
+"t": "vous",
+"s": 90.027,
+"e": 90.26,
+"matched": true
+},
+{
+"line": 12,
+"t": "semble-t-il",
+"s": 90.26,
+"e": 90.875,
+"matched": true
+},
+{
+"line": 12,
+"t": "suivre",
+"s": 90.875,
+"e": 91.211,
+"matched": true
+},
+{
+"line": 12,
+"t": "celui",
+"s": 91.211,
+"e": 91.465,
+"matched": true
+},
+{
+"line": 12,
+"t": "du",
+"s": 91.465,
+"e": 91.602,
+"matched": true
+},
+{
+"line": 12,
+"t": "pétrole",
+"s": 91.602,
+"e": 91.76,
+"matched": true
+},
+{
+"line": 12,
+"t": "?",
+"s": 91.76,
+"e": 92.115,
+"matched": false
+},
+{
+"line": 13,
+"t": "Abonnez-vous",
+"s": 92.915,
+"e": 93.035,
+"matched": false
+},
+{
+"line": 13,
+"t": "à",
+"s": 93.035,
+"e": 93.156,
+"matched": true
+},
+{
+"line": 13,
+"t": "Decrypt",
+"s": 93.156,
+"e": 93.465,
+"matched": false
+},
+{
+"line": 13,
+"t": "Business",
+"s": 93.465,
+"e": 93.88,
+"matched": true
+},
+{
+"line": 13,
+"t": "pour",
+"s": 93.88,
+"e": 94.04,
+"matched": true
+},
+{
+"line": 13,
+"t": "comprendre",
+"s": 94.04,
+"e": 94.48,
+"matched": true
+},
+{
+"line": 13,
+"t": "l'économie",
+"s": 94.48,
+"e": 95.156,
+"matched": true
+},
+{
+"line": 13,
+"t": "en",
+"s": 95.156,
+"e": 95.276,
+"matched": true
+},
+{
+"line": 13,
+"t": "quelques",
+"s": 95.276,
+"e": 95.58,
+"matched": true
+},
+{
+"line": 13,
+"t": "minutes.",
+"s": 95.58,
+"e": 96.11,
+"matched": true
+}
+]

@@ -1,0 +1,470 @@
+{
+  "ok": true,
+  "strict": false,
+  "browserSkipped": false,
+  "lint": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "composition_file_too_large",
+        "severity": "warning",
+        "message": "This HTML composition file has 335 lines. Smaller sub-compositions are easier to read, iterate on, and diff.",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {},
+        "sourceFile": "/home/user/Decrypt-Business/shorts/peage-autoroutier/video/index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 0,
+          "height": 0
+        },
+        "time": 0,
+        "fixHint": "Split coherent scenes or layers into separate .html files under compositions/, then mount them from the parent with data-composition-src so each file stays small enough to inspect, revise, and validate independently."
+      }
+    ],
+    "filesScanned": 1
+  },
+  "runtime": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 4,
+    "infoCount": 0,
+    "findings": [
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "[.WebGL-0x25d402d8d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "91.71",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:38715/"
+      },
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "[.WebGL-0x25d402d8d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "91.71",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:38715/"
+      },
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "[.WebGL-0x25d402d8d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "91.71",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:38715/"
+      },
+      {
+        "code": "console_warning",
+        "severity": "warning",
+        "message": "[.WebGL-0x25d402d8d800]GL Driver Message (OpenGL, Performance, GL_CLOSE_PATH_NV, High): GPU stall due to ReadPixels (this message will no longer repeat)",
+        "selector": "[data-composition-id]",
+        "dataAttributes": {
+          "data-composition-id": "main",
+          "data-start": "0",
+          "data-duration": "91.71",
+          "data-width": "1080",
+          "data-height": "1920",
+          "data-fps": "30"
+        },
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "time": 0,
+        "url": "http://127.0.0.1:38715/"
+      }
+    ]
+  },
+  "layout": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 1,
+    "infoCount": 7,
+    "findings": [
+      {
+        "code": "canvas_content_at_edge",
+        "severity": "warning",
+        "time": 5.095,
+        "selector": "#fxg",
+        "message": "Canvas content touches the frame edge (left, right).",
+        "rect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "containerSelector": "#root",
+        "fixHint": "Keep drawn text inside the visible part of the canvas, or mark intentional full-bleed art with data-layout-allow-overflow.",
+        "containerRect": {
+          "left": 0,
+          "top": 0,
+          "right": 1080,
+          "bottom": 1920,
+          "width": 1080,
+          "height": 1920
+        },
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 0,
+          "y": 0,
+          "width": 1080,
+          "height": 1920
+        },
+        "firstSeen": 5.095,
+        "lastSeen": 86.615,
+        "occurrences": 9,
+        "heldMs": 0,
+        "times": [
+          5.095,
+          15.285,
+          25.475,
+          35.665,
+          45.855,
+          56.045,
+          66.235,
+          76.425,
+          86.615
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 12.809,
+        "selector": "#kws > div:nth-of-type(5)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 412.84,
+          "top": 159.2,
+          "right": 667.14,
+          "bottom": 212.4,
+          "width": 254.3,
+          "height": 53.2
+        },
+        "containerSelector": "#kws > div:nth-of-type(6)",
+        "text": "SOURCE : ART",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 412.84,
+          "y": 159.2,
+          "width": 254.3,
+          "height": 53.2
+        },
+        "firstSeen": 12.809,
+        "lastSeen": 12.809,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          12.809
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 17.42,
+        "selector": "#kws > div:nth-of-type(8)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 494.66,
+          "top": 170.66,
+          "right": 585.33,
+          "bottom": 188.2,
+          "width": 90.67,
+          "height": 17.54
+        },
+        "containerSelector": "#kws > div:nth-of-type(9)",
+        "text": "12,4 MILLIARDS",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 494.66,
+          "y": 170.66,
+          "width": 90.67,
+          "height": 17.54
+        },
+        "firstSeen": 17.42,
+        "lastSeen": 17.42,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          17.42
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 30.228,
+        "selector": "#kws > div:nth-of-type(14)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 495.84,
+          "top": 154.44,
+          "right": 584.16,
+          "bottom": 164.56,
+          "width": 88.32,
+          "height": 10.12
+        },
+        "containerSelector": "#kws > div:nth-of-type(15)",
+        "text": "≈ 70 % DU CHIFFRE D'AFFAIRES",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 495.84,
+          "y": 154.44,
+          "width": 88.32,
+          "height": 10.12
+        },
+        "firstSeen": 30.228,
+        "lastSeen": 30.228,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          30.228
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 47.136,
+        "selector": "#kws > div:nth-of-type(23)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 369.95,
+          "top": 143.04,
+          "right": 710.05,
+          "bottom": 180.96,
+          "width": 340.1,
+          "height": 37.92
+        },
+        "containerSelector": "#kws > div:nth-of-type(24)",
+        "text": "SURTOUT DU RENOUVELLEMENT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 369.95,
+          "y": 143.04,
+          "width": 340.1,
+          "height": 37.92
+        },
+        "firstSeen": 47.136,
+        "lastSeen": 47.136,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          47.136
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 55.333,
+        "selector": "#kws > div:nth-of-type(27)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 455.68,
+          "top": 152.32,
+          "right": 624.32,
+          "bottom": 171.68,
+          "width": 168.64,
+          "height": 19.36
+        },
+        "containerSelector": "#kws > div:nth-of-type(28)",
+        "text": "RÉSEAU REMIS GRATUITEMENT",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 455.68,
+          "y": 152.32,
+          "width": 168.64,
+          "height": 19.36
+        },
+        "firstSeen": 55.333,
+        "lastSeen": 55.333,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          55.333
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 72.241,
+        "selector": "#kws > div:nth-of-type(34)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 425.23,
+          "top": 142.25,
+          "right": 654.75,
+          "bottom": 161.36,
+          "width": 229.52,
+          "height": 19.11
+        },
+        "containerSelector": "#kws > div:nth-of-type(35)",
+        "text": "DIFFICILE DE PARLER DE SUR OU SOUS-RENTABILITÉ",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 425.23,
+          "y": 142.25,
+          "width": 229.52,
+          "height": 19.11
+        },
+        "firstSeen": 72.241,
+        "lastSeen": 72.241,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          72.241
+        ]
+      },
+      {
+        "code": "content_overlap",
+        "severity": "info",
+        "time": 85.562,
+        "selector": "#kws > div:nth-of-type(42)",
+        "message": "Two text blocks overlap and may render unreadable.",
+        "rect": {
+          "left": 129.84,
+          "top": 112.81,
+          "right": 950.16,
+          "bottom": 290.19,
+          "width": 820.32,
+          "height": 177.38
+        },
+        "containerSelector": "#kws > div:nth-of-type(43)",
+        "text": "COMMENTEZ",
+        "fixHint": "Give each block its own zone, or put data-layout-allow-overlap on the text or on a container inside the scene. A marker on the scene root does not apply.",
+        "dataAttributes": {},
+        "sourceFile": "index.html",
+        "bbox": {
+          "x": 129.84,
+          "y": 112.81,
+          "width": 820.32,
+          "height": 177.38
+        },
+        "firstSeen": 85.562,
+        "lastSeen": 85.562,
+        "occurrences": 1,
+        "heldMs": 0,
+        "times": [
+          85.562
+        ]
+      }
+    ],
+    "duration": 91.71,
+    "samples": [
+      5.095,
+      15.285,
+      25.475,
+      35.665,
+      45.855,
+      56.045,
+      66.235,
+      76.425,
+      86.615
+    ],
+    "transitionSamples": [],
+    "transitionSamplesDropped": 0,
+    "tolerance": 2,
+    "totalIssueCount": 8,
+    "truncated": false
+  },
+  "motion": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": false,
+    "samples": 0
+  },
+  "contrast": {
+    "ok": true,
+    "errorCount": 0,
+    "warningCount": 0,
+    "infoCount": 0,
+    "findings": [],
+    "enabled": true,
+    "samples": [
+      5.095,
+      25.475,
+      45.855,
+      66.235,
+      86.615
+    ],
+    "checked": 23,
+    "passed": 23
+  },
+  "hdr": {
+    "autoPromotion": null,
+    "inspection": "available"
+  },
+  "snapshots": {
+    "enabled": false,
+    "files": [],
+    "times": [],
+    "findingFiles": []
+  }
+}

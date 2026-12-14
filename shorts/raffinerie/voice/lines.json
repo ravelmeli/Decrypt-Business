@@ -1,0 +1,86 @@
+[
+ {
+  "i": 0,
+  "text": "Une raffinerie ne gagne pas d'abord sur le pétrole : son revenu dépend de l'écart entre le brut et les produits qu'elle en tire.",
+  "start": 0.0,
+  "end": 6.235
+ },
+ {
+  "i": 1,
+  "text": "Cet écart s'appelle le crack spread : la différence entre le prix d'un produit raffiné, comme l'essence ou le gazole, et celui du pétrole brut.",
+  "start": 7.17,
+  "end": 13.775
+ },
+ {
+  "i": 2,
+  "text": "Selon la Banque de France, il reflète le coût de transformation, mais aussi les tensions entre l'offre et la demande de produits raffinés.",
+  "start": 14.515,
+  "end": 20.23
+ },
+ {
+  "i": 3,
+  "text": "Et en deux mille vingt-six, ces tensions ont explosé : la fermeture du détroit d'Ormuz depuis le conflit États-Unis-Iran du vingt-huit février a réduit les exportations du Golfe.",
+  "start": 20.95,
+  "end": 29.84
+ },
+ {
+  "i": 4,
+  "text": "Les attaques contre les infrastructures russes ont aussi limité les livraisons de produits raffinés.",
+  "start": 30.5,
+  "end": 35.61
+ },
+ {
+  "i": 5,
+  "text": "Résultat : de mars à août, le raffinage mondial a traité environ quatre virgule quatre millions de barils par jour de moins qu'un an plus tôt, soit environ quatre pour cent de la consommation mondiale.",
+  "start": 35.92,
+  "end": 44.395
+ },
+ {
+  "i": 6,
+  "text": "En Europe du Nord-Ouest, le crack spread du gazole est resté proche de cinquante dollars le baril entre avril et juin, puis a dépassé soixante-dix en juillet.",
+  "start": 45.265,
+  "end": 52.265
+ },
+ {
+  "i": 7,
+  "text": "Celui de l'essence, négatif en avril, a atteint quarante dollars en juillet.",
+  "start": 52.85,
+  "end": 56.11
+ },
+ {
+  "i": 8,
+  "text": "Entre fin avril et fin juin, le Brent a baissé de cinquante et un dollars le baril, contre seulement vingt-cinq dollars pour l'essence européenne.",
+  "start": 56.875,
+  "end": 63.04
+ },
+ {
+  "i": 9,
+  "text": "En France, les prix des produits pétroliers ont augmenté d'environ vingt-six pour cent entre février et août, dont environ quinze points dus au crack spread, soit près de soixante pour cent de la hausse.",
+  "start": 63.725,
+  "end": 72.835
+ },
+ {
+  "i": 10,
+  "text": "Attention : le crack spread n'est pas le bénéfice d'une raffinerie, il ne tient pas compte de ses coûts réels, et nous n'avons trouvé aucune donnée sourcée sur ses profits.",
+  "start": 73.775,
+  "end": 81.59
+ },
+ {
+  "i": 11,
+  "text": "Retenez : le prix à la pompe dépend aussi de la capacité du monde à transformer le brut, pas seulement du prix du baril.",
+  "start": 81.69,
+  "end": 87.64
+ },
+ {
+  "i": 12,
+  "text": "Dites-moi en commentaire : le prix à la pompe vous semble-t-il suivre celui du pétrole ?",
+  "start": 88.415,
+  "end": 92.115
+ },
+ {
+  "i": 13,
+  "text": "Abonnez-vous à Decrypt Business pour comprendre l'économie en quelques minutes.",
+  "start": 92.915,
+  "end": 96.11
+ }
+]
